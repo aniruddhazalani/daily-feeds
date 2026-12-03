@@ -59,6 +59,12 @@
 "label": "rhetoric",
 "why": "Floor-speech barbs."
 },
+"\"one of most dynamic chief ministers\": us envoy sergio gor on himanta sarma": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "rhetoric",
+"why": "US envoy praising a chief minister."
+},
 "\"rs 90-130 crore paid to 3 mps\": rohit pawar's bombshell on delimitation": {
 "date": "2026-12-01",
 "impact": 2,
@@ -1168,6 +1174,12 @@
 "impact": 2,
 "label": "news",
 "why": "An Indian vibe-coding startup closing points to consolidation in the space."
+},
+"ai, innovation and geopolitics: eam jaishankar’s warning about the new world order": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "opinion",
+"why": "Commentary on Jaishankar's remarks with no new policy."
 },
 "aikido quadruples its valuation to $4b, becoming europe's most valuable cybersecurity startup": {
 "date": "2026-12-03",
@@ -2705,6 +2717,12 @@
 "label": "opinion",
 "why": "Local Canadian commentary."
 },
+"commentary: how's project 2025 going in colorado?": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "opinion",
+"why": "Local commentary on how Project 2025 is playing out in Colorado."
+},
 "commerce secretary visits canada to advance bilateral trade pact ahead of modi's december trip": {
 "date": "2026-12-01",
 "impact": 4,
@@ -2794,6 +2812,12 @@
 "impact": 2,
 "label": "rhetoric",
 "why": "Coalition manoeuvring over the delimitation vote."
+},
+"congressman accuses nvidia, trump of violating constitutional restrictions on gpu export fees to china — ‘they were trying to do something illegal,’ says gregor": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "Legal challenge to export fees on China GPU sales could reshape AI chip trade."
 },
 "connected intelligence for in-house legal": {
 "date": "2026-11-29",
@@ -3857,6 +3881,12 @@
 "label": "news",
 "why": "Collapse of Israel's unity talks prolongs the government crisis, which affects Iran policy."
 },
+"eisenkot’s coalition talks hinge on 2 ultra-orthodox rabbis ahead of a sunday deadline in israel": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "news",
+"why": "Israel coalition news filed in the India section with no India angle."
+},
 "eisenkot’s push to form israel government leaves bennett isolated": {
 "date": "2026-12-03",
 "impact": 2,
@@ -4691,6 +4721,12 @@
 "label": "news",
 "why": "Government says it has the numbers for the two-thirds vote."
 },
+"government sends us trade deal to senate, eyes december approval": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "minor",
+"why": "Argentina-US trade deal goes to Senate; limited relevance."
+},
 "govt confident of restoring sri lanka’s credit rating to previous b+ levels": {
 "date": "2026-11-29",
 "impact": 2,
@@ -5399,6 +5435,12 @@
 "label": "news",
 "why": "First India-Australia tri-service staff talks; deepens defence ties in the Indo-Pacific."
 },
+"india and bangladesh begin 6th joint boundary conference in new delhi to address border issues constructively": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "India-Bangladesh boundary talks matter for a sensitive border relationship."
+},
 "india and canada near trade deal as negotiators hold daily talks to close cepa by year-end": {
 "date": "2026-11-29",
 "impact": 3,
@@ -5464,6 +5506,18 @@
 "impact": 3,
 "label": "news",
 "why": "India-Philippines tri-service talks reflect South China Sea positioning."
+},
+"india and switzerland explore collaboration on public, inclusive and trustworthy ai infrastructure ahead of 2027 ai summit": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "minor",
+"why": "Exploratory India-Swiss AI infrastructure talks ahead of the 2027 summit."
+},
+"india and switzerland review follow-up on outcomes of swiss president parmelin's state visit": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "minor",
+"why": "Routine follow-up on India-Swiss state visit outcomes."
 },
 "india and us advance trade talks amid pressure to lower tariffs": {
 "date": "2026-12-03",
@@ -5651,6 +5705,12 @@
 "label": "news",
 "why": "Goyal says shifting US policy delayed a deal already agreed; adds context."
 },
+"india-ethiopia seek to advance strategic partnership as jaishankar arrives in addis ababa": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "minor",
+"why": "Routine ministerial visit to Ethiopia."
+},
 "india-russia trade crosses $60 billion, but widening trade imbalance remains key concern: eam jaishankar": {
 "date": "2026-12-01",
 "impact": 3,
@@ -5668,6 +5728,12 @@
 "impact": 2,
 "label": "minor",
 "why": "Early-stage nanorobot research collaboration."
+},
+"india-us tech ties unaffected by trade tensions: jaishankar": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "Jaishankar says India-US tech cooperation holds despite trade frictions."
 },
 "india-us trade deal nears completion": {
 "date": "2026-11-29",
@@ -5986,6 +6052,12 @@
 "impact": 2,
 "label": "rhetoric",
 "why": "Opposition attack on food inflation, with some price data cited."
+},
+"is jensen huang a national security risk? 7 questions us congress will ask nvidia ceo": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "opinion",
+"why": "Congressional scrutiny of Nvidia chip smuggling to China affects export-control policy for AI hardware."
 },
 "is the world economy moving in sync?": {
 "date": "2026-12-03",
@@ -6395,6 +6467,12 @@
 "label": "in-depth",
 "why": "Routine update."
 },
+"kremlin accuses britain of plotting to annex part of russia": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "Kremlin disinformation escalation against UK/France raises nuclear rhetoric tensions in Europe."
+},
 "kremlin threatens poland over missile interception in ukraine": {
 "date": "2026-12-03",
 "impact": 3,
@@ -6682,6 +6760,18 @@
 "impact": 2,
 "label": "news",
 "why": "Consumer AI hardware launch; limited strategic significance."
+},
+"meta nears deals worth tens of billions to rent google’s ai chips": {
+"date": "2026-12-03",
+"impact": 4,
+"label": "news",
+"why": "Multibillion-dollar Meta TPU lease grows Google's chip business as a rival to Nvidia."
+},
+"meta shares fall over 3% as eu escalates probe into facebook, instagram ai scams; could a hefty fine follow?": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "EU probe of AI scams on Meta's platforms is a regulatory risk for social ads."
 },
 "mexican alien granted green card by obama administration kills palm beach county sheriff’s detective in drunk-driving crash on thanksgiving day": {
 "date": "2026-11-30",
@@ -7895,6 +7985,12 @@
 "label": "news",
 "why": "SCO summit and Uzbekistan bilateral shape India's Central Asia strategy."
 },
+"pm modi's december foreign tour to cover europe, canada and us; g20 summit on agenda": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "Modi's upcoming trip to Europe, Canada and US, including the G20, shapes India's diplomatic agenda."
+},
 "pm modi, german chancellor friedrich merz discuss strengthening india-germany strategic partnership": {
 "date": "2026-11-29",
 "impact": 3,
@@ -8074,6 +8170,12 @@
 "impact": 2,
 "label": "minor",
 "why": "Routine commissioning of a submarine."
+},
+"putin's secret missile game: is russia helping iran develop missiles capable of hitting new york? | gravitas": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "opinion",
+"why": "Speculative TV segment without verified new facts."
 },
 "putin’s new hostage bank": {
 "date": "2026-12-01",
@@ -9095,6 +9197,12 @@
 "label": "in-depth",
 "why": "Narrow learning-theory result, not directly tied to LLMs or recommender systems."
 },
+"stay violation deportation: texas judge declines contempt, warns ice": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "minor",
+"why": "Narrow court case on ICE stay violations; little bearing on H-1B or green cards."
+},
 "steering what vlms should see beyond the limits of prompting": {
 "date": "2026-12-03",
 "impact": 2,
@@ -9689,6 +9797,12 @@
 "label": "news",
 "why": "Section 301 tariffs advance, reviving US inflation risk."
 },
+"trump says he spoke with fed chair warsh, renews criticism over inflation “yips”": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "Trump pressuring Fed Chair Warsh raises questions about Fed independence."
+},
 "trump says iran war funded through january": {
 "date": "2026-12-01",
 "impact": 3,
@@ -9832,6 +9946,12 @@
 "impact": 1,
 "label": "minor",
 "why": "Embassy PR item."
+},
+"uae president calls pm modi, extends birthday wishes; leaders discuss strengthening bilateral ties": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "minor",
+"why": "Birthday courtesy call between leaders."
 },
 "uae withdraws from quad citing failure to achieve consensus within group over sudan": {
 "date": "2026-12-02",
@@ -10048,6 +10168,12 @@
 "impact": 3,
 "label": "news",
 "why": "US sidelining IMF and World Bank at G20 signals a shift in multilateral finance."
+},
+"us is not inviting imf, world bank heads to g20 summit, sources say": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "Signals US retreat from multilateral finance institutions at the G20."
 },
 "us jobless claims drop to 181,000, lowest since 1969, as fed rate hike looms": {
 "date": "2026-12-03",
@@ -10744,6 +10870,12 @@
 "impact": 3,
 "label": "opinion",
 "why": "EAM's view on non-state actors using AI and its effect on geopolitical stability."
+},
+"‘india-eu fta has broadened opportunities’ for india-poland partnership: pm modi": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "minor",
+"why": "Ceremonial remarks tying the India-EU FTA to Poland ties."
 },
 "‘i’m afraid to apply for a green card’: immigrants are choosing to wait until trump’s term ends": {
 "date": "2026-12-03",
