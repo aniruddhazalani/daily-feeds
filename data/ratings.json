@@ -149,6 +149,12 @@
 "label": "rhetoric",
 "why": "An MP denying cross-voting; noise."
 },
+"'answerable to my party, not to media': misa bharti pushes back over delimitation bill cross-voting row": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "news",
+"why": "RJD cross-voting fallout; party discipline story around the delimitation vote."
+},
 "'bar them from voting': abhishek banerjee writes to om birla over 20 mps' ncpi merger ahead of special session": {
 "date": "2026-11-30",
 "impact": 2,
@@ -335,6 +341,12 @@
 "label": "rhetoric",
 "why": "Sule's position statement."
 },
+"'nda spent rs 1,000 cr to get delimitation passed': rahul targets kanimozhi, sule & others for 'selling'": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "rhetoric",
+"why": "Unsubstantiated bribery allegation; political point-scoring."
+},
 "'new energy for viksit bharat resolve': pm modi hails passage of delimitation, women's reservation bills": {
 "date": "2026-12-03",
 "impact": 2,
@@ -508,6 +520,12 @@
 "impact": 1,
 "label": "rhetoric",
 "why": "TV spat with Rahul Gandhi."
+},
+"'why don't you speak on sharia?' amit shah's fiery reply to kharge's 'manusmriti' remark": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "rhetoric",
+"why": "Religious barbs during delimitation debate; no policy substance."
 },
 "'will bow my head': pm modi to visit lord murugan's abode after deepam row": {
 "date": "2026-12-03",
@@ -821,6 +839,12 @@
 "label": "news",
 "why": "Congress questioning Nvidia's CEO over the spy case could tighten AI chip export controls."
 },
+"a united opposition now in disarray: india bloc faces its biggest crisis after delimitation vote": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "Opposition fracture after delimitation passage changes parliamentary dynamics for future reforms."
+},
 "a venture investor on what it takes for ai to earn more enterprise spending": {
 "date": "2026-12-01",
 "impact": 3,
@@ -953,6 +977,12 @@
 "label": "minor",
 "why": "Media dispute over one TV advertisement."
 },
+"advice for nato if russia’s war in ukraine spreads": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "opinion",
+"why": "Think-tank advice on NATO escalation scenarios; speculative, no new development."
+},
 "afghan women face deportation threats as congress weighs protections": {
 "date": "2026-11-29",
 "impact": 2,
@@ -1060,6 +1090,12 @@
 "impact": 2,
 "label": "news",
 "why": "Small $2M Air Force contract to trial Agility's Digit humanoid robot."
+},
+"agility’s digit humanoid robot joins us air force to inspect aircraft": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "news",
+"why": "Small $2M Air Force contract for humanoid robots; an early defence use case."
 },
 "ahead of delimitation debate, rajnath’s broadside: ‘congress must pack up, modi isn’t going anywhere’": {
 "date": "2026-11-29",
@@ -1499,6 +1535,12 @@
 "label": "news",
 "why": "Warning about sabotage risk to arms makers; no new decision."
 },
+"army says it will execute nidal hasan on saturday for fort hood massacre": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "news",
+"why": "US execution case with no India angle; misplaced in India policy section."
+},
 "artificial intelligence - latest ai news and analysis": {
 "date": "2026-11-30",
 "impact": 1,
@@ -1822,6 +1864,12 @@
 "impact": 1,
 "label": "promo",
 "why": "Shopping deals."
+},
+"big tech warns world to adopt advanced encryption as ai advances": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "NSA warning on AI breaking encryption speeds up post-quantum migration and moves markets."
 },
 "big win for bjp as rajya sabha passes delimitation bill following massive uproar in lok sabha": {
 "date": "2026-12-03",
@@ -2237,6 +2285,12 @@
 "label": "promo",
 "why": "Generic explainer from a broker."
 },
+"brics summit reflected india’s strong convening power amid global divisions: jaishankar": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "news",
+"why": "Minister's self-assessment of BRICS summit; little new information."
+},
 "brics+ and the future of industrial decarbonisation: advancing cooperation in hard-to-abate sectors": {
 "date": "2026-11-29",
 "impact": 2,
@@ -2590,6 +2644,12 @@
 "impact": 3,
 "label": "news",
 "why": "China's robotics export controls affect the global humanoid supply chain; mostly already covered."
+},
+"china proposes rules to stop citizens falling in love with humanoid robots": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "China's draft rules on human–robot emotional companionship are a novel regulatory step."
 },
 "china proposes ‘emotions kill switch’ for robot companions": {
 "date": "2026-12-03",
@@ -3869,6 +3929,12 @@
 "label": "news",
 "why": "ECB chief economist backing another hike signals the direction of eurozone policy."
 },
+"ecb’s stournaras says december rate hike highly likely, 2027 path uncertain": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "ECB official signals a December hike, pointing to tightening across major central banks."
+},
 "economists divided over 25 or 50 bps rbi rate hike as mpc begins three-day december policy review": {
 "date": "2026-12-02",
 "impact": 4,
@@ -4859,6 +4925,12 @@
 "label": "promo",
 "why": "Job listing."
 },
+"guangdong huayan robotics co., ltd. introduces echo and hy 7-axis humanoid robotic arms and core motion component portfolio for embodied-intelligence platforms": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "promo",
+"why": "Press release for a robotic arm product."
+},
 "guavae: guidance-aligned end-to-end vae training for latent diffusion": {
 "date": "2026-12-02",
 "impact": 2,
@@ -5356,6 +5428,12 @@
 "impact": 1,
 "label": "minor",
 "why": "Israeli envoy objects to film award remarks."
+},
+"iiww 2026: india and netherlands sign two mous to advance kalpasar water project": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "minor",
+"why": "Narrow water project MoUs with Netherlands for Gujarat's Kalpasar scheme."
 },
 "imf data quality assessment framework 3.0": {
 "date": "2026-12-01",
@@ -8177,6 +8255,12 @@
 "label": "news",
 "why": "Cabinet-cleared Delimitation (Second) Bill details ahead of the special sitting."
 },
+"president putin extends birthday wishes to pm modi, lauds contribution to india-russia ties": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "minor",
+"why": "Ceremonial birthday greetings, no diplomatic substance."
+},
 "president william samoei ruto flags off the first consignment of crude oil during the launch of commercial oil production in the south lokichar basin, amosing, ": {
 "date": "2026-12-02",
 "impact": 1,
@@ -8405,6 +8489,12 @@
 "label": "news",
 "why": "An RBI rate hike would raise borrowing costs and EMIs across India."
 },
+"rbi likely to raise interest rates for second straight meeting as inflation pressures mount": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "Second straight RBI hike expected; inflation is driving India's tightening cycle."
+},
 "rbi may deliver 50 bps rate hike; 10-year yield seen at 7.10-7.50% through march: kotak mf's deepak agrawal": {
 "date": "2026-12-02",
 "impact": 3,
@@ -8452,6 +8542,12 @@
 "impact": 2,
 "label": "minor",
 "why": "Market week-ahead preview."
+},
+"rbi rate hike affects your home loan: should you choose higher emi or longer tenure on rs 50 lakh loan?": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "minor",
+"why": "Consumer EMI explainer on the repo rate; little analytical value."
 },
 "rbi rate hike expected as india awaits q2 gdp figures": {
 "date": "2026-11-30",
@@ -10337,6 +10433,12 @@
 "label": "news",
 "why": "Kenya angle on possible visa suspensions; already covered."
 },
+"us-led force eyes 500 troops for gaza as army general warns of 'incredibly risky' mission": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "US troop deployment plan for Gaza stabilization force shows on-the-ground commitment and risk."
+},
 "uscis december 2026 chart: dates for filing apply to all": {
 "date": "2026-11-29",
 "impact": 3,
@@ -10684,6 +10786,12 @@
 "impact": 2,
 "label": "in-depth",
 "why": "Chinese EVs in Canada; niche trade story."
+},
+"why data centers are going behind the meter": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "in-depth",
+"why": "Explains AI data centres' shift to on-site power and the energy policy implications."
 },
 "why do some robots feel creepy? we deliberately built one to find out": {
 "date": "2026-12-01",
