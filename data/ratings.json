@@ -761,6 +761,12 @@
 "label": "rhetoric",
 "why": "Shah attacking SP over delimitation."
 },
+"a day later, congress’s ‘missing’ mp prashant padole asks: ‘why do accidents keep happening to me?’": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "rhetoric",
+"why": "Speculative accident claims; political noise."
+},
 "a dec. 9 fed rate hike looks almost certain. here's what could still surprise stock investors.": {
 "date": "2026-12-03",
 "impact": 2,
@@ -1487,6 +1493,12 @@
 "label": "opinion",
 "why": "Historical and cultural commentary."
 },
+"as world counts on un development programme to deliver, secretary-general urges global leadership forum to provide strong support, financing for 2030 agenda": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "minor",
+"why": "Routine UN funding appeal for 2030 Agenda."
+},
 "asia week ahead: rbi rate hike, and data on china, japan, korea": {
 "date": "2026-12-03",
 "impact": 3,
@@ -1805,6 +1817,12 @@
 "label": "news",
 "why": "Major Indian capital commitment to AI and hardware venture investing."
 },
+"biotech funding megarounds accelerate as ai-focused startups draw larger bets": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "in-depth",
+"why": "Funding data showing AI pulling biotech megarounds upward."
+},
 "biotech megarounds are on the rise, boosted by ai": {
 "date": "2026-12-02",
 "impact": 2,
@@ -1822,6 +1840,12 @@
 "impact": 3,
 "label": "in-depth",
 "why": "FSSAI prosecution and gaps in India's packaged-water rules."
+},
+"bitcoin drops on nsa encryption warning": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "AI-found encryption weaknesses prompting NSA warning; security and crypto implications, though misfiled."
 },
 "bitcoin price slips under $60,000 as fed rate hike bets grow": {
 "date": "2026-12-02",
@@ -3071,6 +3095,12 @@
 "label": "news",
 "why": "Court ruling limits facial-recognition data use beyond KYC by lenders."
 },
+"delhi police arrest two for writing ‘traitor’ on dmk mp kanimozhi’s residence": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "minor",
+"why": "Vandalism arrests from delimitation row; little policy substance."
+},
 "delimitation : how constitution 132nd amendment bill differs from april bill": {
 "date": "2026-11-29",
 "impact": 4,
@@ -3203,6 +3233,12 @@
 "label": "opinion",
 "why": "Argues the 2011 census baseline will sideline secondary towns."
 },
+"delimitation bills clear rajya sabha with 177 votes in favour, 65 against": {
+"date": "2026-12-03",
+"impact": 5,
+"label": "news",
+"why": "Delimitation and women's reservation bills passed both houses, reshaping Lok Sabha representation."
+},
 "delimitation bills likely to clear rajya sabha, but why upper house stands to lose": {
 "date": "2026-12-02",
 "impact": 3,
@@ -3220,6 +3256,12 @@
 "impact": 1,
 "label": "minor",
 "why": "One MP's travel and health update."
+},
+"delimitation bills: rahul gandhi alleges ₹1,000-crore deal to secure the numbers": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "rhetoric",
+"why": "Unsubstantiated bribery allegation; party point-scoring around delimitation."
 },
 "delimitation cross-voting: where did the 10 extra votes for nda come from?": {
 "date": "2026-12-02",
@@ -3419,6 +3461,12 @@
 "label": "promo",
 "why": "Sri Lanka summit corporate talk, not India-relevant."
 },
+"digital yuan used for first cross-border oil deal, as china’s cbdc adoption advances": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "e-CNY cross-border oil settlement is a concrete de-dollarization step."
+},
 "discussing the delimitation bill and women's reservation before the 2029 elections": {
 "date": "2026-11-29",
 "impact": 1,
@@ -3557,6 +3605,18 @@
 "label": "in-depth",
 "why": "Academic monetary policy paper."
 },
+"dp22240 reducing mental-health stigma and encouraging help-seeking: a randomized online intervention in spain": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "minor",
+"why": "Off-topic mental health paper."
+},
+"dp22241 the intrinsic valuation of biodiversity loss": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "minor",
+"why": "Academic paper unrelated to central banks."
+},
 "dravida munnetra kazhagam backs delimitation bill causing political speculation": {
 "date": "2026-11-30",
 "impact": 2,
@@ -3586,6 +3646,12 @@
 "impact": 2,
 "label": "opinion",
 "why": "Former Fed official's view, no decision."
+},
+"duffy refuses to pressure dhs to end ice arrests at airports: 'i don't run ice'": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "news",
+"why": "ICE airport arrests continue; marginal relevance to visa holders traveling."
 },
 "duoedit: a unified local video editing model learning only two primitive operators": {
 "date": "2026-12-03",
@@ -3982,6 +4048,12 @@
 "impact": 5,
 "label": "news",
 "why": "Record $1.2B seed for Jeff Dean's AI-for-science lab."
+},
+"ex-google chief scientist jeff dean's ai startup discovery loop raises $1.2 billion in seed round": {
+"date": "2026-12-03",
+"impact": 5,
+"label": "news",
+"why": "Record $1.2B seed for Jeff Dean's AI-for-science startup; major talent and capital signal."
 },
 "ex-minister thangaraj loses party post as dmk cracks whip on dissent over support to delimitation bill": {
 "date": "2026-12-01",
@@ -5717,6 +5789,12 @@
 "label": "news",
 "why": "Settlement-driven algorithm opt-out for teens sets a recommender regulation precedent."
 },
+"instagram ups enforcement of ai content labeling": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "Meta tightening AI-content labels affects feed ranking and creator policy."
+},
 "interest to take 29 cents of every federal dollar by 2037, model says": {
 "date": "2026-12-02",
 "impact": 4,
@@ -6298,6 +6376,12 @@
 "impact": 3,
 "label": "news",
 "why": "An imminent major missile strike on Kyiv is expected."
+},
+"lalu 'upset,' rjd weighs action against mps who backed delimitation bill": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "minor",
+"why": "Intra-party RJD discipline fallout from delimitation vote."
 },
 "last-ditch attempt to dissuade stalin, pawar on delimitation: mamata, gandhis fly to chennai, mumbai": {
 "date": "2026-11-30",
@@ -6935,6 +7019,12 @@
 "label": "news",
 "why": "Proposal only; no enacted change."
 },
+"new jersey port blocks russian fuel tankers as governor mikie sherrill slams trump’s deal with putin as ‘illegal’": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "State defiance of Trump-Putin diesel deal signals sanctions erosion and energy-market friction."
+},
 "new open-source linux nvidia gpu driver unlocks hidden performance and features": {
 "date": "2026-12-03",
 "impact": 2,
@@ -7445,11 +7535,23 @@
 "label": "news",
 "why": "Progress on OpenAI's custom chips and data-center capacity."
 },
+"openai slapped with a human rights complaint over its climate pollution": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "news",
+"why": "Non-binding UN complaint on OpenAI data-center emissions."
+},
 "openembed: a family of frontier multimodal embedding models with open data, code, and weights": {
 "date": "2026-12-03",
 "impact": 3,
 "label": "in-depth",
 "why": "Fully open multimodal embeddings, directly usable for recsys retrieval."
+},
+"operation economic outcast targets uae branches of pakistan-based bank": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "US sanctions on Pakistani bank branches over Iran trade; regional financial pressure."
 },
 "opinion: fulcher on debt ceiling: ‘we have the leverage’": {
 "date": "2026-12-03",
@@ -8308,6 +8410,12 @@
 "impact": 2,
 "label": "news",
 "why": "Same Xpeng AI strategy story as #9."
+},
+"roger healthcare raises $30m series a to expand home health ai": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "minor",
+"why": "Small vertical healthcare AI Series A."
 },
 "roger healthcare raises $30m to give home health workers breathing room": {
 "date": "2026-12-03",
@@ -10049,6 +10157,12 @@
 "label": "news",
 "why": "India among highest proposed tariffs; overlaps tariff coverage."
 },
+"vijay government winds up committee on centre-state relations": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "Tamil Nadu drops Centre-State relations panel, shifting federalism push under new government."
+},
 "visa bulletin for december: f2a category sees limited progress, state department warns of potential setbacks. what does this mean for cuban families?": {
 "date": "2026-11-29",
 "impact": 1,
@@ -10355,6 +10469,12 @@
 "label": "opinion",
 "why": "Partisan speculation."
 },
+"with ‘traitor’ graffiti, youth congress workers deface dmk’s kanimozhi house": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "minor",
+"why": "Duplicate of graffiti arrests story."
+},
 "women's reservation bill: pm modi vows to push 33% quota as parliament prepares for big test": {
 "date": "2026-11-29",
 "impact": 2,
@@ -10378,6 +10498,18 @@
 "impact": 3,
 "label": "opinion",
 "why": "Jaishankar's view of the global order and India's tech positioning."
+},
+"world news in brief: türk condemns myanmar airstrikes, ebola deaths top 6,000 in dr congo, deadly school blast in afghanistan": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "news",
+"why": "Roundup; Ebola toll notable but brief."
+},
+"world’s deepest lake sends telltale climate signals as un water conference nears": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "minor",
+"why": "Exhibit feature, no policy content."
 },
 "wti crude oil settles at $86.41, up 4.87%. can buyers carry it to $89?": {
 "date": "2026-12-02",
@@ -10576,6 +10708,12 @@
 "impact": 4,
 "label": "in-depth",
 "why": "Federalism and regional-equity concerns of the redistribution, set out analytically."
+},
+"‘voting for delimitation does not mean supporting bjp’: misa bharti defiant amid row": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "rhetoric",
+"why": "Politician defends vote; no decision involved."
 },
 "‘wake up or regret it for life’: ravi kishan tears into opposition over delimitation bill - watch": {
 "date": "2026-12-01",
