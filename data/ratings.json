@@ -899,6 +899,12 @@
 "label": "opinion",
 "why": "Gerrymandering concerns raised, citing Assam and J&K."
 },
+"acc pli scheme": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "minor",
+"why": "Headline only, with no detail on any change to the battery PLI scheme."
+},
 "accurate scientific data curation and citation verification with google antigravity": {
 "date": "2026-12-02",
 "impact": 2,
@@ -2801,6 +2807,12 @@
 "label": "news",
 "why": "Spain shifts right with Vox, changing EU political balance."
 },
+"constitution 132nd amendment bill on delimitation crosses rajya sabha by 177-65": {
+"date": "2026-12-03",
+"impact": 5,
+"label": "news",
+"why": "Delimitation law passed by Parliament reshapes Lok Sabha seats and the federal balance of power for decades."
+},
 "consultation on draft telecom commercial communications customer preference (third amendment) regulations, 2026.": {
 "date": "2026-11-30",
 "impact": 3,
@@ -3683,6 +3695,12 @@
 "label": "promo",
 "why": "Product launch for edge vision hardware; narrow relevance."
 },
+"ead automatic extension rule faces class action in boston": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "Legal challenge could restore EAD auto-extensions, which affect H-4 and other Indian work permit holders."
+},
 "eam jaishankar advocates safe maritime routes, diplomacy at east asia summit": {
 "date": "2026-11-29",
 "impact": 2,
@@ -3779,6 +3797,12 @@
 "label": "news",
 "why": "ECB member signals a likely hike."
 },
+"ecb’s lane backs another rate hike as inflation peak nears": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "ECB chief economist backing another hike signals the direction of eurozone policy."
+},
 "economists divided over 25 or 50 bps rbi rate hike as mpc begins three-day december policy review": {
 "date": "2026-12-02",
 "impact": 4,
@@ -3832,6 +3856,12 @@
 "impact": 3,
 "label": "news",
 "why": "Collapse of Israel's unity talks prolongs the government crisis, which affects Iran policy."
+},
+"eisenkot’s push to form israel government leaves bennett isolated": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "news",
+"why": "Israeli coalition talks matter for the region, but there is no India angle for this section."
 },
 "elliott schuchardt warns that brics can collapse the dollar": {
 "date": "2026-12-01",
@@ -5483,6 +5513,12 @@
 "label": "news",
 "why": "RBI eases CRR daily maintenance, improving bank liquidity management in India."
 },
+"india central bank tightens norms for small finance banks seeking universal lender licences": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "Tighter eligibility for small finance banks moving to universal licences changes India's banking sector structure."
+},
 "india continues us trade talks, eyes early 2027 rollout of eu fta": {
 "date": "2026-11-29",
 "impact": 4,
@@ -5639,6 +5675,12 @@
 "label": "news",
 "why": "Repeat of Goyal deal-near-done claim."
 },
+"india-us trade deal: why a 17% tariff could leave indian exporters behind 52 economies, gtri explains": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "in-depth",
+"why": "GTRI analysis of how a 17% US tariff would hurt India's export competitiveness."
+},
 "india-us trade talks still on, eu fta to start from early 2027: centre": {
 "date": "2026-11-30",
 "impact": 3,
@@ -5728,6 +5770,12 @@
 "impact": 2,
 "label": "rhetoric",
 "why": "Diplomatic spat shows India–Bangladesh ties fraying; no policy action taken."
+},
+"india’s technology services sector can scale to $750–850 billion by 2035: niti aayog": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "minor",
+"why": "Government compendium that largely promotes its own record; little new policy."
 },
 "indonesia weighs first subsidised fuel price hike in five years": {
 "date": "2026-11-29",
@@ -6923,6 +6971,12 @@
 "label": "minor",
 "why": "Routine price forecast."
 },
+"naval chief was killed during saudi exercise, syria says, as houthis claim attack": {
+"date": "2026-12-03",
+"impact": 4,
+"label": "news",
+"why": "Houthi strike on Saudi bases killing Syrian officers marks a Gulf escalation with oil-risk implications."
+},
 "nbr reduces import tax on fruits | nbr cuts import tariffs on dates, apples and oranges": {
 "date": "2026-12-02",
 "impact": 1,
@@ -7277,6 +7331,12 @@
 "label": "minor",
 "why": "Duplicate."
 },
+"oil prices fall as u.s. inventories rise and production hits record high": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "news",
+"why": "Routine price move driven by US inventory and supply data."
+},
 "oil prices fall despite supply risks through the strait of hormuz — oilprice": {
 "date": "2026-12-03",
 "impact": 2,
@@ -7348,6 +7408,12 @@
 "impact": 2,
 "label": "news",
 "why": "Repeats the monthly slump story."
+},
+"oil prices stay high: can nog fully capture the earnings upside?": {
+"date": "2026-12-03",
+"impact": 1,
+"label": "promo",
+"why": "Stock-tip piece on a single company."
 },
 "oil prices: triple-digit crude possible as supply risks mount": {
 "date": "2026-11-30",
@@ -8687,6 +8753,12 @@
 "label": "in-depth",
 "why": "Raises doubts about how much enterprise agent revenue is really being made."
 },
+"salesforce stops reporting annual recurring revenue from ai products": {
+"date": "2026-12-03",
+"impact": 3,
+"label": "news",
+"why": "Salesforce dropping AI revenue reporting raises doubts about how real enterprise AI monetisation is."
+},
 "samsung e&a jumps 8% on 3.6 trillion won order, aa- credit rating": {
 "date": "2026-12-03",
 "impact": 1,
@@ -9016,6 +9088,12 @@
 "impact": 1,
 "label": "minor",
 "why": "Local US state production news."
+},
+"statistically optimal and near linear time hypothesis selection": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "in-depth",
+"why": "Narrow learning-theory result, not directly tied to LLMs or recommender systems."
 },
 "steering what vlms should see beyond the limits of prompting": {
 "date": "2026-12-03",
@@ -9658,6 +9736,12 @@
 "impact": 1,
 "label": "opinion",
 "why": "Partisan opinion that repeats earlier coverage."
+},
+"trump’s tariffs and the shrinking space for economic development": {
+"date": "2026-12-03",
+"impact": 2,
+"label": "opinion",
+"why": "Generic opinion piece on tariffs from a low-quality outlet."
 },
 "trump’s tariffs have become america’s new normal": {
 "date": "2026-11-29",

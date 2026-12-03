@@ -336,6 +336,13 @@
     "source_id": "fdd"
    }
   ],
+  "aflcmc.af.mil": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/first-b-52-bombers-now-undergoing-engine-replacement-ps-120326",
+    "source_id": "national_interest"
+   }
+  ],
   "afp.com": [
    {
     "date": "2026-11-26",
@@ -348,6 +355,13 @@
     "date": "2026-12-01",
     "post": "https://latent.space/p/canva/",
     "source_id": "latent_space"
+   }
+  ],
+  "africom.mil": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/us-navy-destroyer-joint-operations-french-navy-ps-120326",
+    "source_id": "national_interest"
    }
   ],
   "agentfield.ai": [
@@ -441,6 +455,13 @@
    {
     "date": "2026-11-21",
     "post": "https://nationalinterest.org/blog/energy-world/the-west-is-financing-an-energy-transition-china-and-russia-could-dominate",
+    "source_id": "national_interest"
+   }
+  ],
+  "ainonline.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/belgium-buying-new-isr-drones-from-america-more-nato-countries-will-follow-ps-120226",
     "source_id": "national_interest"
    }
   ],
@@ -790,6 +811,13 @@
     "source_id": "platformer"
    }
   ],
+  "apple.news": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
+   }
+  ],
   "appropriations.senate.gov": [
    {
     "date": "2026-11-25",
@@ -884,6 +912,13 @@
     "source_id": "national_interest"
    }
   ],
+  "armscontrol.org": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/energy-world/congress-should-reject-donald-trumps-nuclear-deal-with-saudi-arabia-heres-why",
+    "source_id": "national_interest"
+   }
+  ],
   "army.edu": [
    {
     "date": "2026-11-29",
@@ -925,6 +960,20 @@
     "date": "2026-12-04",
     "post": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
     "source_id": "interconnects"
+   }
+  ],
+  "asa.gov.au": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/another-us-navy-submarine-just-finished-maintenance-in-australia-ps-120226",
+    "source_id": "national_interest"
+   }
+  ],
+  "asaninst.org": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/how-opcon-transfer-upgrade-us-south-korea-alliance",
+    "source_id": "national_interest"
    }
   ],
   "asianbankingandfinance.net": [
@@ -1016,6 +1065,13 @@
     "date": "2026-11-25",
     "post": "https://www.propublica.org/article/ambetter-prior-authorization-denials",
     "source_id": "propublica"
+   }
+  ],
+  "avinc.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/us-military-protect-satellites-space-company-trying-100-million-hk-120226",
+    "source_id": "national_interest"
    }
   ],
   "aws.amazon.com": [
@@ -1457,6 +1513,13 @@
     "source_id": "latent_space"
    }
   ],
+  "blogs.nvidia.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
+   }
+  ],
   "bls.gov": [
    {
     "date": "2026-11-20",
@@ -1634,6 +1697,13 @@
    {
     "date": "2026-11-28",
     "post": "https://nationalinterest.org/blog/techland/why-newly-empowered-democrats-should-be-cautious-about-limiting-ai",
+    "source_id": "national_interest"
+   }
+  ],
+  "businesswire.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/us-military-protect-satellites-space-company-trying-100-million-hk-120226",
     "source_id": "national_interest"
    }
   ],
@@ -1925,6 +1995,13 @@
     "source_id": "gateway_house"
    }
   ],
+  "cessna.txtav.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/why-finland-buying-up-private-jets-for-air-force-hk-120326",
+    "source_id": "national_interest"
+   }
+  ],
   "cftni.org": [
    {
     "date": "2026-11-22",
@@ -2096,6 +2173,13 @@
     "source_id": "latent_space"
    }
   ],
+  "cisa.gov": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
+   }
+  ],
   "cityam.com": [
    {
     "date": "2026-12-02",
@@ -2195,6 +2279,31 @@
    {
     "date": "2026-11-30",
     "post": "https://nationalinterest.org/blog/buzz/did-north-korea-really-just-cut-off-military-aid-to-russia-ps-112926",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/us-navy-destroyer-joint-operations-french-navy-ps-120326",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/first-b-52-bombers-now-undergoing-engine-replacement-ps-120326",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/uks-royal-navy-working-drone-mothership-ps-120226",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/belgium-buying-new-isr-drones-from-america-more-nato-countries-will-follow-ps-120226",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/another-us-navy-submarine-just-finished-maintenance-in-australia-ps-120226",
     "source_id": "national_interest"
    }
   ],
@@ -2449,6 +2558,11 @@
     "date": "2026-12-02",
     "post": "https://www.fdd.org/analysis/dont-let-turkey-shift-its-s-400-problem-to-saudi-arabia/",
     "source_id": "fdd"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/energy-world/congress-should-reject-donald-trumps-nuclear-deal-with-saudi-arabia-heres-why",
+    "source_id": "national_interest"
    }
   ],
   "connect.chronicle.com": [
@@ -2666,6 +2780,11 @@
     "date": "2026-11-23",
     "post": "https://www.chinatalk.media/p/the-role-of-ai-in-enforcing-chinas",
     "source_id": "chinatalk"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
    }
   ],
   "csmonitor.com": [
@@ -2694,6 +2813,13 @@
     "date": "2026-11-21",
     "post": "https://latent.space/p/formal-verification/",
     "source_id": "latent_space"
+   }
+  ],
+  "cybercom.mil": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
    }
   ],
   "cyberintelligence.institute": [
@@ -2866,6 +2992,13 @@
     "source_id": "national_interest"
    }
   ],
+  "defence-industry.eu": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/why-finland-buying-up-private-jets-for-air-force-hk-120326",
+    "source_id": "national_interest"
+   }
+  ],
   "defence24.com": [
    {
     "date": "2026-11-20",
@@ -2882,6 +3015,13 @@
    {
     "date": "2026-11-28",
     "post": "https://nationalinterest.org/blog/buzz/why-nato-must-build-up-deep-strike-munitions-arsenal",
+    "source_id": "national_interest"
+   }
+  ],
+  "defense.gov": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/how-opcon-transfer-upgrade-us-south-korea-alliance",
     "source_id": "national_interest"
    }
   ],
@@ -2951,6 +3091,13 @@
     "date": "2026-11-20",
     "post": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
     "source_id": "simon_willison"
+   }
+  ],
+  "devblogs.microsoft.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
    }
   ],
   "dfccil.com": [
@@ -3768,6 +3915,13 @@
     "source_id": "employ_america"
    }
   ],
+  "flightglobal.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/why-finland-buying-up-private-jets-for-air-force-hk-120326",
+    "source_id": "national_interest"
+   }
+  ],
   "fmprc.gov.cn": [
    {
     "date": "2026-11-25",
@@ -3872,6 +4026,31 @@
     "date": "2026-12-04",
     "post": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
     "source_id": "chinatalk"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/us-navy-destroyer-joint-operations-french-navy-ps-120326",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/first-b-52-bombers-now-undergoing-engine-replacement-ps-120326",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/uks-royal-navy-working-drone-mothership-ps-120226",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/belgium-buying-new-isr-drones-from-america-more-nato-countries-will-follow-ps-120226",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/another-us-navy-submarine-just-finished-maintenance-in-australia-ps-120226",
+    "source_id": "national_interest"
    }
   ],
   "forbes.com.au": [
@@ -4108,6 +4287,13 @@
     "source_id": "latent_space"
    }
   ],
+  "ga-asi.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/belgium-buying-new-isr-drones-from-america-more-nato-countries-will-follow-ps-120226",
+    "source_id": "national_interest"
+   }
+  ],
   "gain.inl.gov": [
    {
     "date": "2026-11-25",
@@ -4152,6 +4338,11 @@
    {
     "date": "2026-11-28",
     "post": "https://nationalinterest.org/blog/energy-world/how-donald-trump-can-finally-solve-americas-nuclear-waste-problem",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
     "source_id": "national_interest"
    }
   ],
@@ -4286,6 +4477,13 @@
     "source_id": "chinatalk"
    }
   ],
+  "global.eai.or.kr": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/how-opcon-transfer-upgrade-us-south-korea-alliance",
+    "source_id": "national_interest"
+   }
+  ],
   "globalaffairs.org": [
    {
     "date": "2026-11-20",
@@ -4357,6 +4555,13 @@
     "date": "2026-11-30",
     "post": "https://unherd.com/2026/11/how-evangelicals-crashed-the-gop/?edition=us",
     "source_id": "unherd"
+   }
+  ],
+  "googleprojectzero.blogspot.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
    }
   ],
   "gov.ca.gov": [
@@ -4461,6 +4666,11 @@
     "date": "2026-11-28",
     "post": "https://nationalinterest.org/blog/energy-world/how-donald-trump-can-finally-solve-americas-nuclear-waste-problem",
     "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/energy-world/congress-should-reject-donald-trumps-nuclear-deal-with-saudi-arabia-heres-why",
+    "source_id": "national_interest"
    }
   ],
   "gq.com": [
@@ -4468,6 +4678,13 @@
     "date": "2026-11-28",
     "post": "https://www.thefp.com/p/tgif-a-gratitude-special-jensen-huang-nvidia-holiday-season",
     "source_id": "free_press"
+   }
+  ],
+  "grants.gov": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
    }
   ],
   "graphicmedicine.org": [
@@ -4502,6 +4719,13 @@
    {
     "date": "2026-11-21",
     "post": "https://nationalinterest.org/blog/middle-east-watch/how-european-sanctions-on-israeli-west-bank-settlements-fall-short",
+    "source_id": "national_interest"
+   }
+  ],
+  "gurufocus.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/us-military-protect-satellites-space-company-trying-100-million-hk-120226",
     "source_id": "national_interest"
    }
   ],
@@ -4557,6 +4781,16 @@
    {
     "date": "2026-11-28",
     "post": "https://nationalinterest.org/blog/buzz/uk-just-gave-huntington-ingalls-186-million-for-new-minesweeping-drones-hk-112526",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/why-finland-buying-up-private-jets-for-air-force-hk-120326",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/us-military-protect-satellites-space-company-trying-100-million-hk-120226",
     "source_id": "national_interest"
    }
   ],
@@ -4663,6 +4897,13 @@
     "source_id": "newcomer"
    }
   ],
+  "homeland.house.gov": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
+   }
+  ],
   "hongkongfp.com": [
    {
     "date": "2026-11-23",
@@ -4727,6 +4968,13 @@
     "date": "2026-12-01",
     "post": "https://robohub.org/why-do-some-robots-feel-creepy-we-deliberately-built-one-to-find-out/",
     "source_id": "robohub"
+   }
+  ],
+  "huntress.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
    }
   ],
   "hurriyetdailynews.com": [
@@ -4805,6 +5053,13 @@
     "date": "2026-12-04",
     "post": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
     "source_id": "latent_space"
+   }
+  ],
+  "iaea.org": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/energy-world/congress-should-reject-donald-trumps-nuclear-deal-with-saudi-arabia-heres-why",
+    "source_id": "national_interest"
    }
   ],
   "iais.uz": [
@@ -4941,6 +5196,11 @@
     "date": "2026-12-04",
     "post": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
     "source_id": "chinatalk"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
    }
   ],
   "iiss.org": [
@@ -5053,6 +5313,13 @@
     "source_id": "gateway_house"
    }
   ],
+  "industry.gov.au": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
+   }
+  ],
   "industrydocuments.ucsf.edu": [
    {
     "date": "2026-12-02",
@@ -5126,6 +5393,11 @@
     "date": "2026-11-20",
     "post": "https://nationalinterest.org/blog/buzz/the-holes-in-trumps-iran-blockade-run-through-armenia",
     "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/energy-world/congress-should-reject-donald-trumps-nuclear-deal-with-saudi-arabia-heres-why",
+    "source_id": "national_interest"
    }
   ],
   "intercom.com": [
@@ -5164,6 +5436,13 @@
     "date": "2026-12-02",
     "post": "https://www.theatlantic.com/international/2026/12/blob-foreign-policy-establishment/689607/?utm_source=feed",
     "source_id": "atlantic_intl"
+   }
+  ],
+  "interpret.csis.org": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
    }
   ],
   "investing.com": [
@@ -5657,6 +5936,13 @@
     "date": "2026-12-02",
     "post": "https://www.fdd.org/analysis/policy-briefs/u-s-sanctions-disrupt-iranian-flights-into-turkey-but-enforcement-gaps-remain/",
     "source_id": "fdd"
+   }
+  ],
+  "keia.org": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/how-opcon-transfer-upgrade-us-south-korea-alliance",
+    "source_id": "national_interest"
    }
   ],
   "kennethreitz.org": [
@@ -6290,6 +6576,13 @@
     "source_id": "fdd"
    }
   ],
+  "mangiarotti.it": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/energy-world/congress-should-reject-donald-trumps-nuclear-deal-with-saudi-arabia-heres-why",
+    "source_id": "national_interest"
+   }
+  ],
   "maptap.gg": [
    {
     "date": "2026-11-24",
@@ -6309,6 +6602,20 @@
     "date": "2026-11-24",
     "post": "https://phillipspobrien.substack.com/p/the-ukrainian-strategic-air-campaign",
     "source_id": "phillips_obrien"
+   }
+  ],
+  "markets.ft.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/us-military-protect-satellites-space-company-trying-100-million-hk-120226",
+    "source_id": "national_interest"
+   }
+  ],
+  "markwgoodman.substack.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/energy-world/congress-should-reject-donald-trumps-nuclear-deal-with-saudi-arabia-heres-why",
+    "source_id": "national_interest"
    }
   ],
   "marvelcinematicuniverse.fandom.com": [
@@ -6397,6 +6704,23 @@
     "date": "2026-12-02",
     "post": "https://www.propublica.org/article/kratom-lobbying-autopsy-state-laws",
     "source_id": "propublica"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/how-opcon-transfer-upgrade-us-south-korea-alliance",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/belgium-buying-new-isr-drones-from-america-more-nato-countries-will-follow-ps-120226",
+    "source_id": "national_interest"
+   }
+  ],
+  "media.txtav.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/why-finland-buying-up-private-jets-for-air-force-hk-120326",
+    "source_id": "national_interest"
    }
   ],
   "mediawiki.org": [
@@ -6423,6 +6747,13 @@
     "date": "2026-12-04",
     "post": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
     "source_id": "chinatalk"
+   }
+  ],
+  "merkley.senate.gov": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/energy-world/congress-should-reject-donald-trumps-nuclear-deal-with-saudi-arabia-heres-why",
+    "source_id": "national_interest"
    }
   ],
   "metapoinfos.hautetfort.com": [
@@ -6521,6 +6852,13 @@
     "date": "2026-12-01",
     "post": "https://unherd.com/2026/12/national-populism-will-redefine-the-west/?edition=us",
     "source_id": "unherd"
+   }
+  ],
+  "mil.be": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/belgium-buying-new-isr-drones-from-america-more-nato-countries-will-follow-ps-120226",
+    "source_id": "national_interest"
    }
   ],
   "militarnyi.com": [
@@ -6837,6 +7175,18 @@
     "source_id": "national_interest"
    }
   ],
+  "navy.mil": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/us-navy-destroyer-joint-operations-french-navy-ps-120326",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/another-us-navy-submarine-just-finished-maintenance-in-australia-ps-120226",
+    "source_id": "national_interest"
+   }
+  ],
   "nbcnews.com": [
    {
     "date": "2026-11-20",
@@ -6983,6 +7333,31 @@
     "date": "2026-11-30",
     "post": "https://nationalinterest.org/blog/buzz/did-north-korea-really-just-cut-off-military-aid-to-russia-ps-112926",
     "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/us-navy-destroyer-joint-operations-french-navy-ps-120326",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/first-b-52-bombers-now-undergoing-engine-replacement-ps-120326",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/uks-royal-navy-working-drone-mothership-ps-120226",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/belgium-buying-new-isr-drones-from-america-more-nato-countries-will-follow-ps-120226",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/another-us-navy-submarine-just-finished-maintenance-in-australia-ps-120226",
+    "source_id": "national_interest"
    }
   ],
   "news.okstate.edu": [
@@ -7048,6 +7423,13 @@
     "date": "2026-11-23",
     "post": "https://www.chinatalk.media/p/the-role-of-ai-in-enforcing-chinas",
     "source_id": "chinatalk"
+   }
+  ],
+  "news.tv5.com.ph": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
    }
   ],
   "news.usni.org": [
@@ -7343,6 +7725,11 @@
     "date": "2026-12-04",
     "post": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
     "source_id": "latent_space"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
    }
   ],
   "ntsb.gov": [
@@ -7350,6 +7737,13 @@
     "date": "2026-11-24",
     "post": "https://www.exponentialview.co/p/monday-data-turbulence-is-getting-weirder",
     "source_id": "exponential_view"
+   }
+  ],
+  "nvidia.custhelp.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
    }
   ],
   "nvidianews.nvidia.com": [
@@ -7897,6 +8291,11 @@
     "date": "2026-11-25",
     "post": "https://www.fdd.org/analysis/eisenkot-nears-government-formation-deadline-hamas-and-other-groups-violate-ceasefire-20-times-nov-6-24/",
     "source_id": "fdd"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
    }
   ],
   "pilotlink.com": [
@@ -8116,6 +8515,11 @@
     "date": "2026-12-04",
     "post": "https://www.gatewayhouse.in/korea-india-cooperation-in-development-finance/",
     "source_id": "gateway_house"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/belgium-buying-new-isr-drones-from-america-more-nato-countries-will-follow-ps-120226",
+    "source_id": "national_interest"
    }
   ],
   "proekt.media": [
@@ -8528,6 +8932,13 @@
     "source_id": "exponential_view"
    }
   ],
+  "royalnavy.mod.uk": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/uks-royal-navy-working-drone-mothership-ps-120226",
+    "source_id": "national_interest"
+   }
+  ],
   "rp.pl": [
    {
     "date": "2026-11-20",
@@ -8594,6 +9005,11 @@
     "date": "2026-11-25",
     "post": "https://www.employamerica.org/expanding-energy-production/fission-possible-part-i-new-nuclear-can-pencil-with-better-policy-implementation/",
     "source_id": "employ_america"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
    }
   ],
   "s206.q4cdn.com": [
@@ -9253,6 +9669,11 @@
     "date": "2026-12-04",
     "post": "https://www.fdd.org/analysis/washington-should-think-twice-before-arming-syria/",
     "source_id": "fdd"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
    }
   ],
   "static.pib.gov.in": [
@@ -10269,6 +10690,13 @@
     "source_id": "unherd"
    }
   ],
+  "unit42.paloaltonetworks.com": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
+   }
+  ],
   "unitracker.aspi.org.au": [
    {
     "date": "2026-11-23",
@@ -10333,6 +10761,13 @@
     "source_id": "national_interest"
    }
   ],
+  "usfk.mil": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/how-opcon-transfer-upgrade-us-south-korea-alliance",
+    "source_id": "national_interest"
+   }
+  ],
   "usni.org": [
    {
     "date": "2026-11-21",
@@ -10390,6 +10825,13 @@
     "date": "2026-11-21",
     "post": "https://unherd.com/2026/11/why-tech-bros-disdain-humanity/?edition=us",
     "source_id": "unherd"
+   }
+  ],
+  "vienna.usmission.gov": [
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/energy-world/congress-should-reject-donald-trumps-nuclear-deal-with-saudi-arabia-heres-why",
+    "source_id": "national_interest"
    }
   ],
   "vineyardwind.com": [
@@ -10464,6 +10906,11 @@
     "date": "2026-12-04",
     "post": "https://www.fdd.org/analysis/pentagon-delays-europe-force-posture-review-after-year-of-unpredictable-cuts/",
     "source_id": "fdd"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/buzz/belgium-buying-new-isr-drones-from-america-more-nato-countries-will-follow-ps-120226",
+    "source_id": "national_interest"
    }
   ],
   "warcosts.org": [
@@ -10681,6 +11128,11 @@
     "date": "2026-12-04",
     "post": "https://www.gatewayhouse.in/apec-amid-great-power-rivalries/",
     "source_id": "gateway_house"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/techland/why-securing-american-ai-requires-more-than-restricting-chips",
+    "source_id": "national_interest"
    }
   ],
   "whitehouse.senate.gov": [
@@ -10760,6 +11212,11 @@
    {
     "date": "2026-11-28",
     "post": "https://nationalinterest.org/blog/energy-world/how-donald-trump-can-finally-solve-americas-nuclear-waste-problem",
+    "source_id": "national_interest"
+   },
+   {
+    "date": "2026-12-04",
+    "post": "https://nationalinterest.org/blog/energy-world/congress-should-reject-donald-trumps-nuclear-deal-with-saudi-arabia-heres-why",
     "source_id": "national_interest"
    }
   ],
@@ -25119,6 +25576,51 @@
     ],
     "title": "The Future of Monetarism after Milton Friedman",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbl9WOUdHaFltUWZiakJIV0w4YmJVQUNyVG02Sm5uUHlHLUZYOTdfcGRiX2dxMUdNN05EOVZ2aDV6ZnBVQ0M2MWVDZjl6djBHcmZieWVEa1pkeWpPX2FwdWtieEJjSFNCN2JaQzRzUEhxM0FOQkMxT0JmbTRucFJiMTVsb1RsM3pFZTE4bG5BazF1RFBCQUE?oc=5"
+   },
+   {
+    "date": "2026-12-04",
+    "outlet": "St. Louis Fed",
+    "sections": [
+     "finance.central_banks"
+    ],
+    "title": "Banker's Magazine: September 1884, Vol. XXXIX, No. 3",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVUpyQzl3NFlRclJldU8wMzU3WGxhQzBZZmtWd3lOMTJaSFNCTzJpMVpURVk2ZkNmRnFpVDhtaXJDU0x1Ynp1UUh0eXRFVUtGLWxjSGJOdXptZkhscW5OT1ZQd0ljMnk0YjNaX2FMcEZjc2k1YmJFMVJUNl9JbURIMmtSeUlZZlUxN2JUQQ?oc=5"
+   },
+   {
+    "date": "2026-12-04",
+    "outlet": "St. Louis Fed",
+    "sections": [
+     "finance.central_banks"
+    ],
+    "title": "Banker's Magazine: January 1885, Vol. XXXIX, No. 7",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbWlUdHdLQWhmUERhdU5NMmo5UXZWWjI4RHpHX0JSZ1VrSzZ3TkNzY0tXWjFvOFp5dmkzYnJhLVZRUUlCRHNkeTdSbXdhY2tPY3BhY2twUGZLcGRhNUtIaHpWdnJsOVZhUG9HVlhEZ28zZzMxYzJ4TExUYlpjZTJzQjN1NlVDM0xsZGlCbg?oc=5"
+   },
+   {
+    "date": "2026-12-04",
+    "outlet": "St. Louis Fed",
+    "sections": [
+     "finance.central_banks"
+    ],
+    "title": "Banker's Magazine: May 1879, Vol. XXXIII, No. 11 (Vol. XIII, Third Series. No. 11)",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd3dvVGt4RnpNNmlGRjJMNFA5WUVpbi14b3d5cW9NRDRvNE5CdnQ4eFVrUjBfVmkwUWpFNk9CZEMxbHY5blRVRGVUX0hXMlhzOURMZTVrUlN3ZE5JVE1iWlRzSkNwSDZ5YU0yeUl1aTl4T1NKaU41NkNBSFVEQ2xvZjUxaW4wc3ZSeU9DZw?oc=5"
+   },
+   {
+    "date": "2026-12-04",
+    "outlet": "St. Louis Fed",
+    "sections": [
+     "finance.central_banks"
+    ],
+    "title": "Banker's Magazine: September 1880, Vol. XXXV, No. 3 (Vol. XV, Third Series. No. 3)",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZHNsWGFlaEZ4a0NXZ0lSV29aZU5MOWNGTndRSUMwZ3E5WFlvWFdGX2xyZjQ3VG9pVkJXVVhNbFlpUl94cnRwU3IyNlpzSEZscmNNc1lkRFdjT25uZ0hSamNHZks3LVQ1bEZoZFVybENxZkMtaHBSUHN1bUs2akFsMktqTEgwN2FtbFlMNA?oc=5"
+   },
+   {
+    "date": "2026-12-04",
+    "outlet": "St. Louis Fed",
+    "sections": [
+     "finance.central_banks"
+    ],
+    "title": "Bankers Monthly: June 1929, Volume 46, Number 6",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSHZSQ3dhZ216NElRb18wa0g0UWFSSjlTZ2VIUzhCek5LMVBCbEV3cnZ0M0kxQTN4V2c2NGxlekswSXJfY2oxM1JRc3FLcGtqNnBFS0sxLTlHdzBMcG9VYkRyNlFzblJ4TUxJM2JvT3ZvRjg2aWMyREZCd3hnXzJBZ0xJNElTVWVkVEtn?oc=5"
    }
   ],
   "fred.stlouisfed.org": [
@@ -28197,6 +28699,15 @@
     ],
     "title": "India-US Trade Deal Nears Completion",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TYXNIakdoU203V1lDVkMyVE16LUVOSldnVndUN2tRNWkzUHgxSndsSkRLTzM0ekJlUW13QWFpN2ktY3BHYmlqSjk2ZHpRcEgweEVZT3B3X2RiM1FlaUpRSjA5Q1Y4alNTRDJLeHliR2VVdFNDZDhWcjN3?oc=5"
+   },
+   {
+    "date": "2026-12-04",
+    "outlet": "India Business Trade",
+    "sections": [
+     "finance.fiscal"
+    ],
+    "title": "India-US trade deal: Why a 17% tariff could leave Indian exporters behind 52 economies, GTRI explains",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOHRkbXdGN1dZNUswb1VIWDl2RGRibEtxeDZ1U19Sb25ic2NvelpvMWlNX1lVaDluZ3VpWE9sbkhJVHVtYU8wTW16LUg1UUUzVkJIdVlNUldxOXNSeEZpLWVLN0MzaFJ3Z3drcTBOa0Y2M1JUMnNFTk45a21NejZLdldqczM2SzRUb1BpOTc4QXEtUHdpOEktMi1kZGJtR1ZlT1h6am85MUdhN2lTcmlraVJIR1BoV0hBdkJSMnlYa3JUc05xOFlTZm45clY?oc=5"
    }
   ],
   "indiaeducationdiary.in": [
@@ -31954,6 +32465,15 @@
     ],
     "title": "Jed Cartwright set to land Super League return with shock transfer",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3VjektfWk9zWTdPUkplVzJHdGVwaDlBQ2E5aEtXQzE0dHhJZXZnd0FrVFBpaTBSeDJILWFZVHRueVVOdkJBLVFXR1ZlUzFQeWlybWhBSFh3XzdZMGpOdVYwa1RTOGNZVFdIN1ZXc090c1ZMMkdIbjMyNUt2blgzZ2RXWFk?oc=5"
+   },
+   {
+    "date": "2026-12-04",
+    "outlet": "Love Rugby League",
+    "sections": [
+     "football.transfers"
+    ],
+    "title": "Super League ins and outs: Every confirmed transfer for 2027",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYQjhQTDB0WTY2dEZrZndpN2psMnBhOTdMRmhPYWNUN081ZU4xRkpvaHloYVhYQmNrdm9uWGtVMk9oUUExQ3o5aFcwOGlRNjJzckJIWUpkMFVULXNDT1JFWG9sYVBxSGczaWhWTnRELWVlX0tzTlE?oc=5"
    }
   ],
   "lufkindailynews.com": [
@@ -40534,6 +41054,15 @@
     ],
     "title": "New Delhi: Jaishankar Attends Global Technology Summit #Gallery",
     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOajVEMF9QY2d1UG01VGY5ZmNEVUZiQkRrZFZtOTVodkNONUdGbmdwRE13cUZPcmkwcW53dHdtcFBRQ0dnWGlIdThYRU1ocFR2WGp0aGFxdHNsV2Z2emV1ODJtX1ZSY18zODJrMENWRm50ZjdnV3FUUGtLanFob0lxNmU3MjA3Wm1KZXUwMVRDS3pFRkxRRkRVR1ZIYnhXSUF3WDZJR085aEdlOXpBTmxfbWZvRDNUeGtGQUl5Z0R5d1RWaU5WXy0zVWpTY1ZodTVQVHd3c1NhVDc1bkdNeWlqbndTV0YxTEVpUm91VFlGYklDbWg4NDRXc2FkTnVsNVRaempnZjhUYXVJWEtPVnFEYjJFNl9TbzlOakVjU3YyclZjc2RiaWJqY1BIQ19Ld9IBrgJBVV95cUxOajVEMF9QY2d1UG01VGY5ZmNEVUZiQkRrZFZtOTVodkNONUdGbmdwRE13cUZPcmkwcW53dHdtcFBRQ0dnWGlIdThYRU1ocFR2WGp0aGFxdHNsV2Z2emV1ODJtX1ZSY18zODJrMENWRm50ZjdnV3FUUGtLanFob0lxNmU3MjA3Wm1KZXUwMVRDS3pFRkxRRkRVR1ZIYnhXSUF3WDZJR085aEdlOXpBTmxfbWZvRDNUeGtGQUl5Z0R5d1RWaU5WXy0zVWpTY1ZodTVQVHd3c1NhVDc1bkdNeWlqbndTV0YxTEVpUm91VFlGYklDbWg4NDRXc2FkTnVsNVRaempnZjhUYXVJWEtPVnFEYjJFNl9TbzlOakVjU3YyclZjc2RiaWJqY1BIQ19Ldw?oc=5"
+   },
+   {
+    "date": "2026-12-04",
+    "outlet": "Social News XYZ",
+    "sections": [
+     "finance.fiscal"
+    ],
+    "title": "Trump\u2019s tariffs and the shrinking space for economic development",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFg1d0ViU3dveC13TFp1ZDBBb1I3V3drdUhBdl9mbkZkTjQ1Z1RjYmZtVmdkTGtIcVllN2tod0ttT1h1cFpfUmFlZk1hbUhrbkp6NGFpSDdPd2M1cmlHVDBmUzVtUmtlZUpQbFZEM3R5M19jYXlyN25lQjlYbkYzenpqT1JJQ0NCTEM3cWVDdzkxeExxTkRhX1lSVk51N2M1d3p5VNIBpAFBVV95cUxPbFg1d0ViU3dveC13TFp1ZDBBb1I3V3drdUhBdl9mbkZkTjQ1Z1RjYmZtVmdkTGtIcVllN2tod0ttT1h1cFpfUmFlZk1hbUhrbkp6NGFpSDdPd2M1cmlHVDBmUzVtUmtlZUpQbFZEM3R5M19jYXlyN25lQjlYbkYzenpqT1JJQ0NCTEM3cWVDdzkxeExxTkRhX1lSVk51N2M1d3p5VA?oc=5"
    }
   ],
   "southasianherald.com": [
@@ -44184,6 +44713,15 @@
     ],
     "title": "'It can actually get worse' - Man Utd warned over January transfer window",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXVEb1h2VDlzTmR6VmNfcjF4cE11SThDQ09UZTJWVkxRRlhrdFMtc05QeXhkTFU4MDlZcVgycXFnNnpSMk91RnBvSXp2SDh1YS1FUzYySU5yOVpsX1A5MmVUQm5hY2NHNS1zUDJqdWV2WUh5UU5zT3BqT2FNR2JtYWFNQmxfLTdkWXBUaDYtcEViNmZjQnN6WGlTbWlsUnhsM0pIZ01CWQ?oc=5"
+   },
+   {
+    "date": "2026-12-04",
+    "outlet": "The Sun",
+    "sections": [
+     "football.transfers"
+    ],
+    "title": "'It can actually get worse' - Man Utd warned over January transfer window",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVZLMEFFUGlESzJZQWJmR2xJRFdsOHRrbURQSnM2U21Da2U0LUdINXJUWTFtVXl1NHZnSGdjQmtTRUhNOUxaaHUwdHRkMDdkNEMyUWV3TFZ4ZXBWVFBhcUc3cDM2cEhPZVBEMzVvUEh1Vk5zbUdfNFMteTdwTF8zUnhmeFczVVd2bTRMZHpwWS1tQ1dDSDlWRnVsTE16bEdZaV9hZG9DQlA?oc=5"
    }
   ],
   "thesun.ie": [
@@ -46219,6 +46757,15 @@
     ],
     "title": "REG - Old Mutual Ltd - OML Credit Rating Announcement",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmhZbUU2SmxCclRZdFJCSWpiTlNBU1o0ZmRJeVUyTzdrQXo4VDlDRDJodkxjMklRRm9ScVFwMXhlMWdaRWdZZWhfZDZLS1NxYnc1NDdWbF9xa2NnMDkyWkMzMUdSUUZtaW5sek5ac3VYTzVmdll2WWhORFRsbGFwY3V3RUc5QjJtVGloVUhCVzFmRDIxajlpREhRNmY2VEgyZnp5UWlUcWhqc3FTb1VPNlVJZi11SF9iTS16RHBNSkZBa1U?oc=5"
+   },
+   {
+    "date": "2026-12-04",
+    "outlet": "TradingView",
+    "sections": [
+     "finance.central_banks"
+    ],
+    "title": "Indian shares extend losses on caution ahead of RBI policy; rate-sensitives drag",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTmJNQW5iMWNZMkJvcklibzdPbDl5VlhpMktsOUtzUm9xVVBMZUd1ZlVvWjJjSFR5VmxfUE5EVkZ1N3FtUnFmWDFFWFNjOF9EOEI3enA3aXcySXRwckJuU1Zjdld2X3VRVGZ2cE9FVENDTmlWNk1YVTdURmQ4VjRDbldXUjdfZjZ0VDh6dTlrYlRtSFp3eGlNaWRkdXl6NkxhdDdtcnhUbUVNejJ2cGswSzRhLTRiODdYLWJSYUxNcmJCZkhzem5TRmlfbVVUVVJXTERBRnZqLTU3Z0xZTW03WWR5cw?oc=5"
    }
   ],
   "transfermarkt.co.uk": [
