@@ -128,8 +128,42 @@ def top_stories(cfg: Config, candidates: list[tuple[Scored, str, str]]) -> list[
     # Highest impact first (when rated), then the most widely covered.
     ranked = sorted(best.values(), key=lambda t: ((t[0].rating or {}).get("impact", 3), len(t[0].cluster.outlets),
                                                   t[0].score), reverse=True)
-    picked = [t for t in ranked if len(t[0].cluster.outlets) >= min_outlets][:count]
+    per_feed = tcfg.get("max_from_feed") or {}
+    taken: dict[str, int] = {}
+
+    def allowed(anchor: str) -> bool:
+        fid = anchor.split("-", 1)[0]
+        if fid in per_feed and taken.get(fid, 0) >= int(per_feed[fid]):
+            return False
+        taken[fid] = taken.get(fid, 0) + 1
+        return True
+
+    picked = [t for t in ranked if len(t[0].cluster.outlets) >= min_outlets and allowed(t[2])][:count]
     return [{**item_json(cfg, s), "where": where, "anchor": anchor} for s, where, anchor in picked]
+
+
+def under_the_radar(cfg: Config, candidates: list[tuple[Scored, str, str]], exclude: set) -> list[dict]:
+    """High-impact stories that only one or two outlets covered: the niche signals Top stories misses."""
+    ucfg = (cfg.settings.get("top_stories") or {}).get("under_the_radar") or {}
+    if not ucfg:
+        return []
+    count, max_outlets = int(ucfg.get("count", 6)), int(ucfg.get("max_outlets", 2))
+    min_impact = int(ucfg.get("min_impact", 4))
+    per_feed = ucfg.get("max_from_feed") or {}
+    seen, taken, out = set(exclude), {}, []
+    for s, where, anchor in sorted(candidates, key=lambda t: ((t[0].rating or {}).get("impact", 0), t[0].score),
+                                   reverse=True):
+        r = s.rating or {}
+        fid = anchor.split("-", 1)[0]
+        if (id(s.cluster) in seen or r.get("impact", 0) < min_impact or len(s.cluster.outlets) > max_outlets
+                or (fid in per_feed and taken.get(fid, 0) >= int(per_feed[fid]))):
+            continue
+        seen.add(id(s.cluster))
+        taken[fid] = taken.get(fid, 0) + 1
+        out.append({**item_json(cfg, s), "where": where, "anchor": anchor})
+        if len(out) >= count:
+            break
+    return out
 
 
 def run(cfg: Config, explain: Optional[str] = None, discover_sources: bool = True, save: bool = True, out: str = "site") -> int:
@@ -163,12 +197,15 @@ def run(cfg: Config, explain: Optional[str] = None, discover_sources: bool = Tru
     feeds_out = []
     shown_sources: set[str] = set()
     top_candidates: list[tuple[Scored, str, str]] = []  # (story, "Feed › Section", anchor)
+    radar_candidates: list[tuple[Scored, str, str]] = []
     for feed in cfg.feeds:
         ranked = rank.finalize(cfg, feed, cands[feed.id], continuing, ratings, unrated_ok)
         sections = []
         for sec in feed.sections:
             buckets = ranked[sec.id]
             top_candidates += [(s, f"{feed.title} › {sec.title}", f"{feed.id}-{sec.id}") for s in buckets["news"]]
+            radar_candidates += [(s, f"{feed.title} › {sec.title}", f"{feed.id}-{sec.id}")
+                                 for s in buckets["news"] + buckets["analysis"] + buckets["papers"]]
             for b, lst in buckets.items():
                 if b == "low":  # collapsed and unread by default: don't mark as already shown
                     continue
@@ -188,6 +225,8 @@ def run(cfg: Config, explain: Optional[str] = None, discover_sources: bool = Tru
                           "analysis_label": feed.analysis_label})
 
     top = top_stories(cfg, top_candidates)
+    top_ids = {id(s.cluster) for s, _, _ in top_candidates if any(t["url"] == s.primary.url for t in top)}
+    radar = under_the_radar(cfg, radar_candidates, top_ids)
 
     if discover_sources and (cfg.settings.get("discovery") or {}).get("enabled", True):
         new_sources = discover.update(cfg, results, kept, clusters, shown_sources, today, now, save=save)
@@ -208,6 +247,7 @@ def run(cfg: Config, explain: Optional[str] = None, discover_sources: bool = Tru
         "timezone": str(tz),
         "site_title": cfg.settings.get("site_title", "Daily Feeds"),
         "top": top,
+        "radar": radar,
         "feeds": feeds_out,
         "new_sources": new_sources,
         "problems": problems,

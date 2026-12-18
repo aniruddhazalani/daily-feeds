@@ -249,6 +249,15 @@ Guardrails: at most 5 new sources per day, at most 40 discovered sources active 
 6. Create the GitHub repo, add the Actions workflow (commits `data/` and deploys Pages), and do a first scheduled run.
 7. README: how to add a feed or section, promote or mute a source, and tune a section.
 
+## Global first, niche signals (added 2026-12-18)
+- Measured: 5–7 of 15 Top stories had an India angle; Google News searches all ran in the India edition; about half of Other Sports came from Indian outlets.
+- Google News now uses the global (US English) edition, except searches used only by the India tab (`regional_focus.edition`).
+- Outside the India tab, at most 2 India-angle stories per section (`regional_focus.markers`, `max_per_section_elsewhere`). Top stories takes at most 3 from the India tab.
+- The reader profile is global-first, and the rubric rates significance, not popularity: a specialist one-source story that signals a real shift can earn a 4–5.
+- New **Under the radar** list in Top stories: impact ≥ 4, at most 2 outlets, up to 8 stories (at most 2 from India).
+- New niche, high-signal sources: Chartbook (Tooze), Noahpinion, Rest of World, Semafor, Understanding AI, AI as Normal Technology, Doomberg, Carbon Brief, Money Stuff. Sportstar is down-weighted in Other Sports.
+- The ratings cache was cleared so every story is re-rated under the new profile.
+
 ## India tab (added 2026-11-15)
 - India moved out of Politics into its own tab with four sections:
   - **What's changing:** policy, laws, regulators and courts. PIB/PMO Cabinet decisions, PRS, NITI, SEBI, TRAI, RBI, LiveLaw, MediaNama, the Business Standard / ET / Mint policy desks, and searches for regulation and reforms.

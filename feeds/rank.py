@@ -209,10 +209,44 @@ def finalize(cfg: Config, feed: Feed, cands: dict[str, dict[str, list[Scored]]],
             if feed.balance and b != "papers":
                 lst = balance(cfg, lst, limits[b])
             out[sec.id][b] = lst[:limits[b]]
+        _cap_regional(cfg, feed, out[sec.id])
         low = out[sec.id]["low"]
         low.sort(key=lambda s: (s.rating["impact"], s.score), reverse=True)
         del low[15:]
     return out
+
+
+@lru_cache(maxsize=None)
+def _regional_re(terms: tuple) -> re.Pattern:
+    return re.compile(r"(?<![A-Za-z0-9])(" + "|".join(re.escape(t) for t in terms) + r")(?![A-Za-z0-9])")
+
+
+def is_regional(cfg: Config, s: Scored) -> bool:
+    """True if the story's own headline/snippet is about the regional focus (e.g. India)."""
+    rcfg = cfg.settings.get("regional_focus") or {}
+    terms = tuple(rcfg.get("markers") or ())
+    if not terms:
+        return False
+    text = s.primary.title + " " + (s.primary.snippet or "")
+    return bool(_regional_re(terms).search(text))
+
+
+def _cap_regional(cfg: Config, feed: Feed, lists: dict[str, list[Scored]]) -> None:
+    """Outside the regional feed, keep at most N regional stories per section (headlines + analysis)."""
+    rcfg = cfg.settings.get("regional_focus") or {}
+    cap = rcfg.get("max_per_section_elsewhere")
+    if cap is None or feed.id == rcfg.get("feed"):
+        return
+    seen = 0
+    for b in ("news", "analysis"):
+        kept = []
+        for s in lists.get(b, []):
+            if is_regional(cfg, s):
+                seen += 1
+                if seen > int(cap):
+                    continue
+            kept.append(s)
+        lists[b] = kept
 
 
 def story_key(s: Scored) -> str:

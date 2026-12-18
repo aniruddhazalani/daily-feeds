@@ -39,6 +39,7 @@ class Source:
     fallback: Optional[str] = None  # Google News query used if the feed is blocked
     discovered: bool = False
     window_hours: float = 0.0  # how far back to keep items: its kind's window, or longer if a section asks
+    region: str = ""  # Google News edition for gnews sources (settings.gnews_editions); set at load
     meta: dict = field(default_factory=dict)  # discovery bookkeeping
 
     @property
@@ -249,6 +250,18 @@ def load(path: Path = CONFIG_PATH, with_discovered: bool = True) -> Config:
     for src in sources.values():
         if not src.discovered:
             cfg.vetted |= src.domains
+
+    # Google News edition: searches used only by the India feed run in the India edition; all
+    # others in the default (global English) edition, so world feeds aren't skewed to Indian outlets.
+    used_in: dict[str, set] = {}
+    for sec in cfg.sections():
+        for sid in sec.source_ids:
+            used_in.setdefault(sid, set()).add(sec.feed_id)
+    local_feed = str((settings.get("regional_focus") or {}).get("feed", ""))
+    for sid, src in sources.items():
+        if src.type == "gnews":
+            only_local = bool(local_feed) and used_in.get(sid) == {local_feed}
+            src.region = str((settings.get("regional_focus") or {}).get("edition", "IN")) if only_local else ""
 
     # A source keeps items as long as the longest window of any section that lists it.
     windows = settings.get("windows_hours", {}) or {}

@@ -80,8 +80,10 @@ settings:
     timeout_seconds: 300
     per_section: { news: 30, analysis: 12, papers: 12 }   # how deep to rate; unrated stories aren't shown
     profile: |
-      One reader, based in India, who works in AI (focused on LLMs and recommender systems) and wants to
-      stay well informed without wasting time. They care about:
+      One reader who works in AI (focused on LLMs and recommender systems) and wants a global picture
+      without wasting time. They live in India, but India is one interest among many: outside the India
+      section, do not rate a story higher because it has an India angle; judge it by its global
+      significance. They especially value niche, high-signal stories that most outlets miss. They care about:
       - World politics and geopolitics: wars, diplomacy, alliances, elections that shift global power.
       - US policy that affects immigration, especially H-1B, green cards, OPT and Indian workers.
       - India in depth: decisions that shape the country's future: international meetings, summits,
@@ -99,8 +101,23 @@ settings:
         robotics, and major conferences (NeurIPS, ICML, ICLR, CVPR, ACL, KDD, RecSys, SIGIR).
       They prefer substance and analysis over hype, and primary sources over rewrites.
 
-  # Top stories tab: the most widely covered stories across all feeds.
-  top_stories: { count: 15, min_outlets: 3 }
+  # Top stories tab: the most widely covered high-impact stories across all feeds (India capped),
+  # plus "Under the radar": high-impact stories that only one or two outlets covered.
+  top_stories:
+    count: 15
+    min_outlets: 3
+    max_from_feed: { india: 3 }
+    under_the_radar: { count: 8, max_outlets: 2, min_impact: 4, max_from_feed: { india: 2 } }
+
+  # Regional focus: India has its own tab, so other feeds keep at most 2 India-angle stories per
+  # section, and Google News searches use the global edition except those only the India tab uses.
+  gnews_edition: US
+  regional_focus:
+    feed: india
+    edition: IN
+    max_per_section_elsewhere: 2
+    markers: [India, "India's", Indian, Indians, Modi, BJP, "Lok Sabha", "Rajya Sabha", RBI, SEBI, rupee, crore, lakh,
+              Delhi, "New Delhi", Mumbai, Bengaluru, Jaishankar, Nifty, Sensex, NRI, NRIs]
   # Refresh button on the page. The workflow also refuses manual builds within min_minutes of the last one.
   refresh: { repo: aniruddhazalani/daily-feeds, workflow: daily.yml, min_minutes: 60 }
   archive_days: 60
@@ -161,7 +178,7 @@ leans:
          foreignpolicy.com, brookings.edu, lawfaremedia.org, migrationpolicy.org, americanimmigrationcouncil.org,
          immigrationimpact.com, thehindu.com, scroll.in, thewire.in, ndtv.com, thenewsminute.com, thequint.com,
          newslaundry.com, epw.in, deccanherald.com, telegraphindia.com, propublica.org, theindiaforum.in,
-         downtoearth.org.in]
+         downtoearth.org.in, adamtooze.substack.com]
   center: [reuters.com, apnews.com, bbc.co.uk, bbc.com, bbci.co.uk, thehill.com, axios.com, bloomberg.com, ft.com,
            economist.com, wsj.com, cnbc.com, newsnationnow.com, csis.org, chathamhouse.org, cfr.org, foreignaffairs.com,
            warontherocks.com, ecfr.eu, thediplomat.com, lowyinstitute.org, carnegieendowment.org, understandingwar.org,
@@ -169,14 +186,15 @@ leans:
            indiatimes.com, indiatoday.in, business-standard.com, moneycontrol.com, orfonline.org, pib.gov.in,
            uscis.gov, dhs.gov, state.gov, fragomen.com, murthy.com, boundless.com, jdsupra.com, mea.gov.in,
            pmindia.gov.in, niti.gov.in, prsindia.org, gatewayhouse.in, idsa.in, takshashila.org.in, livelaw.in,
-           medianama.com, ideasforindia.in, icrier.org, sebi.gov.in, trai.gov.in]
+           medianama.com, ideasforindia.in, icrier.org, sebi.gov.in, trai.gov.in, semafor.com, noahpinion.blog,
+           restofworld.org, carbonbrief.org]
   right: [foxnews.com, foxbusiness.com, nypost.com, washingtonexaminer.com, washingtontimes.com, nationalreview.com,
           thedispatch.com, thefp.com, dailywire.com, dailycaller.com, breitbart.com, newsmax.com, freebeacon.com,
           theamericanconservative.com, city-journal.org, realclearpolitics.com, realclearworld.com, telegraph.co.uk,
           spectator.co.uk, dailymail.co.uk, thetimes.co.uk, thetimes.com, unherd.com, nationalinterest.org, fdd.org,
           hudson.org, heritage.org, aei.org, hoover.org, cato.org, cis.org, fairus.org, swarajyamag.com, opindia.com,
           republicworld.com, news18.com, firstpost.com, dailypioneer.com, wionews.com, zeenews.india.com, organiser.org,
-          openthemagazine.com]
+          openthemagazine.com, doomberg.substack.com]
 
 # ---------------------------------------------------------------------------
 sources:
@@ -272,6 +290,17 @@ sources:
   diplomat_sa:      { type: rss, kind: news, name: The Diplomat, url: "https://thediplomat.com/regions/south-asia/feed/" }
   gn_india_diplomacy: { type: gnews, kind: search, query: '(Jaishankar OR "PM Modi" OR "Prime Minister Modi" OR "India and") (bilateral OR summit OR "state visit" OR talks OR MoU OR "joint statement" OR "strategic partnership")' }
   gn_india_governance: { type: gnews, kind: search, query: '("Union Cabinet" OR "Cabinet approves" OR "NITI Aayog" OR "Constitution Bench" OR "Lok Sabha passes" OR "Rajya Sabha passes" OR "bill passed") India' }
+
+  # Niche, high-signal analysts and outlets (added 2026-12-18)
+  chartbook:        { type: rss, kind: blog, name: Chartbook (Adam Tooze), url: "https://adamtooze.substack.com/feed" }
+  noahpinion:       { type: rss, kind: blog, name: Noahpinion, url: "https://www.noahpinion.blog/feed" }
+  rest_of_world:    { type: rss, kind: news, name: Rest of World, url: "https://restofworld.org/feed/latest/" }
+  semafor:          { type: rss, kind: news, name: Semafor, url: "https://www.semafor.com/rss.xml" }
+  understanding_ai: { type: rss, kind: blog, name: Understanding AI, url: "https://www.understandingai.org/feed", topical: true }
+  normal_tech:      { type: rss, kind: blog, name: AI as Normal Technology, url: "https://www.normaltech.ai/feed", topical: true }
+  doomberg:         { type: rss, kind: blog, name: Doomberg, url: "https://doomberg.substack.com/feed" }
+  carbon_brief:     { type: rss, kind: news, name: Carbon Brief, url: "https://www.carbonbrief.org/feed/" }
+  money_stuff:      { type: gnews, kind: blog, name: Money Stuff (Matt Levine), query: '"Money Stuff" Levine site:bloomberg.com', paywall: true }
 
   # World: long-form and investigative (added 2026-10-31)
   atlantic_intl:    { type: rss, kind: blog, name: The Atlantic, url: "https://www.theatlantic.com/feed/channel/international/", paywall: true }
@@ -484,7 +513,7 @@ sources:
   olympics:         { type: gnews, kind: official, name: Olympics.com, query: "site:olympics.com news", topical: true }
   espn_nfl:         { type: rss, kind: news, name: ESPN, url: "https://www.espn.com/espn/rss/nfl/news", topical: true, fallback: "site:espn.com/nfl" }
   espn_nba:         { type: rss, kind: news, name: ESPN, url: "https://www.espn.com/espn/rss/nba/news", topical: true, fallback: "site:espn.com/nba" }
-  sportstar:        { type: rss, kind: news, name: Sportstar, url: "https://sportstar.thehindu.com/feeder/default.rss", topical: true }
+  sportstar:        { type: rss, kind: news, name: Sportstar, url: "https://sportstar.thehindu.com/feeder/default.rss", weight: 1 }
 
 # ---------------------------------------------------------------------------
 feeds:
@@ -501,7 +530,7 @@ feeds:
                   fox_world, wsj_world, telegraph_world, spectator, national_review, the_dispatch, free_press, unherd,
                   national_interest, fdd, hudson, heritage, aei, hoover, the_hill, axios, wion_world,
                   atlantic_intl, economist_intl, economist_briefing, reuters_investigates, ft_bigread,
-                  bloomberg_bigtake, city_journal]
+                  bloomberg_bigtake, city_journal, chartbook, noahpinion, semafor, rest_of_world]
         include: { war: 2, ceasefire: 3, sanctions: 2, NATO: 3, "Security Council": 3, summit: 2, election: 1,
                    coup: 3, missile: 2, strike: 1, invasion: 3, diplomacy: 2, diplomatic: 2, treaty: 2, Ukraine: 2,
                    Russia: 2, China: 2, Taiwan: 2, Israel: 2, Gaza: 2, Iran: 2, "North Korea": 2, "South China Sea": 3,
@@ -630,7 +659,7 @@ feeds:
       central_banks:
         title: Central banks & rates
         sources: [fed_press, ecb_press, rbi_press, boe_news, boj_news, bis_press, liberty_street, stlouisfed, fedguy,
-                  ing_think, mainly_macro, voxeu, piie, employ_america, apricitas, gn_rates]
+                  ing_think, mainly_macro, voxeu, piie, employ_america, apricitas, gn_rates, chartbook, money_stuff]
         include: { Fed: 3, "Federal Reserve": 3, FOMC: 4, ECB: 3, Lagarde: 2, RBI: 3, MPC: 3, "repo rate": 4,
                    "Bank of England": 3, BoE: 3, "Bank of Japan": 3, BoJ: 3, PBOC: 3, "rate cut": 4, "rate cuts": 4,
                    "rate hike": 4, "interest rate": 3, "interest rates": 3, "policy rate": 3, inflation: 2, CPI: 2,
@@ -639,7 +668,7 @@ feeds:
 
       fiscal:
         title: Government fiscal & economic policy
-        sources: [imf_news, hutchins, bruegel, gn_fiscal, bbc_world, guardian_world, mint_politics]
+        sources: [imf_news, hutchins, bruegel, gn_fiscal, bbc_world, guardian_world, mint_politics, chartbook, noahpinion, money_stuff, semafor]
         include: { budget: 2, deficit: 2, fiscal: 3, tariff: 3, tariffs: 3, "trade deal": 3, "trade war": 3,
                    stimulus: 3, tax: 1, taxes: 1, IMF: 3, "World Bank": 2, GDP: 3, recession: 3, sovereign: 2,
                    "spending bill": 3, economy: 1, economic: 1, growth: 1, "industrial policy": 3, subsidies: 2 }
@@ -648,7 +677,7 @@ feeds:
 
       oil:
         title: Oil — supply, OPEC+, war impact
-        sources: [eia, opec, iea, commodity_context, oies, oilprice, javier_blas, gn_oil, bbc_world, aljazeera]
+        sources: [eia, opec, iea, commodity_context, oies, oilprice, javier_blas, gn_oil, bbc_world, aljazeera, doomberg, chartbook, carbon_brief, semafor]
         include: { OPEC: 3, "OPEC+": 4, Brent: 4, WTI: 4, crude: 3, "oil price": 4, "oil prices": 4, barrel: 2,
                    barrels: 2, "oil output": 4, "oil production": 4, sanctions: 1, "Strait of Hormuz": 4, Hormuz: 3,
                    refinery: 2, LNG: 2, "natural gas": 2, "Saudi Aramco": 3, Aramco: 3, shale: 3, "rig count": 3,
@@ -659,7 +688,7 @@ feeds:
       dedollarization:
         title: De-dollarization & BRICS payment rails
         window_hours: 168
-        sources: [setser, atlantic_geoecon, pettis, omfif, gn_dedollar, bis_press]
+        sources: [setser, atlantic_geoecon, pettis, omfif, gn_dedollar, bis_press, chartbook, noahpinion]
         include: { "de-dollarization": 5, dedollarization: 5, "dollar dominance": 5, "reserve currency": 4,
                    BRICS: 3, yuan: 2, renminbi: 3, "rupee trade": 4, "local currency": 3, "local currencies": 3,
                    mBridge: 5, CIPS: 4, SWIFT: 3, "gold reserves": 4, "central bank gold": 4, gold: 1, CBDC: 2,
@@ -674,7 +703,7 @@ feeds:
 
       us_debt:
         title: US debt & interest costs
-        sources: [treasury_press, cbo, crfb, peterson, bpc, gn_us_debt, liberty_street]
+        sources: [treasury_press, cbo, crfb, peterson, bpc, gn_us_debt, liberty_street, chartbook, money_stuff]
         include: { Treasury: 2, "Treasury auction": 4, "debt ceiling": 5, "debt limit": 5, "national debt": 5,
                    "federal debt": 5, "interest costs": 4, "interest payments": 4, "net interest": 4, deficit: 3,
                    auction: 2, refunding: 4, "bond market": 3, Moody's: 3, Fitch: 3, "credit rating": 4,
@@ -683,7 +712,7 @@ feeds:
       agendas:
         title: Project 2025 / UN Agenda 2030
         window_hours: 168
-        sources: [gn_project2025, gn_agenda2030, un_sdg]
+        sources: [gn_project2025, gn_agenda2030, un_sdg, carbon_brief, semafor]
         include: { "Project 2025": 6, "Heritage Foundation": 3, "Agenda 2030": 6, "Sustainable Development Goals": 4,
                    SDG: 3, SDGs: 3, "2030 Agenda": 6 }
         min_score: 5
@@ -717,7 +746,7 @@ feeds:
       vc_revenue:
         title: VC views & AI revenue
         sources: [a16z, sequoia, bessemer, greylock, nfx, elad_gil, tunguz, yc_blog, stratechery, semianalysis,
-                  ben_evans, exponential_view, bens_bites, gn_ai_revenue, the_information]
+                  ben_evans, exponential_view, bens_bites, gn_ai_revenue, the_information, noahpinion, normal_tech, understanding_ai, money_stuff, rest_of_world]
         include: { revenue: 3, ARR: 4, "run rate": 4, "run-rate": 4, margins: 3, "gross margin": 4, pricing: 2,
                    "business model": 3, VC: 3, VCs: 3, investors: 2, "venture capital": 3, thesis: 3, market: 1,
                    enterprise: 2, adoption: 2, capex: 3, "data center": 2, "data centers": 2, compute: 2, GPU: 2,
@@ -727,7 +756,7 @@ feeds:
       llms:
         title: LLMs
         sources: [interconnects, ahead_of_ai, latent_space, simon_willison, import_ai, the_batch, lilianweng,
-                  epoch_ai, hf_blog, arxiv_cl, arxiv_lg_llm, hf_papers, techcrunch_ai, venturebeat_ai]
+                  epoch_ai, hf_blog, arxiv_cl, arxiv_lg_llm, hf_papers, techcrunch_ai, venturebeat_ai, understanding_ai, normal_tech]
         include: { LLM: 4, LLMs: 4, "language model": 4, "language models": 4, GPT: 3, Claude: 3, Gemini: 3,
                    Llama: 3, Qwen: 3, DeepSeek: 3, Mistral: 3, Grok: 2, transformer: 2, reasoning: 3, "fine-tuning": 3,
                    RLHF: 4, "post-training": 4, pretraining: 4, "pre-training": 4, inference: 2, "context window": 3,
@@ -751,7 +780,7 @@ feeds:
 
       ads_social:
         title: AI in ads & social media
-        sources: [adexchanger, digiday, platformer, social_media_today, google_ads_blog, amazon_ads, gn_ai_ads]
+        sources: [adexchanger, digiday, platformer, social_media_today, google_ads_blog, amazon_ads, gn_ai_ads, rest_of_world, semafor]
         include: { advertising: 3, ads: 3, "ad tech": 3, adtech: 3, programmatic: 3, ROAS: 4, "Advantage+": 4,
                    "Performance Max": 4, attribution: 3, Meta: 2, TikTok: 2, Instagram: 2, YouTube: 2, Snap: 2,
                    Pinterest: 2, Reddit: 2, "social media": 2, creator: 2, creators: 2, "generative ads": 5,
@@ -761,7 +790,7 @@ feeds:
 
       robotics:
         title: Robotics
-        sources: [robot_report, ieee_robotics, robohub, arxiv_ro, gn_robotics, techcrunch_ai]
+        sources: [robot_report, ieee_robotics, robohub, arxiv_ro, gn_robotics, techcrunch_ai, rest_of_world, semafor]
         include: { robot: 3, robots: 3, robotics: 4, humanoid: 5, humanoids: 5, Figure: 1, Optimus: 4,
                    "Boston Dynamics": 4, autonomous: 2, embodied: 4, manipulation: 3, VLA: 4, "vision-language-action": 5,
                    drone: 2, drones: 2, "self-driving": 3, Waymo: 3, "foundation model": 2, "physical AI": 4, gripper: 3,
@@ -770,7 +799,7 @@ feeds:
       labs:
         title: Big lab research & releases
         sources: [openai, anthropic, deepmind, google_research, meta_ai, msr, apple_ml, ai2, mistral, qwen,
-                  thinking_machines, bair, stanford_hai, nvidia_tech, hf_blog]
+                  thinking_machines, bair, stanford_hai, nvidia_tech, hf_blog, understanding_ai, semafor]
         include: { model: 2, models: 2, research: 2, release: 2, releases: 2, launch: 2, launches: 2, introducing: 3,
                    paper: 2, safety: 2, interpretability: 3, alignment: 2, reasoning: 2, open: 1, benchmark: 2,
                    agents: 2, multimodal: 2, AI: 1, "system card": 3, evaluation: 2, frontier: 2 }

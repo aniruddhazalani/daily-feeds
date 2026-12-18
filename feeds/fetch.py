@@ -76,11 +76,14 @@ def outbound_domains(html_text: str, own: str) -> list[str]:
     return out
 
 
-def gnews_url(query: str, kind: str, settings: dict, hours: float = 0) -> str:
+GNEWS_EDITIONS = {"US": {"hl": "en-US", "gl": "US", "ceid": "US:en"}, "IN": {"hl": "en-IN", "gl": "IN", "ceid": "IN:en"}}
+
+
+def gnews_url(query: str, kind: str, settings: dict, hours: float = 0, region: str = "") -> str:
     if not hours:
         hours = 168 if kind in ("blog", "official") else 36
     days = max(2, math.ceil(hours / 24))
-    region = settings.get("gnews_region", {"hl": "en-IN", "gl": "IN", "ceid": "IN:en"})
+    region = GNEWS_EDITIONS.get(region or settings.get("gnews_edition", "US"), GNEWS_EDITIONS["US"])
     q = quote(f"{query} when:{days}d")
     return f"https://news.google.com/rss/search?q={q}&hl={region['hl']}&gl={region['gl']}&ceid={region['ceid']}"
 
@@ -189,7 +192,7 @@ async def _get(client: httpx.AsyncClient, url: str, headers: Optional[dict] = No
 
 def source_url(src: Source, settings: dict) -> str:
     if src.type == "gnews":
-        return gnews_url(src.query or "", src.kind, settings, src.window_hours)
+        return gnews_url(src.query or "", src.kind, settings, src.window_hours, src.region)
     if src.type == "arxiv":
         return arxiv_url(src)
     yesterday = (datetime.now(timezone.utc) - timedelta(days=1)).date().isoformat()

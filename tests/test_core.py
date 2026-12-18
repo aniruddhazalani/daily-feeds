@@ -252,6 +252,41 @@ class RatedRanking(unittest.TestCase):
         self.assertEqual([s.primary.title for s in out["low"]], ["Minor seed round closes"])
 
 
+class RegionalFocus(unittest.TestCase):
+    def setUp(self):
+        self.cfg = config.load(with_discovered=False)
+
+    def story(self, title, sc=5.0, outlets=1, impact=None):
+        items = [item(title, url=f"https://o{i}.com/{abs(hash(title))}", outlet=f"Outlet {i}") for i in range(outlets)]
+        s = Scored(cluster=Cluster(items), section_key="ai.funding", score=sc, primary=items[0])
+        s.rating = {"impact": impact, "label": "news", "why": "w"} if impact else None
+        return s
+
+    def test_google_news_edition_is_global_except_india_only_searches(self):
+        self.assertEqual(self.cfg.sources["gn_india_governance"].region, "IN")
+        self.assertEqual(self.cfg.sources["gn_h1b"].region, "")  # used by Politics, so global edition
+
+    def test_india_stories_capped_per_section_outside_the_india_tab(self):
+        from feeds.rank import _cap_regional
+        feed = next(f for f in self.cfg.feeds if f.id == "ai")
+        lists = {"news": [self.story(f"Indian startup {i} raises funding in Bengaluru") for i in range(4)]
+                         + [self.story("Mistral raises $2B Series D")], "analysis": []}
+        _cap_regional(self.cfg, feed, lists)
+        self.assertEqual(len(lists["news"]), 3)
+        india_feed = next(f for f in self.cfg.feeds if f.id == "india")
+        lists = {"news": [self.story(f"Indian policy change {i} in Delhi") for i in range(4)], "analysis": []}
+        _cap_regional(self.cfg, india_feed, lists)
+        self.assertEqual(len(lists["news"]), 4)
+
+    def test_under_the_radar_picks_high_impact_low_coverage(self):
+        from feeds.build import under_the_radar
+        niche = self.story("Regulator quietly approves first open-weight model export licence", outlets=1, impact=5)
+        big = self.story("Fed holds rates as expected by markets", outlets=12, impact=5)
+        minor = self.story("Small startup launches newsletter tool", outlets=1, impact=2)
+        picked = under_the_radar(self.cfg, [(s, "AI › Funding", "ai-funding") for s in (niche, big, minor)], set())
+        self.assertEqual([p["title"] for p in picked], [niche.primary.title])
+
+
 class RulesAndStorylines(unittest.TestCase):
     def setUp(self):
         self.cfg = config.load(with_discovered=False)

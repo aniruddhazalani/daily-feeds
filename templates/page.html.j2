@@ -77,7 +77,7 @@
     </span>
   </div>
   <nav class="tabs wrap" role="tablist">
-    {% if day.top %}<button role="tab" class="tab" data-tab="top" aria-selected="false">Top stories <span class="count">{{ day.top | length }}</span></button>{% endif %}
+    {% if day.top %}<button role="tab" class="tab" data-tab="top" aria-selected="false">Top stories <span class="count">{{ day.top | length + (day.radar or []) | length }}</span></button>{% endif %}
     {% for f in day.feeds %}
     {% set n = namespace(c=0) %}{% for s in f.sections %}{% set n.c = n.c + s.news|length + s.analysis|length + s.papers|length %}{% endfor %}
     <button role="tab" class="tab" data-tab="{{ f.id }}" aria-selected="false">{{ f.title }} <span class="count">{{ n.c }}</span></button>
@@ -89,13 +89,21 @@
 <main class="wrap">
 {% if day.top %}
 <section class="panel" id="panel-top" data-panel="top" hidden>
-  <p class="lede">The most widely covered stories today, across every feed. Expand a story to see all its articles; the label shows where it sits.</p>
+  <p class="lede">The day's highest-impact stories across every feed, then <b>Under the radar</b>: high-impact stories only one or two outlets covered. The label shows where each one sits.</p>
   <details class="section" open>
     <summary><h2>Top stories</h2><span class="count">{{ day.top | length }}</span></summary>
     <ul class="items expanded">
       {% for it in day.top %}{{ item_row(it, false) }}{% endfor %}
     </ul>
   </details>
+  {% if day.radar %}
+  <details class="section" id="top-radar" open>
+    <summary><h2>Under the radar</h2><span class="count">{{ day.radar | length }}</span></summary>
+    <ul class="items expanded">
+      {% for it in day.radar %}{{ item_row(it, false) }}{% endfor %}
+    </ul>
+  </details>
+  {% endif %}
 </section>
 {% endif %}
 {% for f in day.feeds %}
