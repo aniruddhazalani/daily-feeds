@@ -503,17 +503,35 @@
 "label": "opinion",
 "why": "Party positioning commentary on delimitation."
 },
+"bjp’s slide in rural rajasthan continues; congress wins big, bsp springs a surprise": {
+"date": "2026-12-18",
+"impact": 2,
+"label": "news",
+"why": "Local Rajasthan election results showing rural BJP decline."
+},
 "boj set for widely anticipated 25 bps rate hike as markets eye 2027 outlook": {
 "date": "2026-12-18",
 "impact": 2,
 "label": "news",
 "why": "Preview superseded by actual decision."
 },
+"bold shift in india’s trade policy requires reform at home": {
+"date": "2026-12-18",
+"impact": 3,
+"label": "opinion",
+"why": "Argues domestic reforms are needed to make India's trade opening work."
+},
 "bpc's comment on supplemental nutrition assistance program: reforming categorical eligibility": {
 "date": "2026-12-18",
 "impact": 2,
 "label": "minor",
 "why": "Regulatory comment on SNAP."
+},
+"brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in q4: report": {
+"date": "2026-12-18",
+"impact": 3,
+"label": "news",
+"why": "Goldman's higher oil forecast reflects a longer Hormuz disruption."
 },
 "brent crude rises 3.62% on dec 16 after gulf tanker attacks": {
 "date": "2026-12-18",
@@ -749,6 +767,12 @@
 "label": "minor",
 "why": "State assembly vandalism case."
 },
+"chhattisgarh cm called tribals ‘dimagi naxal’ after ‘fleeing’ from assembly: rahul gandhi": {
+"date": "2026-12-18",
+"impact": 1,
+"label": "rhetoric",
+"why": "Party barbs over the CM's remark."
+},
 "chhattisgarh cm vishnu deo sai claims protesters came from 4 states. congress has a question for him": {
 "date": "2026-12-18",
 "impact": 1,
@@ -917,6 +941,12 @@
 "label": "in-depth",
 "why": "Brief memo on a new Northern European cyber unit and EU-India trade."
 },
+"danish central bank matches ecb rate hike to defend krone peg": {
+"date": "2026-12-18",
+"impact": 2,
+"label": "news",
+"why": "Expected peg-defending move that followed the ECB."
+},
 "data protection: your dashboards won’t save your board from a ₹250 crore penalty": {
 "date": "2026-12-18",
 "impact": 1,
@@ -1019,6 +1049,12 @@
 "label": "news",
 "why": "ECB hawkish tilt shifts euro rate expectations into 2027."
 },
+"ecb rate hike fails to sustain euro buying; eur/usd falls back to 1.0691 as rising us yields weigh": {
+"date": "2026-12-18",
+"impact": 2,
+"label": "news",
+"why": "Routine FX move after the BoJ and ECB hikes."
+},
 "ecb selects design for new euro banknotes": {
 "date": "2026-12-18",
 "impact": 2,
@@ -1109,6 +1145,12 @@
 "label": "minor",
 "why": "FX chatter."
 },
+"eurozone bond yields rise as markets brace for ecb rate decision": {
+"date": "2026-12-18",
+"impact": 3,
+"label": "news",
+"why": "Global yields rising after coordinated European hikes; tightening cycle context."
+},
 "ev transition: india must plug holes in its battery recycling rules as green mobility picks up": {
 "date": "2026-12-18",
 "impact": 2,
@@ -1175,6 +1217,12 @@
 "label": "minor",
 "why": "Technical threshold updates to bank regulation."
 },
+"final rule for stem opt is published": {
+"date": "2026-12-18",
+"impact": 4,
+"label": "news",
+"why": "Final STEM OPT rule published; directly changes work eligibility for Indian students."
+},
 "financing the us current account deficit": {
 "date": "2026-12-18",
 "impact": 3,
@@ -1198,6 +1246,12 @@
 "impact": 1,
 "label": "promo",
 "why": "Firm marketing page."
+},
+"frankfurt stocks close: dax continues recovery after ecb rate hike": {
+"date": "2026-12-18",
+"impact": 1,
+"label": "minor",
+"why": "Daily stock market close report."
 },
 "free vibe coded project brings gpu enhancement and 10x frame generation to movies and videos on pc": {
 "date": "2026-12-18",
@@ -1390,6 +1444,12 @@
 "impact": 1,
 "label": "promo",
 "why": "How-to guide."
+},
+"h-1b visa worker alleges labor trafficking in lawsuit": {
+"date": "2026-12-18",
+"impact": 2,
+"label": "news",
+"why": "Single lawsuit; may highlight H-1B sponsorship abuse but narrow."
 },
 "h.r. 8883, protecting seniors and stopping fraudsters act": {
 "date": "2026-12-18",
@@ -1673,6 +1733,12 @@
 "label": "news",
 "why": "Rehash of FTA gains already covered."
 },
+"india-eu trade deal signed: $33 billion in indian exports set for zero duty": {
+"date": "2026-12-18",
+"impact": 4,
+"label": "news",
+"why": "India-EU trade deal signing is a landmark tariff change, though the source is weak."
+},
 "india-us trade deal negotiated in an absolutely friendly, cordial atmosphere: goyal": {
 "date": "2026-12-18",
 "impact": 1,
@@ -1781,6 +1847,12 @@
 "label": "news",
 "why": "Iran's oil exports are at a six-year low, a sign of how the war is reshaping supply."
 },
+"irish central bank hikes 2027 inflation forecast to 3.8%": {
+"date": "2026-12-18",
+"impact": 2,
+"label": "news",
+"why": "Narrow national forecast revision."
+},
 "is de-dollarization overstated? the us dollar's global dominance faces a reality check": {
 "date": "2026-12-18",
 "impact": 1,
@@ -1846,6 +1918,12 @@
 "impact": 1,
 "label": "minor",
 "why": "Very old speech."
+},
+"kyiv slams trump's ukraine wartime election demands, dares 'dictator putin' to go first": {
+"date": "2026-12-18",
+"impact": 2,
+"label": "rhetoric",
+"why": "Exchange of positions on wartime elections; no decision taken."
 },
 "kysea approves new hellenic armed forces structure: cyberspace, space, and robotics enter a new era under \"agenda 2030\"": {
 "date": "2026-12-18",
@@ -2291,6 +2369,12 @@
 "label": "minor",
 "why": "Anti-defection action in Punjab; small effect on assembly numbers."
 },
+"putin denies russia invaded ukraine, questions kyiv’s legitimacy at g20 summit": {
+"date": "2026-12-18",
+"impact": 2,
+"label": "news",
+"why": "Rehash of G20 remarks covered earlier."
+},
 "putin outlines plans to modernize russia’s military and vows to meet war goals in ukraine": {
 "date": "2026-12-18",
 "impact": 3,
@@ -2422,6 +2506,18 @@
 "impact": 2,
 "label": "minor",
 "why": "Local resolution with limited legal effect."
+},
+"saudi aramco seeks to reroute crude away from strait of hormuz, sources say": {
+"date": "2026-12-18",
+"impact": 4,
+"label": "news",
+"why": "Aramco rerouting away from Hormuz signals a structural shift in oil supply."
+},
+"save commonly used immigration documents overview": {
+"date": "2026-12-18",
+"impact": 1,
+"label": "minor",
+"why": "Static USCIS reference page, not news."
 },
 "scotus takes up trump's bid to overturn e. jean carroll defamation judgment": {
 "date": "2026-12-18",
@@ -2711,6 +2807,12 @@
 "label": "opinion",
 "why": "An opinion blog on Medium."
 },
+"two-day special session of karnataka legislature to be held from december 21": {
+"date": "2026-12-18",
+"impact": 3,
+"label": "news",
+"why": "Karnataka special session on identity bills and delimitation, a federalism flashpoint."
+},
 "u.s. citizenship and immigration services filing locations and online filing options updates": {
 "date": "2026-12-18",
 "impact": 2,
@@ -2957,6 +3059,12 @@
 "label": "opinion",
 "why": "Maharashtra coalition speculation; low policy value."
 },
+"workers’ safety first: asansol tragedy calls for mining reform": {
+"date": "2026-12-18",
+"impact": 2,
+"label": "opinion",
+"why": "Editorial calling for mining safety reform after an accident."
+},
 "world gold council: global central bank gold buying momentum continued in october, with china emerging as the largest buyer.": {
 "date": "2026-12-18",
 "impact": 3,
@@ -2968,6 +3076,12 @@
 "impact": 1,
 "label": "promo",
 "why": "UNDP showcase event listing."
+},
+"zelensky holds first talk with israel's new pm, invites him to ukraine": {
+"date": "2026-12-18",
+"impact": 3,
+"label": "news",
+"why": "New Israeli PM's early outreach signals shifting Israel-Ukraine security alignment."
 },
 "‘the hypocrisy is rich’: chris van hollen blasts gop over national debt concerns, says tax cuts for the r": {
 "date": "2026-12-18",
