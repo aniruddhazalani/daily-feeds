@@ -106,7 +106,7 @@ settings:
   top_stories:
     count: 15
     min_outlets: 3
-    max_from_feed: { india: 3 }
+    max_from_feed: { india: 3, football: 2, other_sports: 1 }
     under_the_radar: { count: 8, max_outlets: 2, min_impact: 4, max_from_feed: { india: 2 } }
 
   # Regional focus: India has its own tab, so other feeds keep at most 2 India-angle stories per

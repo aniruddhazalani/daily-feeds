@@ -125,8 +125,9 @@ def top_stories(cfg: Config, candidates: list[tuple[Scored, str, str]]) -> list[
     for s, where, anchor in candidates:  # a story can be shown in two feeds; keep its best placement
         if id(s.cluster) not in best or s.score > best[id(s.cluster)][0].score:
             best[id(s.cluster)] = (s, where, anchor)
-    # Highest impact first (when rated), then the most widely covered.
-    ranked = sorted(best.values(), key=lambda t: ((t[0].rating or {}).get("impact", 3), len(t[0].cluster.outlets),
+    # Highest impact first, then the most widely covered. Unrated stories (feeds that aren't
+    # impact-rated, like sports) rank below rated ones of impact 3.
+    ranked = sorted(best.values(), key=lambda t: ((t[0].rating or {}).get("impact", 2.5), len(t[0].cluster.outlets),
                                                   t[0].score), reverse=True)
     per_feed = tcfg.get("max_from_feed") or {}
     taken: dict[str, int] = {}
