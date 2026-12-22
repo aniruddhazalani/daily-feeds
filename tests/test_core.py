@@ -332,15 +332,16 @@ class AgreedWithCritic(unittest.TestCase):
         self.assertEqual((names.count("Law Blog"), names.count("Anthropic")), (3, 5))
 
     def test_headlines_cut_for_size_do_not_use_up_the_caps(self):
-        # The critic's case: hidden 3s once deleted two 5-rated essays.
+        # The critic's case: hidden 3s once deleted two 5-rated essays. Finance isn't balanced,
+        # which matters: balancing also trims the list and would mask the bug.
         from feeds.rank import finalize, rating_key
-        news = [self.story(f"World headline number {i} today", 4, 30 - i, section="politics.world", outlet=f"O{i}") for i in range(12)]
-        news += [self.story(f"India headline number {i} today", 3, 9, section="politics.world", outlet=f"P{i}") for i in range(2)]
-        news += [self.story(f"Policy headline number {i} today", 3, 8, section="politics.world", outlet="Foreign Policy") for i in range(3)]
-        essays = [self.story("India and the new world order", 5, section="politics.world", outlet="CSIS", kind="blog"),
-                  self.story("How wars end and why", 5, section="politics.world", outlet="Foreign Policy", kind="blog")]
-        feed, c = self.cands("politics", "world", news, essays)
-        out = finalize(self.cfg, feed, c, None, {rating_key(s): s.rating for s in news + essays})["world"]
+        news = [self.story(f"World headline number {i} today", 4, 30 - i, section="finance.fiscal", outlet=f"O{i}") for i in range(12)]
+        news += [self.story(f"India headline number {i} today", 3, 9, section="finance.fiscal", outlet=f"P{i}") for i in range(2)]
+        news += [self.story(f"Policy headline number {i} today", 3, 8, section="finance.fiscal", outlet="Foreign Policy") for i in range(3)]
+        essays = [self.story("India and the new world order", 5, section="finance.fiscal", outlet="CSIS", kind="blog"),
+                  self.story("How wars end and why", 5, section="finance.fiscal", outlet="Foreign Policy", kind="blog")]
+        feed, c = self.cands("finance", "fiscal", news, essays)
+        out = finalize(self.cfg, feed, c, None, {rating_key(s): s.rating for s in news + essays})["fiscal"]
         self.assertEqual((len(out["news"]), len(out["analysis"])), (12, 2))
 
     def test_navigation_pages_are_junk(self):
