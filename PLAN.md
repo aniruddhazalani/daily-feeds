@@ -258,7 +258,7 @@ Every change below was argued by the author and a separate critic agent, and bui
 - **Wrong-section stories.** Outlet count and upvotes no longer count when a story has no keyword match and no topical source. Ratings are kept per feed.
 - **Top stories** needs impact 4+ (one sports story last). If most ratings are missing, it falls back to coverage. The page says how many ratings failed.
 - **Smaller:** at most 3 stories per outlet per section (official sources and papers exempt); no "In depth" badge from an ordinary headline alone; caps apply before lists are cut; non-web links dropped; late-page banner.
-- **Trial:** Claude also reports `same_as` for duplicate events. It is recorded in `data/ratings.json` but not used until at least 20 links are hand-checked with at most 1 wrong.
+- **Tried and removed:** asking Claude to link stories about the same event (`same_as`). The bar was at most 1 wrong in 20; the first real run had at least 2 wrong in 11 (India-Maldives talks tied to an India-Nepal meeting).
 - **Argued and rejected:** sharing slots by outlet in every section (it dropped 8 stories rated 4), pinning the Claude Code version, shrinking the state files, a looser word-match for grouping (it joined unrelated stories).
 
 ## Global first, niche signals (added 2026-12-18)

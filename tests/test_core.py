@@ -230,13 +230,6 @@ print(json.dumps({"type": "result", "is_error": False, "result": "", "structured
         self.fake_cli("#!/bin/sh\necho 'OAuth access token is invalid' >&2\nexit 1\n")
         self.assertEqual(impact.rate(self.cfg, self.stories(), {}, save=False), ({}, {"attempted": 3, "succeeded": 0}))
 
-    def test_same_as_keeps_only_valid_same_feed_unchained_links(self):
-        from feeds.impact import _resolve_same_as
-        rated = {0: {}, 1: {"same_as": 0}, 2: {"same_as": 1}, 3: {"same_as": 0}, 4: {"same_as": 9}, 5: {"same_as": 5}}
-        _resolve_same_as(rated, ["india|a", "india|b", "india|c", "ai|d", "india|e", "india|f"])
-        self.assertEqual({i: r.get("same_as") for i, r in rated.items()},
-                         {0: None, 1: "india|a", 2: None, 3: None, 4: None, 5: None})
-
 
 class RatedRanking(unittest.TestCase):
     def test_unrated_filler_dropped_low_impact_collapsed_failed_batches_kept(self):

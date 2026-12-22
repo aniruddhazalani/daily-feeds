@@ -41,7 +41,6 @@ SCHEMA = {
                     "impact": {"type": "integer", "minimum": 1, "maximum": 5},
                     "label": {"type": "string", "enum": LABELS},
                     "why": {"type": "string"},
-                    "same_as": {"type": "integer"},
                 },
                 "required": ["id", "impact", "label", "why"],
                 "additionalProperties": False,
@@ -71,9 +70,6 @@ promo (product marketing, customer stories, press-release filler), minor (small 
 
 "why": at most 18 words on why it matters to this reader. Concrete and specific; no hype, and do
 not just restate the headline.
-
-"same_as" (optional): if a story reports the same event as another story in this list from the same
-feed, give that story's id. Only for the same event, not merely the same topic; leave it out if unsure.
 
 Some stories are marked "headline only": you have not seen any of the text. Label those in-depth only
 if the outlet and headline make it clear, and do not claim details you cannot see.
@@ -153,18 +149,7 @@ def _call_claude(lines: list[str], profile: str, icfg: dict, model: str) -> dict
     for r in data.get("ratings", []):
         if isinstance(r.get("id"), int) and 1 <= int(r.get("impact", 0)) <= 5 and r.get("label") in LABELS:
             rated[r["id"]] = {"impact": int(r["impact"]), "label": r["label"], "why": str(r.get("why", ""))[:200]}
-            if isinstance(r.get("same_as"), int):
-                rated[r["id"]]["same_as"] = r["same_as"]
     return rated
-
-
-def _resolve_same_as(rated: dict[int, dict], batch: list[str]) -> None:
-    """Turn same_as ids into rating keys, dropping any that are invalid, cross-feed or chained."""
-    claims = {i: r.pop("same_as") for i, r in rated.items() if "same_as" in r}
-    for i, j in claims.items():
-        if (i != j and i < len(batch) and j in rated and 0 <= j < len(batch) and j not in claims
-                and batch[i].split("|", 1)[0] == batch[j].split("|", 1)[0]):
-            rated[i]["same_as"] = batch[j]
 
 
 def cached(cfg: Config) -> dict[str, dict]:
@@ -203,7 +188,6 @@ def rate(cfg: Config, stories: list[tuple[Scored, str]], continuing: dict,
             except Exception as e:  # one failed batch must never break the build
                 log.warning("impact: batch of %d failed: %s", len(batch), e)
                 return {}
-            _resolve_same_as(rated, batch)
             return {batch[i]: {**r, "date": today} for i, r in rated.items() if 0 <= i < len(batch)}
 
         # The first batch doubles as a probe: if Claude can't be reached (no login, expired
