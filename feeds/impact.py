@@ -6,7 +6,8 @@ GitHub Actions, or your normal login locally. No tools are enabled; headlines ar
 data and the reply must match a JSON schema. If Claude isn't available or a call fails, those
 stories simply stay unrated and the rule-based ranking is used for them.
 
-Ratings are cached in data/ratings.json for a few days, so refreshes only rate new stories.
+Ratings are cached per feed and story in data/ratings.json for a few days, so refreshes only
+rate new stories and stories already judged low don't use up slots again.
 """
 from __future__ import annotations
 
@@ -22,7 +23,7 @@ from typing import Optional
 
 from .config import DATA_DIR, Config
 from .models import Scored
-from .rank import story_key
+from .rank import rating_key
 
 log = logging.getLogger(__name__)
 CACHE_PATH = DATA_DIR / "ratings.json"
@@ -40,6 +41,7 @@ SCHEMA = {
                     "impact": {"type": "integer", "minimum": 1, "maximum": 5},
                     "label": {"type": "string", "enum": LABELS},
                     "why": {"type": "string"},
+                    "same_as": {"type": "integer"},
                 },
                 "required": ["id", "impact", "label", "why"],
                 "additionalProperties": False,
@@ -70,6 +72,12 @@ promo (product marketing, customer stories, press-release filler), minor (small 
 "why": at most 18 words on why it matters to this reader. Concrete and specific; no hype, and do
 not just restate the headline.
 
+"same_as" (optional): if a story reports the same event as another story in this list from the same
+feed, give that story's id. Only for the same event, not merely the same topic; leave it out if unsure.
+
+Some stories are marked "headline only": you have not seen any of the text. Label those in-depth only
+if the outlet and headline make it clear, and do not claim details you cannot see.
+
 If a story lists "earlier coverage" and adds no real new development, rate it 2 at most.
 Each story starts with the feed and section it would appear in. If it doesn't belong there (for example,
 a story with no India angle in an India section), rate it 2 at most, however important it is elsewhere.
@@ -88,7 +96,8 @@ def _load_cache(keep_days: int) -> dict:
         return {}
     cache = json.loads(CACHE_PATH.read_text())
     cutoff = (date.today() - timedelta(days=keep_days)).isoformat()
-    return {k: v for k, v in cache.items() if v.get("date", "") >= cutoff}
+    # Keys without a feed prefix are from before ratings were kept per feed; let them go.
+    return {k: v for k, v in cache.items() if v.get("date", "") >= cutoff and "|" in k}
 
 
 def available() -> bool:
@@ -100,8 +109,7 @@ def _line(i: int, s: Scored, where: str, cfg: Config, continuing: Optional[dict]
     lean = cfg.lean(p.domain)
     parts = [f"[{i}] {where}", f"{p.outlet}{f' ({lean})' if lean else ''}", p.title]
     snippet = p.snippet or next((it.snippet for it in s.cluster.items if it.snippet), "")
-    if snippet:
-        parts.append(snippet[:220])
+    parts.append(snippet[:220] if snippet else "(headline only)")
     n = len(s.cluster.outlets)
     if n > 1:
         others = [t for t in dict.fromkeys(it.title for it in s.cluster.items) if t != p.title][:2]
@@ -145,16 +153,33 @@ def _call_claude(lines: list[str], profile: str, icfg: dict, model: str) -> dict
     for r in data.get("ratings", []):
         if isinstance(r.get("id"), int) and 1 <= int(r.get("impact", 0)) <= 5 and r.get("label") in LABELS:
             rated[r["id"]] = {"impact": int(r["impact"]), "label": r["label"], "why": str(r.get("why", ""))[:200]}
+            if isinstance(r.get("same_as"), int):
+                rated[r["id"]]["same_as"] = r["same_as"]
     return rated
 
 
-def rate(cfg: Config, stories: list[tuple[Scored, str]], continuing: dict, save: bool = True) -> dict[str, dict]:
-    """Rate stories → {story_key: {"impact", "label", "why"}}. Cached ratings are reused."""
+def _resolve_same_as(rated: dict[int, dict], batch: list[str]) -> None:
+    """Turn same_as ids into rating keys, dropping any that are invalid, cross-feed or chained."""
+    claims = {i: r.pop("same_as") for i, r in rated.items() if "same_as" in r}
+    for i, j in claims.items():
+        if (i != j and i < len(batch) and j in rated and 0 <= j < len(batch) and j not in claims
+                and batch[i].split("|", 1)[0] == batch[j].split("|", 1)[0]):
+            rated[i]["same_as"] = batch[j]
+
+
+def cached(cfg: Config) -> dict[str, dict]:
+    """Ratings from the last few days, by rating key."""
+    return _load_cache(int((cfg.settings.get("impact") or {}).get("cache_days", 4)))
+
+
+def rate(cfg: Config, stories: list[tuple[Scored, str]], continuing: dict,
+         save: bool = True) -> tuple[dict[str, dict], dict[str, int]]:
+    """Rate stories → (every known rating by rating key, {"attempted", "succeeded"} for new ones)."""
     icfg = cfg.settings.get("impact") or {}
-    cache = _load_cache(int(icfg.get("cache_days", 4)))
+    cache = cached(cfg)
     todo: dict[str, tuple[Scored, str]] = {}
     for s, where in stories:
-        k = story_key(s)
+        k = rating_key(s)
         if k not in cache and k not in todo:
             todo[k] = (s, where)
     log.info("impact: %d stories, %d cached, %d to rate", len(stories), len(stories) - len(todo), len(todo))
@@ -178,6 +203,7 @@ def rate(cfg: Config, stories: list[tuple[Scored, str]], continuing: dict, save:
             except Exception as e:  # one failed batch must never break the build
                 log.warning("impact: batch of %d failed: %s", len(batch), e)
                 return {}
+            _resolve_same_as(rated, batch)
             return {batch[i]: {**r, "date": today} for i, r in rated.items() if 0 <= i < len(batch)}
 
         # The first batch doubles as a probe: if Claude can't be reached (no login, expired
@@ -202,7 +228,7 @@ def rate(cfg: Config, stories: list[tuple[Scored, str]], continuing: dict, save:
     if save:
         CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
         CACHE_PATH.write_text(json.dumps(cache, indent=0, sort_keys=True, ensure_ascii=False))
-    return {story_key(s): cache[story_key(s)] for s, _ in stories if story_key(s) in cache}
+    return cache, {"attempted": len(todo), "succeeded": sum(1 for k in todo if k in cache)}
 
 
 def enabled(cfg: Config) -> bool:

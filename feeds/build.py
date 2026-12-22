@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import logging
 from datetime import date, datetime, timedelta, timezone
+from itertools import zip_longest
 from pathlib import Path
 from typing import Optional
 from zoneinfo import ZoneInfo
@@ -43,6 +44,9 @@ def item_json(cfg: Config, s: Scored) -> dict:
     related = related_json(cfg, s)
     # Google News items have no snippet; borrow one from another article on the same story.
     snippet = p.snippet or next((it.snippet for it in s.cluster.items if it.snippet), "")
+    label = s.rating["label"] if s.rating else None
+    if label == "in-depth" and not snippet and rank.bucket(p.kind) == "news":
+        label = "news"  # judged from an ordinary outlet's headline alone: too thin for the badge
     return {
         "title": p.title,
         "url": p.url,
@@ -59,7 +63,7 @@ def item_json(cfg: Config, s: Scored) -> dict:
         "tag": s.tag,
         "upvotes": max(it.upvotes for it in s.cluster.items),
         "impact": s.rating["impact"] if s.rating else None,
-        "impact_label": s.rating["label"] if s.rating else None,
+        "impact_label": label,
         "why": s.rating["why"] if s.rating else None,
         "story_day": s.continuing["day"] if s.continuing else 1,
         "earlier": s.continuing["title"] if s.continuing else None,
@@ -103,32 +107,64 @@ def continuing_stories(cfg: Config, clusters: list, today: str) -> dict[int, dic
     return out
 
 
-def stories_to_rate(cfg: Config, cands: dict) -> list[tuple[Scored, str]]:
-    """The strongest rule-ranked candidates in the feeds that get impact ratings."""
+def stories_to_rate(cfg: Config, cands: dict, cache: dict[str, dict]) -> tuple[list[tuple[Scored, str]], int]:
+    """Pick the candidates Claude should judge → (stories in section order, how many the ceiling cut).
+
+    Each section list gets a number of slots, filled by rule score. Stories already rated low
+    don't take a slot. `max_new_per_build` bounds the new ratings (they use the owner's Claude
+    plan); when it binds, slots are handed out one per section list in turn so none starves.
+    """
     icfg = cfg.settings.get("impact") or {}
     per = icfg.get("per_section") or {"news": 20, "analysis": 10, "papers": 10}
-    out = []
+    hide_below = int(icfg.get("hide_below", 3))
+    picked: list[tuple[str, list[Scored]]] = []
     for feed in cfg.feeds:
         if feed.id not in (icfg.get("feeds") or []):
             continue
         for sec in feed.sections:
             for b, lst in cands[feed.id][sec.id].items():
-                out += [(s, f"{feed.title} › {sec.title}") for s in lst[:int(per.get(b, 10))]]
-    return out
+                slots = int(sec.rate.get(b, per.get(b, 10)))
+                per_outlet = sec.rate.get(f"{b}_per_outlet")
+                take: list[Scored] = []
+                outlets: dict[str, int] = {}
+                for s in lst:
+                    if len(take) >= slots:
+                        break
+                    r = cache.get(rank.rating_key(s))
+                    if r and r["impact"] < hide_below:
+                        continue
+                    name = s.primary.outlet.lower()
+                    if per_outlet and outlets.get(name, 0) >= int(per_outlet):
+                        continue
+                    outlets[name] = outlets.get(name, 0) + 1
+                    take.append(s)
+                picked.append((f"{feed.title} › {sec.title}", take))
+
+    new = [[s for s in take if rank.rating_key(s) not in cache] for _, take in picked]
+    total, ceiling = sum(map(len, new)), int(icfg.get("max_new_per_build", 0))
+    cut_ids: set[int] = set()
+    if ceiling and total > ceiling:
+        by_turn = [s for turn in zip_longest(*new) for s in turn if s is not None]
+        cut_ids = {id(s) for s in by_turn[ceiling:]}
+        log.info("impact: ceiling of %d new ratings cut %d stories", ceiling, len(cut_ids))
+    return [(s, where) for where, take in picked for s in take if id(s) not in cut_ids], len(cut_ids)
 
 
-def top_stories(cfg: Config, candidates: list[tuple[Scored, str, str]]) -> list[dict]:
-    """The day's most widely covered stories across every feed (headlines only, no repeats)."""
+def top_stories(cfg: Config, candidates: list[tuple[Scored, str, str]], rated: bool = True) -> list[dict]:
+    """The day's biggest stories across every feed (headlines only, no repeats).
+
+    With ratings: only impact 4+, however few that is, then one unrated (sports) story last.
+    Without them (Claude unavailable): the most widely covered stories, so the tab isn't empty.
+    """
     tcfg = cfg.settings.get("top_stories") or {}
     count, min_outlets = int(tcfg.get("count", 15)), int(tcfg.get("min_outlets", 3))
     best: dict[int, tuple[Scored, str, str]] = {}
     for s, where, anchor in candidates:  # a story can be shown in two feeds; keep its best placement
-        if id(s.cluster) not in best or s.score > best[id(s.cluster)][0].score:
+        held = best.get(id(s.cluster))
+        if held is None or (rank.impact_level(s), s.score) > (rank.impact_level(held[0]), held[0].score):
             best[id(s.cluster)] = (s, where, anchor)
-    # Highest impact first, then the most widely covered. Unrated stories (feeds that aren't
-    # impact-rated, like sports) rank below rated ones of impact 3.
-    ranked = sorted(best.values(), key=lambda t: ((t[0].rating or {}).get("impact", 2.5), len(t[0].cluster.outlets),
-                                                  t[0].score), reverse=True)
+    ranked = sorted((t for t in best.values() if len(t[0].cluster.outlets) >= min_outlets),
+                    key=lambda t: (rank.impact_level(t[0]), len(t[0].cluster.outlets), t[0].score), reverse=True)
     per_feed = tcfg.get("max_from_feed") or {}
     taken: dict[str, int] = {}
 
@@ -139,7 +175,14 @@ def top_stories(cfg: Config, candidates: list[tuple[Scored, str, str]]) -> list[
         taken[fid] = taken.get(fid, 0) + 1
         return True
 
-    picked = [t for t in ranked if len(t[0].cluster.outlets) >= min_outlets and allowed(t[2])][:count]
+    if rated:
+        min_impact = int(tcfg.get("min_impact", 4))
+        rated_feeds = (cfg.settings.get("impact") or {}).get("feeds") or []
+        extra = [t for t in ranked if t[2].split("-", 1)[0] not in rated_feeds][:int(tcfg.get("unrated_slots", 1))]
+        picked = [t for t in ranked if t[0].rating and t[0].rating["impact"] >= min_impact and allowed(t[2])]
+        picked = picked[:count - len(extra)] + extra
+    else:
+        picked = [t for t in ranked if allowed(t[2])][:count]
     return [{**item_json(cfg, s), "where": where, "anchor": anchor} for s, where, anchor in picked]
 
 
@@ -190,10 +233,19 @@ def run(cfg: Config, explain: Optional[str] = None, discover_sources: bool = Tru
 
     cands = {feed.id: rank.candidates(cfg, feed, clusters, now) for feed in cfg.feeds}
     continuing = continuing_stories(cfg, clusters, today)
-    to_rate = stories_to_rate(cfg, cands)
-    ratings = impact.rate(cfg, to_rate, continuing, save=save) if impact.enabled(cfg) else {}
-    # Stories that were sent for rating but came back unrated (a failed batch) fall back to rules.
-    unrated_ok = {rank.story_key(s) for s, _ in to_rate} - set(ratings)
+    ratings: dict[str, dict] = {}
+    rating = {"enabled": impact.enabled(cfg), "attempted": 0, "succeeded": 0, "cut": 0}
+    mostly_rated = False  # enough of what we sent has a rating, new or cached, to rank Top stories by it
+    unrated_ok: set[str] = set()
+    if rating["enabled"]:
+        to_rate, rating["cut"] = stories_to_rate(cfg, cands, impact.cached(cfg))
+        ratings, done = impact.rate(cfg, to_rate, continuing, save=save)
+        rating.update(done)
+        # Stories sent for rating that came back unrated (a failed batch) fall back to rules.
+        # Stories the ceiling cut were never sent, so they stay out.
+        sent = {rank.rating_key(s) for s, _ in to_rate}
+        unrated_ok = sent - set(ratings)
+        mostly_rated = bool(ratings) and len(unrated_ok) * 2 <= len(sent)
 
     feeds_out = []
     shown_sources: set[str] = set()
@@ -225,7 +277,7 @@ def run(cfg: Config, explain: Optional[str] = None, discover_sources: bool = Tru
         feeds_out.append({"id": feed.id, "title": feed.title, "tags": tags, "sections": sections,
                           "analysis_label": feed.analysis_label})
 
-    top = top_stories(cfg, top_candidates)
+    top = top_stories(cfg, top_candidates, rated=mostly_rated)
     top_ids = {id(s.cluster) for s, _, _ in top_candidates if any(t["url"] == s.primary.url for t in top)}
     radar = under_the_radar(cfg, radar_candidates, top_ids)
 
@@ -254,8 +306,9 @@ def run(cfg: Config, explain: Optional[str] = None, discover_sources: bool = Tru
         "problems": problems,
         "fallbacks": fallbacks,
         "rated": bool(ratings),
+        "rating": rating,
         "stats": {"sources": len(results), "sources_ok": len(results) - len(problems), "items": len(items),
-                  "kept": len(kept), "stories": len(clusters), "rated": len(ratings),
+                  "kept": len(kept), "stories": len(clusters), "rated": rating["succeeded"],
                   "shown": sum(len(sec[b]) for f in feeds_out for sec in f["sections"] for b in ("news", "analysis", "papers"))},
     }
 

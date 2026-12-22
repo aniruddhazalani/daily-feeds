@@ -69,6 +69,9 @@
       </label>
     </div>
   </div>
+  {% if latest %}<p id="stale-banner" class="wrap notice" hidden></p>{% endif %}
+  {% if day.rating and not day.rating.enabled %}<p class="wrap notice">Impact ratings are off for this page (no Claude token), so stories are ranked by simple rules.</p>
+  {% elif day.rating and day.rating.succeeded < day.rating.attempted * 0.95 %}<p class="wrap notice">{{ day.rating.attempted - day.rating.succeeded }} of {{ day.rating.attempted }} new impact ratings failed; those stories are ranked by simple rules.</p>{% endif %}
   <div class="wrap status-row">
     <span id="refresh-status" class="status" role="status"></span>
     <span class="read-controls">
@@ -173,7 +176,7 @@
 </main>
 
 <footer class="wrap foot">
-  {% if day.rated %}<p>Politics, Finance and AI stories are rated for impact by Claude ({{ day.stats.rated }} rated); low-impact stories are hidden. Hover a number for details.</p>{% endif %}
+  {% if day.rated %}<p>Politics, India, Finance and AI stories are rated for impact by Claude ({{ day.stats.rated }} new ratings in this build); low-impact stories are collapsed.</p>{% endif %}
   <p>{{ day.stats.shown }} stories from {{ day.stats.sources_ok }}/{{ day.stats.sources }} sources ({{ day.stats["items"] }} items fetched, {{ day.stats.stories }} unique stories in window).</p>
   {% if day.problems %}
   <details>

@@ -59,9 +59,9 @@ def score(cfg: Config, sec: Section, cl: Cluster, now: datetime) -> tuple[Option
         return None, "not from this section's sources (within its window)"
     if sec.vetted_only:
         # Search results from unknown outlets only count when a vetted outlet covers the story too.
-        if not any(cfg.is_vetted(it.domain) for it in cl.items):
+        if not any(cfg.item_vetted(it) for it in cl.items):
             return None, "no vetted outlet"
-        vetted_in_sec = [it for it in in_sec if cfg.is_vetted(it.domain)]
+        vetted_in_sec = [it for it in in_sec if cfg.item_vetted(it)]
         if vetted_in_sec:
             in_sec = vetted_in_sec
     if sec.exclude_titles:
@@ -90,6 +90,7 @@ def score(cfg: Config, sec: Section, cl: Cluster, now: datetime) -> tuple[Option
             kw += w
             hit_terms.append(term)
     kw = min(kw, KEYWORD_CAP)
+    on_topic = kw > 0 or any(cfg.sources[it.source_id].topical for it in in_sec)
     # Penalties look at this section's own articles (headline x1, snippet x0.5).
     penalty = 0.0
     for term, w in sec.penalize.items():
@@ -114,6 +115,8 @@ def score(cfg: Config, sec: Section, cl: Cluster, now: datetime) -> tuple[Option
     if primary.kind == "paper":
         best = max(it.upvotes for it in cl.items)
         upvotes = math.log1p(best) if best else -1.5  # arXiv-only papers need to earn their place
+    if not on_topic:  # popularity can't carry a story into a section it has nothing to do with
+        coverage, upvotes = 0.0, min(upvotes, 0.0)
     money = money_bonus(titles) if sec.money_bonus else 0.0
     total = kw + topical + source + coverage + recency + upvotes + money
     parts = {"keyword": round(kw, 2), "topical": topical, "source": source, "coverage": round(coverage, 2),
@@ -164,27 +167,32 @@ def finalize(cfg: Config, feed: Feed, cands: dict[str, dict[str, list[Scored]]],
              unrated_ok: Optional[set] = None) -> dict[str, dict[str, list[Scored]]]:
     """Apply impact ratings and storyline detection, then balance and cut each list to size.
 
-    ratings:    {story key: {"impact": 1-5, ...}}  (see impact.py). In a rated feed, low-impact stories
-                move to a collapsed "low" list and the rest are re-ordered by impact first, rule score
-                second. Unrated stories are dropped (they ranked below everything that was rated),
-                except those in `unrated_ok`: stories whose rating batch failed, which fall back to rules.
+    ratings:    {rating key: {"impact": 1-5, ...}}  (see impact.py). In a rated feed, low-impact stories
+                move to a collapsed "low" list and the rest are ordered by impact first, rule score
+                second. Unrated stories are dropped, except those in `unrated_ok`: stories whose
+                rating batch failed, which fall back to rules and sort below the rated ones.
     continuing: {id(cluster): {"day": N, "major": bool, ...}}. Continuing headlines without a major
                 development move to a compact "developing" list instead of taking a slot.
     """
     icfg = cfg.settings.get("impact") or {}
     hide_below = int(icfg.get("hide_below", 3))
-    weight = float(icfg.get("weight", 3.0))
-    rated_feed = bool(ratings) and feed.id in (icfg.get("feeds") or [])
+    in_rated_set = feed.id in (icfg.get("feeds") or [])
+    rated_feed = bool(ratings) and in_rated_set
+    # Outside the India tab, at most N India-angle stories per section; and at most N per outlet.
+    rcfg = cfg.settings.get("regional_focus") or {}
+    regional_cap = None if feed.id == rcfg.get("feed") else rcfg.get("max_per_section_elsewhere")
+    outlet_cap = icfg.get("max_per_outlet") if in_rated_set else None
     out: dict[str, dict[str, list[Scored]]] = {}
     for sec in feed.sections:
         limits = {"news": sec.max_items, "analysis": sec.max_analysis, "papers": sec.max_papers}
         out[sec.id] = {"developing": [], "low": []}
+        lists: dict[str, list[Scored]] = {}
         for b, lst in cands[sec.id].items():
             lst = list(lst)
             if rated_feed:
                 kept = []
                 for s in lst:
-                    k = story_key(s)
+                    k = rating_key(s)
                     r = ratings.get(k)
                     s.rating = r
                     if r is None and k not in (unrated_ok or set()):
@@ -193,8 +201,7 @@ def finalize(cfg: Config, feed: Feed, cands: dict[str, dict[str, list[Scored]]],
                         out[sec.id]["low"].append(s)
                         continue
                     kept.append(s)
-                lst = sorted(kept, key=lambda s: s.score + (weight * (s.rating["impact"] - 3) if s.rating else 0),
-                             reverse=True)
+                lst = sorted(kept, key=lambda s: (impact_level(s), s.score), reverse=True)
             if b == "news" and continuing:
                 fresh = []
                 for s in lst:
@@ -206,14 +213,51 @@ def finalize(cfg: Config, feed: Feed, cands: dict[str, dict[str, list[Scored]]],
                         fresh.append(s)
                 lst = fresh
                 del out[sec.id]["developing"][8:]
-            if feed.balance and b != "papers":
-                lst = balance(cfg, lst, limits[b])
+            lists[b] = lst
+        # Each list is capped before it is cut to size, so a dropped story's slot goes to the next one.
+        shown: list[Scored] = []
+        for b in ("news", "analysis", "papers"):
+            lst = lists[b]
+            if b != "papers":
+                lst = _capped(lst, regional_cap, lambda s: "regional" if is_regional(cfg, s) else None, shown)
+                # Official sources are exempt: a lab's or ministry's own posts are what the section is for.
+                lst = _capped(lst, outlet_cap, lambda s: None if s.primary.kind == "official" else s.primary.outlet.lower(), shown)
+                if feed.balance:
+                    lst = balance(cfg, lst, limits[b])
             out[sec.id][b] = lst[:limits[b]]
-        _cap_regional(cfg, feed, out[sec.id])
+            shown += out[sec.id][b]
         low = out[sec.id]["low"]
         low.sort(key=lambda s: (s.rating["impact"], s.score), reverse=True)
         del low[15:]
     return out
+
+
+def impact_level(s: Scored) -> float:
+    """Sort key: Claude's impact rating; unrated stories sit just below a 3."""
+    return s.rating["impact"] if s.rating else 2.5
+
+
+def _capped(lst: list[Scored], cap: Optional[int], key, shown: list[Scored]) -> list[Scored]:
+    """Drop stories once `cap` of the same key are used up. key(s) is None for exempt stories.
+
+    `shown` is what the section already displays, so headlines that were cut for size never use
+    up the allowance of the analysis list below them.
+    """
+    if cap is None:
+        return lst
+    used: dict[str, int] = {}
+    for s in shown:
+        if key(s):
+            used[key(s)] = used.get(key(s), 0) + 1
+    kept = []
+    for s in lst:
+        k = key(s)
+        if k:
+            used[k] = used.get(k, 0) + 1
+            if used[k] > int(cap):
+                continue
+        kept.append(s)
+    return kept
 
 
 @lru_cache(maxsize=None)
@@ -231,28 +275,15 @@ def is_regional(cfg: Config, s: Scored) -> bool:
     return bool(_regional_re(terms).search(text))
 
 
-def _cap_regional(cfg: Config, feed: Feed, lists: dict[str, list[Scored]]) -> None:
-    """Outside the regional feed, keep at most N regional stories per section (headlines + analysis)."""
-    rcfg = cfg.settings.get("regional_focus") or {}
-    cap = rcfg.get("max_per_section_elsewhere")
-    if cap is None or feed.id == rcfg.get("feed"):
-        return
-    seen = 0
-    for b in ("news", "analysis"):
-        kept = []
-        for s in lists.get(b, []):
-            if is_regional(cfg, s):
-                seen += 1
-                if seen > int(cap):
-                    continue
-            kept.append(s)
-        lists[b] = kept
-
-
 def story_key(s: Scored) -> str:
-    """Stable id for a story across runs (used to cache impact ratings)."""
+    """Stable id for a story across runs."""
     titles = sorted({it.title.lower() for it in s.cluster.items})
     return titles[0][:160]
+
+
+def rating_key(s: Scored) -> str:
+    """Cache key for a rating. Includes the feed: whether a story belongs is judged per feed."""
+    return f"{s.section_key.split('.', 1)[0]}|{story_key(s)}"
 
 
 def rank_feed(cfg: Config, feed: Feed, clusters: list[Cluster], now: datetime) -> dict[str, dict[str, list[Scored]]]:
@@ -270,6 +301,8 @@ def balance(cfg: Config, ranked: list[Scored], limit: int) -> list[Scored]:
     the same story from an outlet on the other side (and show that outlet instead), then
     for the best other qualifying story from the other side. If neither exists, the item
     is taken anyway: balance never drops news, it only reorders and swaps outlets.
+    A story only gives way to another of the same impact, so a 3 never outranks a 4; the
+    left/right count carries over, so lower levels make up for any imbalance above them.
     Center and unrated outlets don't count either way.
     """
     pool = list(ranked)
@@ -285,7 +318,8 @@ def balance(cfg: Config, ranked: list[Scored], limit: int) -> list[Scored]:
                 cand.primary = max(same_story, key=lambda it: (cfg.sources[it.source_id].weight, it.published))
                 lean = want
             else:
-                other = next((s for s in pool if cfg.lean(s.primary.domain) == want), None)
+                level = impact_level(cand)
+                other = next((s for s in pool if impact_level(s) == level and cfg.lean(s.primary.domain) == want), None)
                 if other:
                     cand, lean = other, want
         pool.remove(cand)

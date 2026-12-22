@@ -1,6 +1,6 @@
 # Daily Feeds
 
-A personal news page with six feeds: **Politics, India, Finance, AI, Football, Other Sports**. A GitHub Action rebuilds it every morning (scheduled from 01:07 IST because GitHub starts runs hours late, so it's ready by 6:00) and publishes it to GitHub Pages.
+A personal news page with six feeds: **Politics, India, Finance, AI, Football, Other Sports**. A GitHub Action rebuilds it every morning (aiming for 6:00 AM IST; GitHub's scheduler runs hours late, so some days it is later) and publishes it to GitHub Pages.
 
 - About 190 trusted sources: outlet RSS, official press releases, expert blogs and newsletters, arXiv, Hugging Face Daily Papers, and Google News searches for topics no single outlet covers well.
 - Headlines and links, with a one-line "why it matters" from Claude's impact rating (see below). No API keys.
@@ -10,9 +10,9 @@ See [PLAN.md](PLAN.md) for the full design.
 
 ## On the page
 
-- **Impact rating:** Claude reads every candidate story in Politics, India, Finance and AI and rates it 1–5 for you, using the reader profile in `settings.impact.profile`. Stories rated 1–2 go into a collapsed **Low impact** list at the bottom of each section (with the reason), and the rest are ordered by impact. In rated feeds, only rated stories are shown; if Claude is unavailable, the page falls back to rule-based ranking. Each shows its rating and one line on why it matters, plus an **In depth** or **Opinion** label where relevant. It runs through your Claude subscription (see *How it runs*).
+- **Impact rating:** Claude judges the strongest candidates in each Politics, India, Finance and AI section and rates them 1–5 for you. It sees the headline, outlet and up to 220 characters of summary (often only the headline), not the full article. It works from the reader profile in `settings.impact.profile`. Stories rated 1–2 go into a collapsed **Low impact** list at the bottom of each section (with the reason), and the rest are ordered by impact, highest first. In rated feeds, only rated stories are shown; if Claude is unavailable, the page falls back to rule-based ranking. Each shows its rating and one line on why it matters, plus an **In depth** or **Opinion** label where relevant. It runs through your Claude subscription (see *How it runs*).
 - **Developing:** a headline that continues a storyline shown in the last 3 days moves to a compact "Developing" list at the bottom of its section, with a "Day N" label, unless its coverage jumped (2× or +5 outlets), which signals a real new development.
-- **Top stories:** the first tab lists the day's highest-impact, widely covered stories across every feed (3+ outlets, at most 3 from the India tab), then **Under the radar**: high-impact stories that only one or two outlets covered. Each is labelled with its feed and section; click the label to jump there. Tune with `settings.top_stories`.
+- **Top stories:** the first tab lists stories rated 4 or 5 that 3 or more outlets covered (at most 3 from the India tab, plus one sports story last; a quiet day gives a short list), then **Under the radar**: high-impact stories that only one or two outlets covered. Each is labelled with its feed and section; click the label to jump there. Tune with `settings.top_stories`.
 - **Global first:** India has its own tab, so other feeds show at most 2 India-angle stories per section (`settings.regional_focus`). Google News searches use the global edition, except searches only the India tab uses.
 - **Read tracking:** opening any article of a story marks the story as read, and it fades. "Hide read" hides read stories, and "Mark this tab read" clears a tab. Tab counts show unread stories. Stories that weren't on the page the last time you looked get a **New** badge. All of this is stored in your browser only, so each device keeps its own.
 - **Refresh:** the button rebuilds the page with the latest news (about 3 minutes) and reloads it when the new version is live. It's limited to **once an hour**. The button shows when the next refresh is allowed, and the workflow itself refuses manual builds within an hour of the last build (`settings.refresh.min_minutes`). One-time setup per device: the first click asks for a GitHub fine-grained token with **Actions: Read and write** on this repository only. It's stored only in that browser and sent only to GitHub. To bypass the limit yourself, run the workflow on GitHub with **force** ticked.
@@ -65,7 +65,7 @@ Other commands:
 
 **Story grouping:** articles about the same story are grouped under one entry, even when the headlines differ. Expand "N more articles" to see the others with their outlet and lean. Grouping compares the distinctive words in headlines and snippets, weighted by how rare each word is that day, so names count for more than common words like "Trump" or "India". News, analysis and papers are grouped separately. Tune it with `settings.story_grouping`: raise `similarity` (default 0.4) if unrelated stories end up together, lower it if one story is split across entries.
 
-**Political balance:** `leans:` rates outlet domains as left, center or right (subdomains included). Each headline shows its outlet's lean, and Politics sections show a Left / Center / Right count. Feeds with `balance: true` (Politics) never let left or right get more than one item ahead when the other side has qualifying stories. The app first tries the same story from an outlet on the other side, then the other side's next-best story. Nothing is dropped if only one side covers the news. To change a rating, move the domain between lists.
+**Political balance:** `leans:` rates outlet domains as left, center or right (subdomains included). Each headline shows its outlet's lean, and Politics sections show a Left / Center / Right count. Feeds with `balance: true` (Politics) keep left and right as even as they can among stories of the same impact; a lower-rated story never jumps ahead of a higher-rated one, and later stories make up for any imbalance. The app first tries the same story from an outlet on the other side, then the other side's next-best story. Nothing is dropped if only one side covers the news. To change a rating, move the domain between lists.
 
 **Discovered sources** (`data/discovered_sources.yaml`, written by the app):
 - **Promote:** copy the line shown in the "New sources" tab into `feeds.yaml` and add it to sections. It's then trusted, and the app drops its own copy.
@@ -74,7 +74,7 @@ Other commands:
 
 ## How it runs
 
-`.github/workflows/daily.yml` has seven scheduled slots, every 30 minutes from 01:07 to 04:07 IST. GitHub starts them about 2–3 hours late on this repo, and news is fetched when a run actually starts. Runs keep building until there's a page built after 03:00 IST; after that, the remaining slots exit in seconds. GitHub's scheduler is best-effort: runs can be an hour or more late, or dropped, so keep several slots and avoid the top of the hour. It also runs on demand via **Actions → Daily feeds → Run workflow**. It:
+`.github/workflows/daily.yml` asks to run every hour. GitHub starts scheduled runs anywhere from 1 to 20 hours late, so the first run to arrive after midnight IST waits until 03:00 and builds; if none arrives by then, the next one builds on arrival. The rest exit in seconds (`feeds/guard.py`). This makes 6:00 likely, not certain. If the page is late, a banner says so and **Refresh** builds it at once. It also runs on demand via **Actions → Daily feeds → Run workflow**. It:
 1. runs the tests,
 2. builds the page,
 3. commits `data/` (daily snapshots for the archive, the already-shown list, discovery state),
@@ -88,4 +88,4 @@ One-time setup after pushing: **Settings → Pages → Source: GitHub Actions**.
 1. On your Mac, run `claude setup-token` and sign in. It prints a long-lived token.
 2. Add it as a repository secret: `gh secret set CLAUDE_CODE_OAUTH_TOKEN --repo aniruddhazalani/daily-feeds` (paste when prompted), or use **Settings → Secrets and variables → Actions**.
 
-About 300 stories are rated per build in batches of 40, and ratings are cached for 4 days so refreshes only rate new stories. If the token is missing or expires, the build still runs with rule-based ranking, and the footer stops showing the rating note.
+At most 440 new stories are rated per build, in batches of 40 (`impact.max_new_per_build`). Ratings are cached for 4 days, so refreshes only rate new stories and stories already rated low don't use a slot again. If the token is missing or expires, the build still runs with rule-based ranking, and a notice at the top of the page says ratings didn't run.

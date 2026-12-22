@@ -19,6 +19,7 @@
 #   exclude:     [terms]          any match drops the item from this section
 #   require_any: [terms]          item must match at least one of these (optional)
 #   min_score / max_items / max_analysis / max_papers: optional overrides
+#   rate: {news|analysis|papers: N, analysis_per_outlet: N}  how many stories Claude judges here
 #   window_hours: keep stories this long for slow-moving sections (e.g. 168 = 7 days);
 #                 the already-shown list stops repeats
 
@@ -43,6 +44,7 @@ settings:
     - '\bOdds\b.*\bBookmakers\b'
     - '\bPredictions?,? Odds\b|\bBest Bets\b|\bBetting Tips\b'
     - '^MEA \|'                    # MEA site navigation pages
+    - '^(Tags|PDF) \|'             # ING Think tag and download pages
     - '%[0-9A-Fa-f]{2}%[0-9A-Fa-f]{2}'   # URL-encoded titles (feeds that break on non-Latin text)
   dedupe_threshold: 88
   # Group articles about the same story (even with different headlines) under one entry.
@@ -51,7 +53,7 @@ settings:
   # Outlets trusted to *report* news even when they reach us through a Google News search.
   # Feeds with `vetted_only: true` keep a search result only if its outlet is vetted
   # (this list, or any trusted source in this file) or a vetted outlet covers the same story.
-  vetted_domains: [reuters.com, apnews.com, bloomberg.com, ft.com, wsj.com, nytimes.com, washingtonpost.com,
+  vetted_domains: [uber.com, reuters.com, apnews.com, bloomberg.com, ft.com, wsj.com, nytimes.com, washingtonpost.com,
                    economist.com, cnbc.com, axios.com, theverge.com, arstechnica.com, technologyreview.com, wired.com,
                    theinformation.com, techcrunch.com, venturebeat.com, semafor.com, fortune.com, businessinsider.com,
                    forbes.com, geekwire.com, siliconangle.com, theregister.com, zdnet.com, engadget.com, tomshardware.com,
@@ -73,12 +75,15 @@ settings:
     fallback_models: [sonnet]   # tried if the plan refuses the main model
     effort: low
     hide_below: 3
-    weight: 3.0            # score points per impact level above/below 3
+    max_new_per_build: 440 # ceiling on new ratings per build (11 batches); they use your Claude plan
+    max_per_outlet: 3      # per section, headlines + analysis; official sources and papers are exempt
     batch_size: 40
     parallel: 3
     cache_days: 4
     timeout_seconds: 300
-    per_section: { news: 30, analysis: 12, papers: 12 }   # how deep to rate; unrated stories aren't shown
+    # How many stories per section Claude judges; unrated stories aren't shown. A section can
+    # override this with `rate:`. Stories already rated low don't take a slot.
+    per_section: { news: 30, analysis: 12, papers: 12 }
     profile: |
       One reader who works in AI (focused on LLMs and recommender systems) and wants a global picture
       without wasting time. They live in India, but India is one interest among many: outside the India
@@ -106,6 +111,8 @@ settings:
   top_stories:
     count: 15
     min_outlets: 3
+    min_impact: 4          # the list may be short on a quiet day
+    unrated_slots: 1       # one sports story, placed last
     max_from_feed: { india: 3, football: 2, other_sports: 1 }
     under_the_radar: { count: 8, max_outlets: 2, min_impact: 4, max_from_feed: { india: 2 } }
 
@@ -389,7 +396,7 @@ sources:
   gn_us_debt:       { type: gnews, kind: search, query: '("Treasury auction" OR "debt ceiling" OR "national debt" OR "interest costs" OR "interest payments" OR "credit rating" OR "Treasury refunding") US' }
 
   # ---------- Finance: Project 2025 / Agenda 2030 ----------
-  un_sdg:           { type: rss, kind: official, name: UN SDGs, url: "https://www.un.org/sustainabledevelopment/feed/", topical: true }
+  un_sdg:           { type: rss, kind: official, name: UN SDGs, url: "https://www.un.org/sustainabledevelopment/feed/" }
   gn_project2025:   { type: gnews, kind: search, query: '"Project 2025"' }
   gn_agenda2030:    { type: gnews, kind: search, query: '"Agenda 2030" OR "Sustainable Development Goals"' }
 
@@ -531,6 +538,7 @@ feeds:
                   national_interest, fdd, hudson, heritage, aei, hoover, the_hill, axios, wion_world,
                   atlantic_intl, economist_intl, economist_briefing, reuters_investigates, ft_bigread,
                   bloomberg_bigtake, city_journal, chartbook, noahpinion, semafor, rest_of_world]
+        rate: { analysis: 30, analysis_per_outlet: 2 }   # ~30 think tanks and magazines: spread the slots
         include: { war: 2, ceasefire: 3, sanctions: 2, NATO: 3, "Security Council": 3, summit: 2, election: 1,
                    coup: 3, missile: 2, strike: 1, invasion: 3, diplomacy: 2, diplomatic: 2, treaty: 2, Ukraine: 2,
                    Russia: 2, China: 2, Taiwan: 2, Israel: 2, Gaza: 2, Iran: 2, "North Korea": 2, "South China Sea": 3,

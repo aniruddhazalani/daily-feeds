@@ -105,8 +105,8 @@ def parse_feed(src: Source, body: bytes, now: datetime) -> FetchResult:
     for e in entries:
         title = clean_text(e.get("title", ""), 300)
         link = e.get("link", "")
-        if not title or not link:
-            continue
+        if not title or not link.lower().startswith(("http://", "https://")):
+            continue  # a feed could supply a javascript: link, and the page keeps a token in the browser
         published = min(_dt(e.get("published_parsed")) or _dt(e.get("updated_parsed")) or now, now)
         outlet = src.name or res.feed_title
         domain = norm_domain(urlparse(link).hostname or "")

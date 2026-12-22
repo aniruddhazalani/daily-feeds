@@ -2,17 +2,11 @@ name: Daily feeds
 
 on:
   schedule:
-    # GitHub's scheduler is best-effort, and on this repo runs start ~2.5h late (the 03:37
-    # slot ran at 05:59 on Oct 24) or get dropped. News is fetched when the run actually
-    # starts, so scheduling early doesn't make it staler. Seven slots, 01:07–04:07 IST;
-    # once a page has been built after 03:00 IST, later slots exit in seconds.
-    - cron: "37 19 * * *"   # 01:07 IST
-    - cron: "7 20 * * *"    # 01:37 IST
-    - cron: "37 20 * * *"   # 02:07 IST
-    - cron: "7 21 * * *"    # 02:37 IST
-    - cron: "37 21 * * *"   # 03:07 IST
-    - cron: "7 22 * * *"    # 03:37 IST
-    - cron: "37 22 * * *"   # 04:07 IST
+    # GitHub starts scheduled runs hours late, by a different amount each day, so aiming a
+    # few slots at 6:00 doesn't work (28 of 35 pages were late). Ask every hour instead: the
+    # first run to arrive after midnight IST builds at 03:00, or on arrival if that is later.
+    # The rest exit in seconds. The rules are in feeds/guard.py.
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       force:
@@ -25,13 +19,11 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: daily-feeds
-  cancel-in-progress: false
-
 jobs:
   check:
+    # May sleep up to 3 hours (until 03:00 IST). It holds no lock, so Refresh still works meanwhile.
     runs-on: ubuntu-latest
+    timeout-minutes: 200
     outputs:
       run: ${{ steps.guard.outputs.run }}
     steps:
@@ -39,33 +31,9 @@ jobs:
         with:
           sparse-checkout: |
             data/days
+            feeds
       - id: guard
-        # Scheduled runs: skip once this morning's page (built after 03:00 IST) exists.
-        # Manual runs (the page's Refresh button): skip if the last build was less than
-        # refresh.min_minutes ago (feeds.yaml), unless started with force.
-        run: |
-          python3 - <<'PY'
-          import json, os, pathlib, re
-          from datetime import datetime, timedelta, timezone
-          ist = timezone(timedelta(hours=5, minutes=30))
-          now = datetime.now(ist)
-          snaps = sorted(pathlib.Path("data/days").glob("*.json"))
-          last = (datetime.fromisoformat(json.loads(snaps[-1].read_text())["generated_at"]).astimezone(ist)
-                  if snaps else None)
-          m = re.search(r"refresh:.*min_minutes:\s*(\d+)", pathlib.Path("feeds.yaml").read_text())
-          min_minutes = int(m.group(1)) if m else 60
-          if os.environ["EVENT"] == "schedule":
-              skip = bool(last and last.date() == now.date() and last.hour >= 3)
-              why = "this morning's page is already built"
-          else:
-              skip = (os.environ["FORCE"] != "true" and last is not None
-                      and now - last < timedelta(minutes=min_minutes))
-              why = f"last build was at {last:%H:%M} IST; refreshes are limited to one per {min_minutes} min" if last else ""
-          if skip:
-              print(f"::notice::Skipping build: {why}")
-          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
-              out.write("run=" + ("false" if skip else "true") + "\n")
-          PY
+        run: python3 feeds/guard.py check
         env:
           EVENT: ${{ github.event_name }}
           FORCE: ${{ inputs.force }}
@@ -75,23 +43,41 @@ jobs:
     if: needs.check.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    concurrency:            # one build at a time; the others re-check below once it's their turn
+      group: daily-feeds-build
+      cancel-in-progress: false
+    outputs:
+      run: ${{ steps.guard.outputs.run }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main         # not the commit from when the run was queued: data/ may have moved on
+
+      - id: guard
+        run: python3 feeds/guard.py build
+        env:
+          EVENT: ${{ github.event_name }}
+          FORCE: ${{ inputs.force }}
 
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.run == 'true'
         with:
           python-version: "3.11"
           cache: pip
 
       - run: pip install -r requirements.txt
+        if: steps.guard.outputs.run == 'true'
 
       - name: Tests
+        if: steps.guard.outputs.run == 'true'
         run: python -m unittest discover tests
 
       - name: Install Claude Code (for impact rating)
+        if: steps.guard.outputs.run == 'true'
         run: npm install -g @anthropic-ai/claude-code
 
       - name: Build feeds
+        if: steps.guard.outputs.run == 'true'
         env:
           # Claude Pro/Max subscription token from `claude setup-token`. Without it the
           # page is still built, ranked by rules only.
@@ -99,6 +85,7 @@ jobs:
         run: python -m feeds build
 
       - name: Commit data
+        if: steps.guard.outputs.run == 'true'
         run: |
           git config user.name "daily-feeds-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -108,13 +95,29 @@ jobs:
             git push
           fi
 
+      # Ratings use the owner's Claude plan. If a later step failed, keep them so the next
+      # hourly run doesn't pay for the same ones again. Nothing else from the failed build is kept.
+      - name: Keep ratings from a failed build
+        if: failure() && steps.guard.outputs.run == 'true'
+        run: |
+          [ -f data/ratings.json ] || exit 0
+          cp data/ratings.json "$RUNNER_TEMP/ratings.json"
+          git fetch -q origin main && git checkout -q -f -B keep-ratings origin/main
+          cp "$RUNNER_TEMP/ratings.json" data/ratings.json && git add data/ratings.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="daily-feeds-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "ratings: kept from a failed build" && git push -q origin HEAD:main
+
       - uses: actions/configure-pages@v5
+        if: steps.guard.outputs.run == 'true'
       - uses: actions/upload-pages-artifact@v3
+        if: steps.guard.outputs.run == 'true'
         with:
           path: site
 
   deploy:
     needs: build
+    if: needs.build.outputs.run == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

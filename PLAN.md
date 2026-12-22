@@ -12,7 +12,7 @@
 
 ## Architecture
 ```
-GitHub Actions (seven slots 01:07–04:07 IST; GitHub starts them ~2.5h late; builds until one lands after 03:00 IST)
+GitHub Actions (asks hourly; feeds/guard.py builds once a day, at 03:00 IST or on the first arrival after that)
   └─ python -m feeds build
        1. load feeds.yaml + data/discovered_sources.yaml
        2. fetch all sources in parallel (RSS/Atom, arXiv API, Google News RSS queries, HF papers)
@@ -249,6 +249,18 @@ Guardrails: at most 5 new sources per day, at most 40 discovered sources active 
 6. Create the GitHub repo, add the Actions workflow (commits `data/` and deploys Pages), and do a first scheduled run.
 7. README: how to add a feed or section, promote or mute a source, and tune a section.
 
+## Review with an independent critic (2026-12-22)
+Every change below was argued by the author and a separate critic agent, and built only where both agreed.
+- **Bug: arXiv papers were discarded from 31 Oct to 22 Dec.** `vetted_only` judged them by domain, and arXiv sources have none. Items are now vetted by their source; open Google News searches are still judged by outlet.
+- **Late pages.** 28 of 35 pages came after 6:00 (one day had none): GitHub's delay ranged from 1 to 20 hours. Hourly runs plus `feeds/guard.py` replace the seven fixed slots.
+- **Ordering.** Lists were not sorted by impact as documented (32 of 60 were out of order). Now impact first, then rule score; balance only swaps stories of equal impact.
+- **What Claude gets to judge.** 140 of 485 slots went to stories already rejected; they no longer take a slot. World analysis rates 30 pieces, at most 2 per outlet, instead of 12. New ratings are capped at 440 per build, shared across sections. A normal morning now uses about all of them, up from about 334: roughly a third more plan usage.
+- **Wrong-section stories.** Outlet count and upvotes no longer count when a story has no keyword match and no topical source. Ratings are kept per feed.
+- **Top stories** needs impact 4+ (one sports story last). If most ratings are missing, it falls back to coverage. The page says how many ratings failed.
+- **Smaller:** at most 3 stories per outlet per section (official sources and papers exempt); no "In depth" badge from an ordinary headline alone; caps apply before lists are cut; non-web links dropped; late-page banner.
+- **Trial:** Claude also reports `same_as` for duplicate events. It is recorded in `data/ratings.json` but not used until at least 20 links are hand-checked with at most 1 wrong.
+- **Argued and rejected:** sharing slots by outlet in every section (it dropped 8 stories rated 4), pinning the Claude Code version, shrinking the state files, a looser word-match for grouping (it joined unrelated stories).
+
 ## Global first, niche signals (added 2026-12-18)
 - Measured: 5–7 of 15 Top stories had an India angle; Google News searches all ran in the India edition; about half of Other Sports came from Indian outlets.
 - Google News now uses the global (US English) edition, except searches used only by the India tab (`regional_focus.edition`).
@@ -271,7 +283,7 @@ Guardrails: at most 5 new sources per day, at most 40 discovered sources active 
 - **In depth:** Politics' analysis list is "In depth & analysis", fed by long-form sources on both sides: The Atlantic and ProPublica (left); The Economist, Reuters Investigates, FT Big Read and Bloomberg Big Take (center); City Journal, The Free Press and National Review (right).
 - **AI quality rules:** stock and SEO sites muted. `vetted_only` keeps search results only from vetted outlets. `exclude_titles` drops tutorials, events, podcasts, listicles and customer stories. Funding is ranked by round size, and arXiv papers without HF upvotes are ranked down.
 - **Developing:** today's stories are matched (TF-IDF, ≥ 3 shared distinctive words, similarity ≥ 0.4) against headlines from the previous 3 days. Continuations without a coverage jump move to a compact list with "Day N".
-- **Impact rating (`feeds/impact.py`):** the top rule-ranked candidates per section (news 20, analysis 10, papers 10) in Politics, Finance and AI are sent in batches of 40 to `claude -p` (Claude Code headless, no tools, JSON-schema output, model `opus`, effort `low`). Each story gets impact 1–5, a label and a one-line why. Ratings are cached 4 days in `data/ratings.json`. Stories below 3 go to a collapsed "Low impact" list; the rest are ordered by score + 3 × (impact − 3). Unrated stories in rated feeds are dropped unless their batch failed. Rating depth: news 30, analysis 12, papers 12 per section. Auth is the user's Claude subscription via `CLAUDE_CODE_OAUTH_TOKEN`. If the first batch fails, the remaining batches are skipped and rules alone decide.
+- **Impact rating (`feeds/impact.py`):** the top rule-ranked candidates per section (see `impact.per_section`) in Politics, Finance and AI are sent in batches of 40 to `claude -p` (Claude Code headless, no tools, JSON-schema output, model `opus`, effort `low`). Each story gets impact 1–5, a label and a one-line why. Ratings are cached 4 days in `data/ratings.json`. Stories below 3 go to a collapsed "Low impact" list; the rest are ordered by score + 3 × (impact − 3). Unrated stories in rated feeds are dropped unless their batch failed. Rating depth: news 30, analysis 12, papers 12 per section. Auth is the user's Claude subscription via `CLAUDE_CODE_OAUTH_TOKEN`. If the first batch fails, the remaining batches are skipped and rules alone decide.
 
 ## Reading features (added 2026-10-27)
 - **Top stories tab:** stories shown in any feed's headlines, ranked by number of outlets and then score. Top 15 with ≥ 3 outlets; each placed at its best-scoring feed and section.

@@ -148,6 +148,18 @@
     if (panel) remember([...panel.querySelectorAll(".item[data-url]")].flatMap(linksOf));
   });
 
+  // Say so when the morning build is late, instead of quietly showing yesterday's page.
+  const stale = document.getElementById("stale-banner");
+  if (stale) {
+    const built = Date.parse(document.querySelector('meta[name="feeds-generated"]').content);
+    const hour = 3600000, ist = 5.5 * hour;
+    const midnight = Math.floor((now + ist) / (24 * hour)) * 24 * hour - ist;  // today 00:00 IST
+    if (now >= midnight + 6 * hour && built < midnight + 3 * hour) {
+      stale.textContent = "Today's page isn't built yet; this is the previous one. Press Refresh to build it now.";
+      stale.hidden = false;
+    }
+  }
+
   /* ---------------- Refresh (starts the GitHub workflow; at most once an hour) ---------------- */
   const btn = document.getElementById("refresh");
   const status = document.getElementById("refresh-status");

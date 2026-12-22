@@ -43,6 +43,16 @@ class Source:
     meta: dict = field(default_factory=dict)  # discovery bookkeeping
 
     @property
+    def vouches_for_items(self) -> bool:
+        """True if whatever this source returns can be trusted because the source itself is.
+
+        Open Google News queries (kind "search", or gnews without a site: filter) return
+        arbitrary outlets, so those are judged by the outlet's domain instead.
+        """
+        return (not self.discovered and self.kind != "search"
+                and (self.type != "gnews" or "site:" in (self.query or "")))
+
+    @property
     def domains(self) -> set[str]:
         """Domains this source publishes from (used to tell known from unknown domains)."""
         out = set()
@@ -75,6 +85,7 @@ class Section:
     money_bonus: bool = False      # rank funding stories by the size of the round
     vetted_only: bool = False      # search results count only from vetted outlets (set per feed)
     exclude_titles: list = field(default_factory=list)  # compiled regexes (set per feed)
+    rate: dict = field(default_factory=dict)  # overrides impact.per_section; analysis_per_outlet caps one outlet's slots
 
     @property
     def key(self) -> str:
@@ -99,6 +110,11 @@ class Config:
     ignore_sources: set[str]
     leans: dict[str, str] = field(default_factory=dict)  # domain → left | center | right
     vetted: set = field(default_factory=set)  # outlets trusted to report news (see settings.vetted_domains)
+
+    def item_vetted(self, item) -> bool:
+        """An item is vetted if its source vouches for it, or its outlet is on the vetted list."""
+        src = self.sources.get(item.source_id)
+        return bool(src and src.vouches_for_items) or self.is_vetted(item.domain)
 
     def is_vetted(self, domain: str) -> bool:
         d = norm_domain(domain)
@@ -212,6 +228,7 @@ def load(path: Path = CONFIG_PATH, with_discovered: bool = True) -> Config:
                 window_hours=float(sraw["window_hours"]) if sraw.get("window_hours") else None,
                 penalize={str(k): float(v) for k, v in (sraw.get("penalize") or {}).items()},
                 money_bonus=bool(sraw.get("money_bonus", False)),
+                rate=dict(sraw.get("rate") or {}),
                 vetted_only=bool(fraw.get("vetted_only", False)),
                 exclude_titles=[re.compile(x) for x in (fraw.get("exclude_titles") or [])],
             ))
