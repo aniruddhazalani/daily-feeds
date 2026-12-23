@@ -10,7 +10,7 @@ sources:
   domain: euronews.com
   reason: cited by FDD, UnHerd
   added: '2026-10-21'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - '''Time to make a deal,'' Trump tells Zelenskyy as he complains US has got ''nothing back'' from Ukraine'
   - 'Investment summit: German government strikes AI deal with Nvidia'
@@ -25,7 +25,7 @@ sources:
   domain: kyivindependent.com
   reason: cited by Phillips O'Brien, UnHerd
   added: '2026-10-21'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - Ukrainian forces reportedly strike energy infrastructure in occupied Donetsk Oblast, Luhansk telecom site
   - Zelensky confirms ballistic missile early warning systems operational after skipped alerts
@@ -55,7 +55,7 @@ sources:
   domain: footballtransfers.com
   reason: 11 matching items via search
   added: '2026-10-22'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - Arsenal confirmation as wonderkid decision stuns Chelsea
   - 'Chelsea Transfer News Today: Manu Kone unlocks everything as record signing eyed'
@@ -70,7 +70,7 @@ sources:
   domain: sundayguardianlive.com
   reason: 7 matching items via search
   added: '2026-10-22'
-  last_qualified: '2026-12-22'
+  last_qualified: '2026-12-24'
   samples:
   - 'LIVE | Silver Price Today [22 October 2026]: MCX Silver Drops at ₹2.29 Lakh/kg Amid Trump-Iran War, Fed Policy Uncertainty;
     Check Latest City-Wise Silver Rates in Delhi, Mumbai, Chennai, Kerala & More'
@@ -86,7 +86,7 @@ sources:
   domain: english.aawsat.com
   reason: cited by FDD, The National Interest
   added: '2026-10-22'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - Private Sector Fuels Saudi Arabia’s Growth Lead Among G20 Economies
   - Saudi Crown Prince Receives Written Message to King Salman from Egyptian President
@@ -101,7 +101,7 @@ sources:
   domain: digitimes.com
   reason: 7 matching items via search
   added: '2026-10-23'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - MIPI expands beyond smartphones into AR glasses and humanoid robots
   - Tesla's Megapack boom meets AI power crunch, but margin gains raise questions
@@ -146,7 +146,7 @@ sources:
   domain: lemonde.fr
   reason: cited by Commodity Context, FDD
   added: '2026-10-24'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - Russia and Ukraine agree to truce in Oleshky
   - Trump lifts some Canada tariffs ahead of midterms
@@ -161,7 +161,7 @@ sources:
   domain: defensenews.com
   reason: cited by FDD, The National Interest
   added: '2026-10-24'
-  last_qualified: '2026-12-16'
+  last_qualified: '2026-12-24'
   samples:
   - US military needs ‘urgent revolutionary institutional change’ to prepare for modern war, Petraeus says
   - '‘The West can’t stop me’: Space wars heat up as Russia tails a Ukraine-linked US satellite'
@@ -205,7 +205,7 @@ sources:
   domain: indianstartupnews.com
   reason: 11 matching items via search
   added: '2026-10-31'
-  last_qualified: '2026-12-15'
+  last_qualified: '2026-12-24'
   samples:
   - Bijnis rebrands as Zorit, raises Rs 27 crore in funding for 60-minute B2B deliveries
   - Underwater robotics startup Coratia raises Rs 18 crore as it builds robots for the Indian Navy
@@ -235,7 +235,7 @@ sources:
   domain: siliconangle.com
   reason: 10 matching items via search
   added: '2026-11-03'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - Robotics startup Tutor Intelligence nabs $75M investment
   - 42AI launches with $62.5M to predict how traders act when markets turn volatile
@@ -251,7 +251,7 @@ sources:
   domain: marketscreener.com
   reason: 27 matching items via search
   added: '2026-11-04'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - Central bank gold holdings, as per IMF data
   - Kuwait lifts October oil output to highest since start of Iran war, source says
@@ -282,7 +282,7 @@ sources:
   domain: businesstimes.com.sg
   reason: 10 matching items via search
   added: '2026-11-11'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - Oil prices ease to two-month lows as US downplays further Iran strikes
   - European shares near record high as lower oil prices boost sentiment
@@ -297,7 +297,7 @@ sources:
   domain: investinglive.com
   reason: 12 matching items via search
   added: '2026-11-12'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - TD Securities sees gold retesting $3,900 as Fed hike bets and a firm dollar bite
   - PBOC is expected to set the USD/CNY reference rate at 6.6797 – Reuters estimate
@@ -312,7 +312,7 @@ sources:
   domain: ms.now
   reason: cited by FDD, The Atlantic, The Free Press
   added: '2026-11-12'
-  last_qualified: '2026-12-22'
+  last_qualified: '2026-12-24'
   samples:
   - 'Top Oversight Democrat rejects Trump White House ‘threat’: ‘We’re not bending the knee’'
   - Trump speaks at Arlington Cemetery as legal fight over arch intensifies
@@ -326,7 +326,7 @@ sources:
   domain: tomshardware.com
   reason: cited by Latent Space, Newcomer, Tomasz Tunguz
   added: '2026-11-13'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - Google reworks TPU silicon into specialized systems for agents and security
   - Techie uses voltage glitching hack to turn $2,500 Nvidia 8GB cryptomining GPU into a full-fat $20,000 A100 with 80GB of
@@ -342,7 +342,7 @@ sources:
   domain: propublica.org
   reason: cited by ProPublica, Stratechery, The National Interest
   added: '2026-11-17'
-  last_qualified: '2026-12-21'
+  last_qualified: '2026-12-24'
   samples:
   - Corporations Are Using Trump’s Tariff Refunds on Bonuses Rather Than Reimbursing Consumers
   - Members of Georgia’s Election Board Have Been Coordinating With Cleta Mitchell’s Network
@@ -372,7 +372,7 @@ sources:
   domain: kyivpost.com
   reason: cited by FDD, The National Interest, UnHerd
   added: '2026-11-20'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - '‘We Won’t Allow It Again’: Merz Says Europe Will Not Accept ‘Yalta 2’'
   - Kushner Says Trump Wants Europe ‘By His Side’ on Ukraine
@@ -402,7 +402,7 @@ sources:
   domain: npr.org
   reason: cited by FDD, Platformer, ProPublica
   added: '2026-11-21'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - A second judge blocks Trump's arch, saying it's unlikely to succeed in court
   - Trump initially accepted the midterm results, but most GOP voters doubt they were fair
@@ -418,7 +418,7 @@ sources:
   domain: africa.espn.com
   reason: 162 matching items via search
   added: '2026-11-22'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - 'NFL Week 11 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more'
   - Kings vs. Lakers (21 Nov, 2026) Video Highlights
@@ -433,7 +433,7 @@ sources:
   domain: livescore.com
   reason: 131 matching items via search
   added: '2026-11-22'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - New Liverpool transfer threatens record-breaking Richard Hughes signing
   - 'The Athletic: Premier League club ‘working on’ new deal for key player after MUFC establish interest in Jan transfer'
@@ -448,7 +448,7 @@ sources:
   domain: energynow.com
   reason: 35 matching items via search
   added: '2026-11-23'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - 'ALASKA UPDATE: Alaska Crude Oil Production to Rise 13% in 2027, EIA Says'
   - US Crude Output to Fall Next Decade on Sub-$70 Brent Price Forecast, EIA Says
@@ -463,26 +463,11 @@ sources:
   domain: sportsmole.co.uk
   reason: 21 matching items via search
   added: '2026-11-23'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - Man Utd, Tottenham in 'transfer battle' for £50m Bundesliga forward
   - 'Spurs transfer news: Can Mikey Moore be recalled from FC Koln in January?'
   - 'Hull vs. Brighton: Sergej Jakirovic sent January transfer demand before Premier League clash'
-- id: disc_hrw_org
-  type: rss
-  url: https://www.hrw.org/rss/news
-  name: Human Rights Watch News
-  sections:
-  - politics.world
-  kind: discovered
-  domain: hrw.org
-  reason: cited by ChinaTalk, FDD, The National Interest
-  added: '2026-11-23'
-  last_qualified: '2026-11-23'
-  samples:
-  - Australia’s Sanctions on West Bank Settlers Increase Pressure
-  - 'Sudan: Transfer War Crimes Suspects to ICC'
-  - Cambodia’s Repression Hangs Over Francophonie Summit
 - id: disc_investing_com
   type: gnews
   query: site:investing.com
@@ -494,7 +479,7 @@ sources:
   domain: investing.com
   reason: 29 matching items via search
   added: '2026-11-24'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - Fed’s Cook says September rate hike likely insufficient to curb price pressures
   - UBS flags further gold weakness before Fed rate-cut expectations return
@@ -509,7 +494,7 @@ sources:
   domain: immigration-analytics.com
   reason: 26 matching items via search
   added: '2026-11-24'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - 'ICE Arrest of U.S. Citizens in Oakland: What Federal Law Allows'
   - 'Provo ICE Arrest: DHS Ties Visa Overstay to Trump Threat Stickers'
@@ -525,7 +510,7 @@ sources:
   domain: newindianexpress.com
   reason: 39 matching items via search
   added: '2026-11-30'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - Govt functionary claims 371 MPs back delimitation-linked bill
   - '''To vote chori, the BJP is now adding seat chori'': Left parties condemn Centre''s delimitation push'
@@ -573,7 +558,7 @@ sources:
   domain: tradingview.com
   reason: 90 matching items via search
   added: '2026-12-13'
-  last_qualified: '2026-12-22'
+  last_qualified: '2026-12-24'
   samples:
   - 'Tata Trusts, Tata Sons seek legal opinion on RBI’s proposed NBFC rules: Report'
   - Sugar Prices Close Higher Despite the Plunge in Crude Oil Prices
@@ -589,7 +574,7 @@ sources:
   domain: aninews.in
   reason: 50 matching items via search
   added: '2026-12-14'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - PM Modi holds bilateral talks with German Chancellor Friedrich Merz on sidelines of G20 Summit
   - Indian diaspora in Miami prepares to welcome PM Modi, looks forward to positive G20 outcomes
@@ -606,8 +591,25 @@ sources:
   domain: tribuneindia.com
   reason: 33 matching items via search
   added: '2026-12-14'
-  last_qualified: '2026-12-23'
+  last_qualified: '2026-12-24'
   samples:
   - Aditya Devi Lal defends delimitation Bill walkout, rejects charge of helping BJP
   - Rahul, Stalin trade barbs over delimitation stance
   - 'ICYMI#TheTribuneOpinion: Myriad shades of the delimitation debate'
+- id: disc_finance_biggo_com
+  type: gnews
+  query: site:finance.biggo.com
+  name: BigGo Finance
+  sections:
+  - finance.central_banks
+  - finance.oil
+  kind: discovered
+  domain: finance.biggo.com
+  reason: 96 matching items via search
+  added: '2026-12-24'
+  last_qualified: '2026-12-24'
+  samples:
+  - Dollar-Yen Stuck in 161 Range as Fed Rate-Hike Bets and Intervention Jitters Pull in Opposite Directions; 170-Yen Scenario
+    Eyed for Next Year
+  - Bank of Japan October Meeting Minutes Show Unified Rate-Hike Stance, With Some Calling to Reach Neutral Level Quickly
+  - 'After Dollar Surges 7% in Q4, Gao Fu Investment Director: Hard to Break 110 in 2027, De-dollarization Remains a Concern'
