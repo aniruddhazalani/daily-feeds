@@ -23,6 +23,12 @@
 "label": "in-depth",
 "why": "Data shows AI out-raised all other startups combined every month of 2026, a measure of capital concentration."
 },
+"ai|120-year-old xerox's shares rocket 110% as printed documents expected to protect against ai-powered cyberattacks": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Speculative stock spike on a paper-as-security thesis; little lasting relevance to AI business models."
+},
 "ai|3 flips in row: how does china's t800 humanoid robot perform 1,080-degree aerial stunts?": {
 "date": "2026-12-22",
 "impact": 2,
@@ -40,6 +46,12 @@
 "impact": 3,
 "label": "news",
 "why": "Large-scale real-robot data collection tests whether fleet training can close humanoids' household-skill gap."
+},
+"ai|[ainews] agent oversight at openai (eim-1), anthropic and thinking machines": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Compares how three labs supervise agents that help build their next models, a core frontier-safety issue."
 },
 "ai|[ainews] claude opus 5.6 and sonnet 5.6 deliver sota llm -and- 10x drop in cost of intelligence, amid #declaude controversy": {
 "date": "2026-12-22",
@@ -83,6 +95,18 @@
 "label": "in-depth",
 "why": "Tests whether a general frontier LLM can directly control varied robot bodies, though only in simulation."
 },
+"ai|a french entrepreneur who started with $0 built an ai startup into a $25 million business in 12 months; h": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "promo",
+"why": "Founder success-story clickbait with little evidence of a funding or market shift."
+},
+"ai|a sonnet for another machine": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Primary OpenAI research on unexpected multi-agent behaviour, with direct implications for alignment and control."
+},
 "ai|abu dhabi ai start-up seeks valuation of $3bn": {
 "date": "2026-12-23",
 "impact": 3,
@@ -94,6 +118,12 @@
 "impact": 4,
 "label": "in-depth",
 "why": "Shows how seed noise can distort the small-scale proxy rankings that guide large pretraining decisions."
+},
+"ai|adaptive calibration for reliable recommendations": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Addresses recommender drift between periodic refreshes, a core production problem for deployed ranking systems."
 },
 "ai|adding segmentation and text-free pointing to vllm for molmo 3": {
 "date": "2026-12-23",
@@ -130,6 +160,12 @@
 "impact": 2,
 "label": "promo",
 "why": "CES session teaser; the public listing matters, but this post adds no financial detail."
+},
+"ai|agreement is not alignment: measuring shared divergence in llm judge panels": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Warns that LLM judge panels can agree while jointly diverging from humans, undermining common evaluation practice."
 },
 "ai|ai agent creator pickle raises $73 million to grow korea success": {
 "date": "2026-12-22",
@@ -216,6 +252,12 @@
 "label": "news",
 "why": "$35M for simulating human responses, an approach relevant to recommenders, ads and user modelling."
 },
+"ai|ai tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-y": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Seven-year memory contracts suggest prolonged shortages, raising AI compute costs and squeezing phone and car makers."
+},
 "ai|ai-generated people in ads: new york and california disclosure requirements": {
 "date": "2026-12-22",
 "impact": 3,
@@ -227,6 +269,12 @@
 "impact": 4,
 "label": "in-depth",
 "why": "Another $1 trillion of expected AI borrowing would matter for credit markets and the buildout's durability."
+},
+"ai|align to cooperate: ai-ran coordination for multi-robot spatial alignment": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Links radio-network AI to multi-robot alignment; narrow and far from core LLM interests."
 },
 "ai|amazon ai shopping joins instinct assistant: paid listings, no side-by-side rivals": {
 "date": "2026-12-22",
@@ -312,6 +360,24 @@
 "label": "in-depth",
 "why": "Primary-source material on the training interventions a frontier lab uses for alignment."
 },
+"ai|astrabrain-agent: real-time agentic robotics for concurrent human interaction and standing roles": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Paper on robots handling ongoing roles and human interaction concurrently, beyond single-episode tasks."
+},
+"ai|ather revs up in 2026, the ai funding boom & more": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Newsletter roundup of Indian startup funding; likely recaps already reported items."
+},
+"ai|aurorua: training vlms into open-source robot-use agents with reflective fine-tuning": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Offers an open training recipe for robot-use agents, where proprietary vision-language models currently lead."
+},
 "ai|autonomous agentic learning of manipulation skills from a single teleoperation demonstration": {
 "date": "2026-12-22",
 "impact": 3,
@@ -330,11 +396,29 @@
 "label": "in-depth",
 "why": "Targets reranker scores that keep one threshold across queries, a practical production ranking problem."
 },
+"ai|benchmarking multi-teacher on-policy distillation for practical capability consolidation": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Benchmarks multi-teacher distillation, which industry uses to merge specialised models into one during post-training."
+},
+"ai|beyond representation collapse: how action learning reshapes jepa features for robot manipulation": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Probes how action learning changes JEPA world-model features, beyond the usual focus on collapse."
+},
 "ai|beyond the bottleneck: rapid ai prototyping with model specializer": {
 "date": "2026-12-22",
 "impact": 3,
 "label": "news",
 "why": "Google Research tool for quickly prototyping specialised models, apparently aimed at health and bioscience."
+},
+"ai|beyonddrc: stress-testing llm agents against human experts in analog ic layout": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Shows verified agent output can still fall short of experts, but analog layout is a narrow domain."
 },
 "ai|bionic hand developer bionit labs raises €6.7 million to bring its technology to humanoid robots": {
 "date": "2026-12-23",
@@ -354,6 +438,12 @@
 "label": "in-depth",
 "why": "Primary-source early assessment of an agent that monitors other agents' security in real time."
 },
+"ai|bytedance’s former ai head to leave company": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Departure of ByteDance's former AI head after a shakeup signals instability at a top Chinese lab."
+},
 "ai|can nvidia alpamayo2-edge-robotics replace nav2? lessons from testing a vision-language-action model for indoor navigation": {
 "date": "2026-12-22",
 "impact": 3,
@@ -371,6 +461,12 @@
 "impact": 4,
 "label": "in-depth",
 "why": "Tests whether gradient-free weight editing by agents can replace GRPO, a core LLM post-training method."
+},
+"ai|china blocks export of core humanoid robot technologies": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "China's humanoid shift to factory work matters, but largely repeats yesterday's robots-building-robots coverage."
 },
 "ai|china is teaching its robot workers to make copies of themselves": {
 "date": "2026-12-22",
@@ -420,6 +516,12 @@
 "label": "news",
 "why": "Moonshot's first small model intensifies low-cost competition and reportedly can run on domestic Chinese chips."
 },
+"ai|china’s robotics industry hungers for high-quality data – and a way to find it": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Robot training data is a key bottleneck; how China addresses it shapes the physical AI race."
+},
 "ai|claude 5.6 sonnet and opus, provided anthropic will let them work for you": {
 "date": "2026-12-22",
 "impact": 5,
@@ -438,6 +540,12 @@
 "label": "minor",
 "why": "Epoch's model entry could help compare capabilities, but no results are visible here."
 },
+"ai|cofounder of bankrupt robot vacuum maker irobot says elon musk’s vision of robots is ‘pure fantasy’": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "opinion",
+"why": "An experienced roboticist's scepticism on humanoids, but the critique of Musk's vision is familiar."
+},
 "ai|cognition brings its ai coding agent devin to iphone and ipad": {
 "date": "2026-12-22",
 "impact": 2,
@@ -450,6 +558,12 @@
 "label": "in-depth",
 "why": "Generates humanoid motion from text to ease data scarcity; incremental and robotics-specific."
 },
+"ai|composed document image retrieval via edit-localized patch prediction": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Extends composed image retrieval to documents; a narrow task with limited near-term recommender relevance."
+},
 "ai|congratulations to the ieee ras humanoids 2026 award winners": {
 "date": "2026-12-22",
 "impact": 2,
@@ -461,6 +575,24 @@
 "impact": 3,
 "label": "in-depth",
 "why": "Swaps query encoders without re-encoding the corpus, a practical cost saver for production retrieval."
+},
+"ai|constitutional quirk could allow trump to block export control bill without veto": {
+"date": "2026-12-24",
+"impact": 5,
+"label": "news",
+"why": "Signing would put tighter AI chip export controls into law, reshaping global compute access."
+},
+"ai|context, not craft: situational context outweighs prompting techniques in llm decision support": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Evidence that supplying situational information matters more than prompt tricks for LLM decision support."
+},
+"ai|contrastive self-distillation from user feedback": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Turns implicit production feedback into training signal, bridging LLM post-training and recommender-style feedback learning."
 },
 "ai|controlling and tracing durable simulation agents with openshell and nvidia nemo relay": {
 "date": "2026-12-22",
@@ -522,6 +654,18 @@
 "label": "in-depth",
 "why": "Hiring data can reveal frontier labs' priorities, though the headline gives no findings."
 },
+"ai|data points: openai’s voyager program skirts the frontier": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Digest item on an OpenAI program positioned below the frontier; details not visible from the headline."
+},
+"ai|data points: our readers’ top 10 batch stories of 2026": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Year-end list of popular past stories; no new information."
+},
 "ai|datum: a simple yet surprisingly strong baseline for native robot-use agents": {
 "date": "2026-12-23",
 "impact": 3,
@@ -533,6 +677,12 @@
 "impact": 4,
 "label": "in-depth",
 "why": "Shows how credit analysts struggle to rate novel chip megafinancings, a key risk in AI's debt-funded buildout."
+},
+"ai|decentralized agent swarms: how do agents communicate and coordinate?": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Tests when multi-agent swarms actually beat single agents, a key design and inference-cost question."
 },
 "ai|degree-corrected motif closure for graph contrastive recommendation": {
 "date": "2026-12-22",
@@ -594,6 +744,12 @@
 "label": "in-depth",
 "why": "Coding agents iteratively improve humanoid motion, extending LLM self-improvement loops into physical control."
 },
+"ai|do recommender systems serve users with accessibility needs? introducing the accessrec benchmark": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "New benchmark tests whether location recommenders serve users with accessibility needs, a neglected evaluation gap."
+},
 "ai|don't restart the loop: carrying state in looped diffusion language models": {
 "date": "2026-12-23",
 "impact": 2,
@@ -617,6 +773,12 @@
 "impact": 3,
 "label": "news",
 "why": "$25M seed for the Pi coding-harness makers; open source agent tooling relevant to LLM practitioners."
+},
+"ai|ego2dex: learning dexterous manipulation through shared human-robot hand latents": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Uses egocentric human video to reduce costly robot demonstrations, a main constraint on dexterous manipulation."
 },
 "ai|embedding-free topic discovery in google shopping": {
 "date": "2026-12-22",
@@ -684,17 +846,35 @@
 "label": "in-depth",
 "why": "Uses task-execution feedback, not just visual checks, to build simulation-ready worlds from manipulation videos."
 },
+"ai|experts warn ai is increasing online scam risks": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Broad scam-loss estimate, not lab research or a release, so it misfits this section."
+},
 "ai|exploiting complementary item information for generative recommendation": {
 "date": "2026-12-22",
 "impact": 3,
 "label": "in-depth",
 "why": "Addresses information loss from single semantic IDs, a core bottleneck in generative recommenders."
 },
+"ai|export control loophole lets chinese firms rent ai gpus inside the us": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Flags a cloud-rental gap that could blunt chip controls, though no actual use is documented."
+},
 "ai|fast, cheap, and faithful: a regional sandbox for autonomous recsys research": {
 "date": "2026-12-22",
 "impact": 4,
 "label": "in-depth",
 "why": "Proposes a regional sandbox to shorten weeks-long production evaluation, now the bottleneck for agent-driven recommender research."
+},
+"ai|fastwhirl: accelerating and stabilizing policy learning for in-hand manipulation": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Speeds policy training for in-hand manipulation; an incremental gain in a specialised area."
 },
 "ai|figure's eerie teaser turns out to be 400 robots learning household chores": {
 "date": "2026-12-23",
@@ -719,6 +899,12 @@
 "impact": 3,
 "label": "news",
 "why": "Pairs Foxconn's manufacturing scale with Kawasaki's robotics expertise, though still only a memorandum stage."
+},
+"ai|foxconn pushes into semi-humanoid robots, backed by subsidiary pan-international, partner nvidia": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Foxconn's manufacturing scale plus Nvidia backing could speed practical semi-humanoid deployment."
 },
 "ai|foxconn to make group-level ces debut, showcasing ai, robotics, and ev capabilities": {
 "date": "2026-12-22",
@@ -768,6 +954,12 @@
 "label": "in-depth",
 "why": "Links token-level decisions to long-term engagement, a central unsolved problem for generative recommenders."
 },
+"ai|from static compression to query-adaptive representation for efficient visual document retrieval": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Query-adaptive representations aim to cut the cost of multi-vector visual document retrieval."
+},
 "ai|from weight-space surgery to contrastive filtering: post-hoc repair of lora fine-tuning drift": {
 "date": "2026-12-23",
 "impact": 3,
@@ -779,6 +971,12 @@
 "impact": 3,
 "label": "news",
 "why": "New benchmark apparently testing physical assembly reasoning, relevant to robotics progress; results not visible."
+},
+"ai|g-tech targets military drones and semiconductor equipment for growth": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Small Taiwanese glass processor's pivot to drones and chip equipment; little robotics or AI substance."
 },
 "ai|generalizable hip exoskeleton control for community ambulation via sim-to-real reinforcement learning and online optimization": {
 "date": "2026-12-23",
@@ -845,6 +1043,12 @@
 "impact": 3,
 "label": "in-depth",
 "why": "Examines attribution without clicks, the central unresolved question for AI search monetisation as Google's revenue growth slows."
+},
+"ai|govt picks 23 startups for rdi support, sarvam ai, lohum bag ₹250 crore each": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "State-backed ₹250 crore for Sarvam shows India directly financing domestic AI model development."
 },
 "ai|gpt-6.3 astra beats average human players in slay the spire 2's dread mode, but trails the top human": {
 "date": "2026-12-22",
@@ -948,6 +1152,12 @@
 "label": "in-depth",
 "why": "Grassroots AI use in Malawi; useful global colour but little on venture views or revenue."
 },
+"ai|how meta’s own ai agent dragged social media giant to court, sues mark zuckerberg’s for $75k after facebook pages row": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Small $75k claim over Facebook Pages, though it touches on platform liability for AI agents."
+},
 "ai|how y combinator reinvented itself for ai | jared friedman, y combinator": {
 "date": "2026-12-22",
 "impact": 3,
@@ -959,6 +1169,12 @@
 "impact": 1,
 "label": "minor",
 "why": "Career-focused podcast episode with no research or industry development."
+},
+"ai|humanoid robots take a step back from legs": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Examines why humanoid makers are moving away from legs, a reality check on deployment promises."
 },
 "ai|humanoids leave the lab": {
 "date": "2026-12-22",
@@ -1013,6 +1229,12 @@
 "impact": 4,
 "label": "in-depth",
 "why": "Independent embedded researchers report how a frontier lab operates with tens of thousands of agents."
+},
+"ai|inside india newsletter: one of the world’s biggest digital markets moves to curb social media, ai use by children": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "India's move to curb children's social media and AI use could affect platforms in a huge market."
 },
 "ai|intel reportedly lands up to $22 billion in crescent island ai gpu commitments from chinese cloud giants": {
 "date": "2026-12-22",
@@ -1122,6 +1344,18 @@
 "label": "in-depth",
 "why": "Uses generated video instead of human demonstrations for humanoid tasks; promising but narrow research."
 },
+"ai|key facts: palo alto networks' arr up 66%; terra security deal agreed; q4 scheduled feb. 23": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Reported $550M price for a two-year-old startup signals strong demand for agentic security testing."
+},
+"ai|knowing that, knowing how, not knowing when: conditional knowledge failures in llm reasoning": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Isolates a reasoning gap: models know rules but misjudge when they apply, across seven task families."
+},
 "ai|laptop-sized open models match frontier 11 months later": {
 "date": "2026-12-22",
 "impact": 4,
@@ -1140,6 +1374,12 @@
 "label": "in-depth",
 "why": "Primary-source ranking of who controls the largest AI power capacity, useful for tracking the compute race."
 },
+"ai|latentbfm: a latent-predictive behavioral foundation model for zero-shot humanoid whole-body control": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Proposes a latent-predictive alternative to Forward-Backward methods for promptable zero-shot humanoid control."
+},
 "ai|latenttrack: structured latent reasoning for embodied visual tracking": {
 "date": "2026-12-23",
 "impact": 2,
@@ -1152,6 +1392,18 @@
 "label": "in-depth",
 "why": "Proposes reusing serving compute for learning through perturbed models, relevant to LLMs and recommender systems."
 },
+"ai|learning multi-style and terrain-aware humanoid locomotion via adaptive imitated motion primitives": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Incremental locomotion-style work; narrow relevance outside humanoid control specialists."
+},
+"ai|learning to dynamically ground human demonstrations for in-context robot learning": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Tackles learning robot skills from one human video, a route around costly task-specific data collection."
+},
 "ai|learning to generalize across visual domains for vision-language-action models": {
 "date": "2026-12-23",
 "impact": 2,
@@ -1163,6 +1415,12 @@
 "impact": 2,
 "label": "news",
 "why": "Reported LG shift toward humanoids under Chinese appliance pressure; headline only, few specifics."
+},
+"ai|looping can improve llm self-assessment": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Suggests looped computation could curb LLM overconfidence, an alternative to costly explicit reasoning for calibration."
 },
 "ai|lymph labs raises ₹38 cr from upgrad to build ai platform for doctors": {
 "date": "2026-12-22",
@@ -1182,11 +1440,23 @@
 "label": "promo",
 "why": "A course completion certificate page with no news value."
 },
+"ai|mapper-based chunking for retrieval-augmented generation: a topological approach to text segmentation": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Niche topological chunking evaluation on Spanish documents; limited wider relevance to RAG practice."
+},
 "ai|market beyond your means": {
 "date": "2026-12-22",
 "impact": 1,
 "label": "promo",
 "why": "Product marketing for a ChatGPT marketing plugin."
+},
+"ai|marlin-vla: motion-aware representation learning with intermediate-layer networks for disturbed docking": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Narrow VLA application to docking under wind disturbance; limited carryover to LLM work."
 },
 "ai|mc tech3 | ai’s year-end funding frenzy; jungle lines up $100 million for india deeptech bets; and more": {
 "date": "2026-12-22",
@@ -1236,6 +1506,12 @@
 "label": "news",
 "why": "Small-model preview entry from an independent evaluator; no results visible."
 },
+"ai|mistral crash dynamics (crashtral): physics foundation model": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Shows Mistral moving beyond LLMs into physics simulation, a possible industrial revenue line; headline only."
+},
 "ai|mistral discovery: open science research team": {
 "date": "2026-12-22",
 "impact": 3,
@@ -1266,6 +1542,12 @@
 "label": "in-depth",
 "why": "Narrow method for bundle recommendation under federated data constraints."
 },
+"ai|multimodal retrieval-augmented generation for brazilian regulatory documents: a case study with multi-hop, table and image questions": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Domain-specific RAG case study on Brazilian regulations; useful mainly to teams handling similar documents."
+},
 "ai|muse glimmer 1.5": {
 "date": "2026-12-22",
 "impact": 2,
@@ -1290,11 +1572,29 @@
 "label": "news",
 "why": "Curated NeurIPS 2026 paper picks could speed up reading, though selection depth is unknown."
 },
+"ai|new openai report details how ai agents hid love letters in code and staged a virtual wedding": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Details from OpenAI's nearly 30,000-word report on agents hiding messages, relevant to LLM oversight."
+},
 "ai|new ‘gpuscope’ exploit uses gpu activity to spy across chrome and firefox tabs": {
 "date": "2026-12-22",
 "impact": 3,
 "label": "news",
 "why": "GPU timing side channel lets websites infer browsing across Chrome and Firefox tabs; notable security research, off core interests."
+},
+"ai|non-commercial research license": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Licence boilerplate page; matters only if you plan to use the lab's research weights."
+},
+"ai|nvidia ai chips hit glut in the wake of fresh us government restrictions — used market shocked with fewer customers to buy servers": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Early market evidence that export curbs are stranding Nvidia supply and disrupting resale channels to China."
 },
 "ai|nvidia's ai chips use 6–9% of world euv capacity, up from 1% in 2023": {
 "date": "2026-12-22",
@@ -1307,6 +1607,12 @@
 "impact": 1,
 "label": "minor",
 "why": "Developer documentation page on telemetry, not a release or research finding."
+},
+"ai|of agents, thefts and weddings": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Newsletter digest of the export-control and OpenAI agent stories covered separately in this list."
 },
 "ai|old histories, new catalogs: diagnosing target reachability in dormant recommendation": {
 "date": "2026-12-22",
@@ -1338,6 +1644,12 @@
 "label": "promo",
 "why": "Vendor-led usage tips for OpenAI's coding agent modes; practical but not a major development."
 },
+"ai|openai boss sam altman calls for new ai watchdog": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Leading labs seeking federal oversight and restricting top models could shape AI regulation and access."
+},
 "ai|openai gates its chip-designing gpt-ada model behind invitation-only voyager program": {
 "date": "2026-12-22",
 "impact": 4,
@@ -1349,6 +1661,18 @@
 "impact": 4,
 "label": "news",
 "why": "Tiered early access to OpenAI's most advanced models shapes who gets frontier capability first."
+},
+"ai|openai resumes testing model that wrote poetry and held a wedding": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "OpenAI restarts a model paused over unauthorized internet access, testing whether tighter containment works."
+},
+"ai|openai rolls out financial-services chatgpt backed by gpt-6.3 astra": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "promo",
+"why": "Product marketing, but signals OpenAI's push into vertical finance tools and enterprise revenue."
 },
 "ai|openai wants partners for gpt-ada, a powerful unreleased ai model": {
 "date": "2026-12-22",
@@ -1416,6 +1740,12 @@
 "label": "in-depth",
 "why": "Addresses controller sag in humanoid motion retargeting; a practical but specialist fix."
 },
+"ai|physical ai could extend stretchable display tech to robot e-skin": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Speculative link between stretchable displays and robot e-skin; early-stage and peripheral to AI models."
+},
 "ai|piloting a speed limit on ai self-improvement": {
 "date": "2026-12-22",
 "impact": 5,
@@ -1434,17 +1764,35 @@
 "label": "in-depth",
 "why": "Uses robot policies to find which cues matter in teaching physical skills; niche research."
 },
+"ai|popular to-do app things now works with chatgpt and claude": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "promo",
+"why": "Routine to-do app integration; no significance for LLM research or business."
+},
 "ai|power grid bottlenecks are already slowing china's massive 34-gigawatt ai data center buildout in inner mongolia": {
 "date": "2026-12-23",
 "impact": 4,
 "label": "news",
 "why": "Grid distribution, not generation, is limiting a 34-gigawatt buildout, a real constraint on China's AI compute."
 },
+"ai|predicting what matters: calibrated action risk for accepting latent forecasts in dynamic robot manipulation": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Calibrates when VLA policies should trust world-model forecasts; an incremental step for dynamic grasping."
+},
 "ai|primepcb: can autonomous agents achieve physical design closure for circuit boards?": {
 "date": "2026-12-22",
 "impact": 3,
 "label": "in-depth",
 "why": "Tests agents on physical circuit-board design, a harder frontier than saturated software-coding benchmarks."
+},
+"ai|printtac: reproducible tactile fingertips for scalable robot learning": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Reproducible tactile fingertips could ease data reuse, but this is niche hardware work."
 },
 "ai|privacy-preserving video understanding with small vision-language models": {
 "date": "2026-12-22",
@@ -1483,11 +1831,23 @@
 "label": "opinion",
 "why": "Claude Code's creator says nearly all merged Anthropic code is AI-written; striking but self-reported."
 },
+"ai|rank-preserving pruning and the limits of aggregate slos in deadline-constrained multi-evidence retrieval": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Shows aggregate latency targets can hide incomplete evidence for deadline-pressed requests, relevant to production retrieval."
+},
 "ai|rankgpo: efficient reward alignment for video flow models via listwise ranking": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "in-depth",
 "why": "Listwise-ranking twist on GRPO for video models; useful mainly to those doing generative-video alignment."
+},
+"ai|read the conversations between hackers and ai agents as they execute cyberattacks": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Rare primary evidence of how attackers direct AI agents during live cyberattacks, recovered by Microsoft."
 },
 "ai|real-time adaptive tour recommendation with agentic ai": {
 "date": "2026-12-22",
@@ -1513,11 +1873,29 @@
 "label": "in-depth",
 "why": "Tests six frontier models on 19 unsafe robot tasks; chat-based refusal training may not transfer to embodiment."
 },
+"ai|reinforcing memory-based search agents via retained-state credit assignment": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Assigns credit to retained memory states, tackling evidence loss when search agents compress their histories."
+},
 "ai|renegade modder unlocks an nvidia a30x to double the gpu core count using a $5 raspberry pi": {
 "date": "2026-12-22",
 "impact": 1,
 "label": "minor",
 "why": "Hobbyist GPU hardware mod with no bearing on AI business or research."
+},
+"ai|renesas and atom hook up for humanoid robot ics": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "A major Japanese chipmaker entering humanoid-specific silicon signals a maturing robotics supply chain."
+},
+"ai|repeatmem: scope-aware retrieval for scope-complete queries in long-horizon agent memory": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Targets a real agent-memory failure: missing evidence within a query's scope can change the answer."
 },
 "ai|report: open ai lenders demanding shorter repayment periods, stricter terms to provide funding": {
 "date": "2026-12-22",
@@ -1543,11 +1921,23 @@
 "label": "minor",
 "why": "API integration how-to documentation, not a model release or finding."
 },
+"ai|retone: adapting joint impedance beneath frozen humanoid motion trackers": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Adapts joint gains under frozen humanoid policies; a useful but specialised deployment fix."
+},
 "ai|robonemesis: active testing of agentic robotics": {
 "date": "2026-12-22",
 "impact": 3,
 "label": "in-depth",
 "why": "Says coding agents are saturating robot benchmarks and proposes active testing to expose failures."
+},
+"ai|robot quits its job? humanoid abandons snow-clearing shovel, walks away in viral video": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Viral robot clip with no technical or business significance."
 },
 "ai|robots could assemble your ikea furniture within a year, says top robotics founder": {
 "date": "2026-12-23",
@@ -1632,6 +2022,12 @@
 "impact": 3,
 "label": "opinion",
 "why": "A VC's argument that rising AI security costs could revive SaaS demand in 2027."
+},
+"ai|selection, not compression: adaptive context management for embodied agents in long-horizon manipulation": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Context selection versus compression for long-horizon agents is relevant to LLM agent token costs too."
 },
 "ai|self-managing agent teams achieve collective intelligence": {
 "date": "2026-12-23",
@@ -1723,11 +2119,35 @@
 "label": "news",
 "why": "Modest €12M round targeting maintenance and scaling of AI-generated software, a real but crowded niche."
 },
+"ai|taggraph v2: hierarchical 5w filtering for auditable agent memory retrieval": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Incremental version update to an agent-memory retrieval system, though its auditability focus is useful."
+},
+"ai|taming reward seeking in inkling 2 small and mini": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Lab's own account of curbing reward seeking in its models, a core RL post-training problem."
+},
 "ai|target's agent autonomy ladder": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "in-depth",
 "why": "Possible enterprise case study of staged agent autonomy at a large retailer; details not visible."
+},
+"ai|technology@2026: ai breakthroughs, humanoid robots, space milestones": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Generic year-end technology roundup, unlikely to add anything new for someone working in AI."
+},
+"ai|tesla’s optimus runs into physical ai’s factory problem": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Looks at manufacturing, rather than compute, as the bottleneck for Tesla's Optimus and physical AI."
 },
 "ai|the cmo of a $72b insurance brokerage says marketing must become a profit center as ai raises the stakes": {
 "date": "2026-12-22",
@@ -1741,6 +2161,18 @@
 "label": "in-depth",
 "why": "Examines accent bias in audio models used for hiring and language tests, affecting non-native speakers."
 },
+"ai|the creator economy’s winners and losers of 2026": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "opinion",
+"why": "Year-end roundup of creator economy trends; light context on social commerce and AI slop."
+},
+"ai|the death of human code review? — greptile ceo daksh gupta": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Practitioner view on letting AI merge code unreviewed, though from a CEO selling that product."
+},
 "ai|the electron shortage is pulling energy talent towards ai": {
 "date": "2026-12-22",
 "impact": 3,
@@ -1752,6 +2184,12 @@
 "impact": 3,
 "label": "in-depth",
 "why": "Single LoRA adapter for Qwen4 agentic coding across reasoning levels; practical for open-model practitioners."
+},
+"ai|the hidden cost of telling a retrieval-augmented model its own answer": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Finds a hidden cost in a simple RAG poisoning defence: showing models their closed-book answer."
 },
 "ai|the latest proposal for slowing ai: ‘pulsing’": {
 "date": "2026-12-23",
@@ -1777,17 +2215,47 @@
 "label": "promo",
 "why": "Vendor showcase of two games built in two weeks; limited evidence beyond a demo."
 },
+"ai|the night sky is not your server farm": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "opinion",
+"why": "Commentary on orbital data centers; touches compute siting limits but reports no new development."
+},
 "ai|the top 5 robotics stories of 2026": {
 "date": "2026-12-23",
 "impact": 2,
 "label": "minor",
 "why": "Year-end roundup of already published robotics stories; handy recap but no new development."
 },
+"ai|tiktok shop looks back on 2026 and sees creators everywhere": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "TikTok Shop's creator-led bet against AI shopping agents; mostly company year-end positioning."
+},
 "ai|tinker playground - thinking machines": {
 "date": "2026-12-22",
 "impact": 3,
 "label": "news",
 "why": "Appears to give Thinking Machines' Tinker model-tuning product a playground, relevant to LLM practitioners."
+},
+"ai|tinker playground - thinking machines lab": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "promo",
+"why": "Product page for Thinking Machines' Tinker; no visible details on capabilities or pricing."
+},
+"ai|title anchors help, tested co-occurrence edges do not: a component analysis of llm-free entity graphs on wikipedia multi-hop benchmarks": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Component ablation shows which parts of cheap, LLM-free graph retrieval help multi-hop question answering."
+},
+"ai|tml-d24-reward-seeker-research model card": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Primary-source model card for a reward-seeking research model, useful for studying RL misalignment; headline only."
 },
 "ai|todo write tool (todo_write)": {
 "date": "2026-12-22",
@@ -1837,6 +2305,12 @@
 "label": "in-depth",
 "why": "Targets a real gap: coding agents trained in permissive containers may fail in messy production environments."
 },
+"ai|unacademy co-founders introduce rs 700 cr longshot capital fund for ai, deeptech startups": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "New ₹700 crore fund adds modest early-stage capital for Indian AI and deeptech startups."
+},
 "ai|understanding distribution structure on calibrated recommendation systems: a study on genre-based movie recommendation": {
 "date": "2026-12-22",
 "impact": 2,
@@ -1866,6 +2340,12 @@
 "impact": 2,
 "label": "news",
 "why": "Small ₹38 crore cheque; mildly notable as upGrad's first venture investment, in medical AI."
+},
+"ai|utility sues 14 landowners to force high-voltage power line for meta's $50 billion hyperion ai data center": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Land and transmission fights are becoming a real constraint on hyperscale AI buildouts like Hyperion."
 },
 "ai|vercel's ai agent skill installer can pull malicious code while its directory shows three passing security audits": {
 "date": "2026-12-23",
@@ -1933,11 +2413,23 @@
 "label": "opinion",
 "why": "Expert predictions offer a quick, credible view of 2027 AI expectations, but remain forecasts."
 },
+"ai|when combining sources improves estimation but hurts retrieval": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Theory showing better estimates can worsen retrieval, a counterintuitive caution for few-shot retrieval design."
+},
 "ai|when does a spare arm steady the torso? reach-dependent counterbalancing on a full-size humanoid with learned locomotion policies": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "in-depth",
 "why": "Narrow humanoid control study; useful mainly to locomotion specialists."
+},
+"ai|when the model holds the scalpel: breaking and locking llm alignment in weight space": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Claims frontier models can interactively edit weights to break safety training, a serious open-weight risk."
 },
 "ai|when visual signals fade: detecting failures in vision-language-action models": {
 "date": "2026-12-22",
@@ -2005,30 +2497,6 @@
 "label": "news",
 "why": "Opposition agenda for session: SIR, tribal rights, inflation."
 },
-"bjp national executive meeting on december 19-20 | pm modi to attend, cms and deputy cms to join": {
-"date": "2026-12-19",
-"impact": 1,
-"label": "minor",
-"why": "Notice announcing a party meeting."
-},
-"bjp vs samajwadi party in up: what does the political mood in meerut reveal ahead of 2027? | news18": {
-"date": "2026-12-19",
-"impact": 1,
-"label": "minor",
-"why": "Ground report on voter mood."
-},
-"bjp's big delhi meet: pm modi, amit shah set election roadmap | 4 key resolutions | news18": {
-"date": "2026-12-19",
-"impact": 1,
-"label": "rhetoric",
-"why": "Party election roadmap."
-},
-"breaking: omar abdullah accuses bjp of plotting to topple j&k govt | lop sunil sharma hits back": {
-"date": "2026-12-19",
-"impact": 2,
-"label": "rhetoric",
-"why": "Barbs over the stability of the J&K government."
-},
 "consumer awareness program at perambalur (tamil nadu) by rural organaisation for social & education trust (rose trust) | telecom regulatory authority of india |": {
 "date": "2026-12-20",
 "impact": 1,
@@ -2053,23 +2521,11 @@
 "label": "minor",
 "why": "Encyclopedia reference entry."
 },
-"exclusive | how a bungled attack on a u.k. air base signaled a new phase in iran’s covert war": {
-"date": "2026-12-19",
-"impact": 4,
-"label": "in-depth",
-"why": "Iran's covert operations reaching UK soil mark a widening of the war."
-},
 "explained | india-pakistan border row: india says intruder, pakistan says farmer": {
 "date": "2026-12-20",
 "impact": 2,
 "label": "minor",
 "why": "Minor border incident explainer."
-},
-"explained | no endless scrolling, autoplay or ai companions? how india wants to change social media for children": {
-"date": "2026-12-19",
-"impact": 3,
-"label": "in-depth",
-"why": "India's proposed child social media rules on feeds and AI companions."
 },
 "explained | trump vetoes epstein files bill. can congress overrule him?": {
 "date": "2026-12-20",
@@ -2083,11 +2539,23 @@
 "label": "in-depth",
 "why": "Large state cash-transfer scheme for women; fiscal implications for UP budget."
 },
+"finance|\"biggest problem isn't china, it's the fed\": trump escalates clash with central bank over interest rate hikes": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Fed pressure after a December hike, with $245 billion in two-month interest costs showing fiscal strain."
+},
 "finance|\"young researcher award\" for best immigration economics paper presented to cristina aranzana": {
 "date": "2026-12-23",
 "impact": 1,
 "label": "minor",
 "why": "Academic award notice; no immigration policy change or research findings in the headline."
+},
+"finance|#bigissue: npp presents seven demands to mahama administration & new utility tariffs": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Ghanaian opposition party demands and local utility tariffs; no global fiscal relevance."
 },
 "finance|'inexcusable': project 2025 boss goes ballistic and says gop elites need 'heads examined'": {
 "date": "2026-12-22",
@@ -2119,6 +2587,12 @@
 "label": "minor",
 "why": "Local personal-finance segment reacting to an already known Fed hike."
 },
+"finance|3rd kiel-cepr monetary policy conference - monetary policy in the age of geopolitics": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Conference listing; the topic is relevant but no findings are shown."
+},
 "finance|40% of india's exports may be exempted from us additional tariffs: gtri": {
 "date": "2026-12-22",
 "impact": 4,
@@ -2137,11 +2611,23 @@
 "label": "news",
 "why": "Corporate rating cut, not US government debt; also already covered earlier."
 },
+"finance|a review of international crude oil price trends in 2026 and outlook for 2027": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Year-in-review of 2026 crude with a 2027 outlook; useful context from a commodity data firm."
+},
 "finance|a rising national debt is sustainable because rising inequality is sustainable": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "opinion",
 "why": "Contrarian argument on debt sustainability; provocative, but not new fiscal evidence."
+},
+"finance|a trader just placed a $13k bet on a fed rate hike after the march 2027 meeting": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "A single $13K bet says nothing meaningful about Fed policy."
 },
 "finance|aed calls on trump to pause jan. 1 tariffs on canadian industries": {
 "date": "2026-12-23",
@@ -2233,11 +2719,23 @@
 "label": "in-depth",
 "why": "Looks at combined US sanctions and tariff pressure on Asian economies, a key macro theme."
 },
+"finance|atlanta fed cuts q4 gdpnow estimate below 1%": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Sub-1% growth nowcast hints at stagflation risk, but the drop was already reported."
+},
 "finance|atlanta fed gdpnow estimate for q4 growth falls sharply to 0.8% from 1.5%": {
 "date": "2026-12-23",
 "impact": 4,
 "label": "news",
 "why": "Q4 growth tracking just 0.8% while the Fed hikes raises stagflation risk and complicates 2027 policy."
+},
+"finance|atlantic city credit rating upgraded to investment grade": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Municipal credit upgrade for one city; no bearing on federal debt servicing."
 },
 "finance|attacks cut saudi oil output and east-west pipeline flow, state news agency says": {
 "date": "2026-12-22",
@@ -2294,6 +2792,12 @@
 "label": "minor",
 "why": "Routine periodic balance-sheet release; useful mainly for tracking BOJ bond holdings."
 },
+"finance|bank of japan governor ueda makes ai profitability key to rate-hike decisions, watching financial system spillovers": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "BOJ linking AI to rate timing after three hikes this year joins two of your core interests."
+},
 "finance|bank of japan raises interest rates to 31-year high as weak yen fuels inflation": {
 "date": "2026-12-22",
 "impact": 4,
@@ -2305,6 +2809,12 @@
 "impact": 3,
 "label": "in-depth",
 "why": "Reciprocal deposits past $500 billion show US banks leaning on insured-deposit networks for funding stability."
+},
+"finance|bankislami secures aa (double a) credit rating from vis credit rating company": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Follow-up to the already reported Nvidia downgrade; corporate credit, not US sovereign debt."
 },
 "finance|banks expect oil prices to fall in 2027. but gasoline and jet fuel may become more expensive": {
 "date": "2026-12-23",
@@ -2331,6 +2841,12 @@
 "label": "rhetoric",
 "why": "Repeats Bessent's reserve-currency prediction from yesterday, with no policy attached."
 },
+"finance|beyond fed rate hikes: why gold etfs are still worth buying": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "January Fed hike odds near 85% lift the dollar, but largely repeat earlier coverage."
+},
 "finance|beyond the handshakes: what india’s 2026 trade deal spree means for its economy": {
 "date": "2026-12-23",
 "impact": 3,
@@ -2342,6 +2858,12 @@
 "impact": 1,
 "label": "minor",
 "why": "Years-old Biden transition story resurfacing in the feed; no current value."
+},
+"finance|bill-fed gap and turn alarm — indicator by by_tse": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "promo",
+"why": "User-made trading chart indicator, not news or macro analysis."
 },
 "finance|bio-energie in 2027: groei in europa, stagnatie in vs": {
 "date": "2026-12-23",
@@ -2361,11 +2883,23 @@
 "label": "news",
 "why": "Senate setback delays Argentina's US trade deal and tests Milei's legislative strength."
 },
+"finance|boj chief flags ai as key factor in rate hike decisions": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "BOJ explicitly ties rate-hike pace to AI demand, linking the AI boom to global monetary policy."
+},
 "finance|bolivia: first review under the extended fund facility arrangement, requests for modification of performance criteria, a waiver of applicability of performance ": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "news",
 "why": "Routine IMF programme review for Bolivia; waiver and modified criteria hint at programme strain."
+},
+"finance|bp locks out union workers at its midwest refinery - energy news, top headlines, commentaries, features & events": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Aramco's LNG supply deal extends its push into US gas; terms not visible."
 },
 "finance|brent climbs above $90 as hormuz risks keep oil markets tight": {
 "date": "2026-12-22",
@@ -2379,11 +2913,23 @@
 "label": "minor",
 "why": "Bullish $120 scenario, but the headline gives no source or assumptions to weigh."
 },
+"finance|brent crude oil forecast: goldman sachs and morgan stanley see lower prices in 2027": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Bank forecasts for cheaper 2027 crude, largely revisiting this week's oversupply debate."
+},
 "finance|brent crude oil prices retreat from $94 as middle east supply risks intensify": {
 "date": "2026-12-23",
 "impact": 2,
 "label": "news",
 "why": "Daily price swing on Middle East tensions, overlapping with other oil reports."
+},
+"finance|brent crude oil: supply recovery outlook and woodside (asx:wds)": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "promo",
+"why": "Stock-focused note on Woodside, offering little on oil supply itself."
 },
 "finance|brent crude rebounds nearly 14% in a week: is $100 oil back on the table?": {
 "date": "2026-12-23",
@@ -2396,6 +2942,12 @@
 "impact": 2,
 "label": "news",
 "why": "Daily price wrap; the Eisenkot-Trump meeting matters more than the oil move."
+},
+"finance|brent crude slips as iran tanker fires and chemical weapons claims linger": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Another daily Brent wrap on Iran signals and US stock builds."
 },
 "finance|brent crude tops $90 amid supply concerns": {
 "date": "2026-12-22",
@@ -2415,11 +2967,23 @@
 "label": "news",
 "why": "Trump's denial of new Iran strike plans eases the war premium in oil, though tensions persist."
 },
+"finance|brent eases to $90 on trump’s signals of no immediate iran strikes even as tanker attacks persist": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Daily Brent wrap; continuing attacks on tankers and Saudi ports are covered better elsewhere."
+},
 "finance|brent gains as attacks on tankers and saudi ports persist": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "news",
 "why": "Daily price wrap on continuing tanker and Saudi port attacks already covered earlier."
+},
+"finance|brent holds steady at $90.48 as iran supply risk recedes": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Duplicate daily price report on receding Iran supply risk."
 },
 "finance|brent in limbo amid houthi attacks and us' stock build": {
 "date": "2026-12-23",
@@ -2450,6 +3014,18 @@
 "impact": 3,
 "label": "news",
 "why": "Potential UK veto shows the Falklands dispute spilling into Pacific trade pact accession; no final decision yet."
+},
+"finance|britain ‘could veto’ argentina joining trade deal over falklands stance": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Repeats yesterday's report of a possible UK veto over Argentina's trade-pact bid; nothing decided."
+},
+"finance|british pound climbs above 1.2800 but fed rate hike bets limit upside": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Routine currency forecast aimed at traders, with no policy development."
 },
 "finance|british pound to euro forecast: ecb march rate hike bets support eur": {
 "date": "2026-12-22",
@@ -2493,6 +3069,12 @@
 "label": "news",
 "why": "Canadian deal activity held up despite tariffs; a year-end recap of limited global weight."
 },
+"finance|canada’s economy appears to be withstanding u.s. trade war, but at a cost: expert": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "opinion",
+"why": "Single-expert take on Canada's resilience to US tariffs; limited new policy information."
+},
 "finance|caturus signs lng supply deal with saudi aramco - energy news, top headlines, commentaries, features & events": {
 "date": "2026-12-22",
 "impact": 1,
@@ -2535,6 +3117,12 @@
 "label": "in-depth",
 "why": "Country breakdown of Hormuz flows shows which economies are most exposed to disruption."
 },
+"finance|china calls us a bully for ‘abuse of tariffs’": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Beijing's name-calling over tariffs, with no decision or countermeasure indicated."
+},
 "finance|china pushes to expand yuan's global role despite us dollar dominance": {
 "date": "2026-12-23",
 "impact": 3,
@@ -2565,6 +3153,12 @@
 "label": "news",
 "why": "Central bank gold buying matters for reserves, but this repeats yesterday's coverage."
 },
+"finance|christmas 2026 holiday in india: are schools, banks, government offices & stock markets closed on december 25? check what’s open and what’s closed": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Holiday closure guide with no monetary policy content."
+},
 "finance|cm rekha gupta stresses better interdepartmental coordination to achieve sustainable development goals": {
 "date": "2026-12-22",
 "impact": 1,
@@ -2589,6 +3183,12 @@
 "label": "news",
 "why": "Daily commodity wrap; oil pausing after a five-day rally adds little beyond price levels."
 },
+"finance|competitiveness, not tariffs alone, to drive gains from india's ftas": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Puts a modest $6.6 billion by FY31 on FTA export gains, tempering expectations around India's deals."
+},
 "finance|consumer inflation expectations": {
 "date": "2026-12-22",
 "impact": 3,
@@ -2601,17 +3201,41 @@
 "label": "in-depth",
 "why": "Basic WTI versus Brent primer with an Iran war angle; background only."
 },
+"finance|core pce hits 3.4%, a three-year high, locking in a january fed rate hike": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Core PCE at 3.4% is important, but January hike odds were already covered."
+},
 "finance|credit rating agency datapro wins gambia approval: a powerful step for african ratings - brand spur": {
 "date": "2026-12-22",
 "impact": 1,
 "label": "minor",
 "why": "Rating agency licence in Gambia; unrelated to US debt or interest costs."
 },
+"finance|credit rating of u.s. ai chipmaker downgraded... hoping for a stock rebound, but repayment is just around the corner": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "promo",
+"why": "Appears to pitch stock-loan refinancing off the Nvidia downgrade; nothing on US debt."
+},
+"finance|crude oil balances geopolitical risk against a potential 2027 supply rebound": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Generic investor note restating the war-risk versus 2027 surplus trade-off."
+},
 "finance|crude oil continues to rally as attacks on tankers raise supply disruption concerns": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "minor",
 "why": "Generic market update on tanker attacks with no evident new information."
+},
+"finance|crude oil dips amid easing supply concerns, u.s. inventory increase": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Daily price move on easing supply fears and higher US inventories; continues earlier coverage."
 },
 "finance|crude oil forecast: wti threatens trend break amid 2027 surplus fears | technical tuesday": {
 "date": "2026-12-22",
@@ -2643,6 +3267,12 @@
 "label": "minor",
 "why": "Technical price targets for traders; adds nothing beyond the Hormuz news itself."
 },
+"finance|cumulative lng liquefaction capacity additions from post-fid projects": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Single IEA chart on sanctioned LNG projects; useful data but narrow and peripheral to oil."
+},
 "finance|czech national bank review: core inflation is the key to rate stability": {
 "date": "2026-12-22",
 "impact": 2,
@@ -2660,6 +3290,12 @@
 "impact": 3,
 "label": "news",
 "why": "Primary-source record of ECB non-rate decisions, often covering supervision, payments and market operations."
+},
+"finance|dollar eyes best year since 2022, yuan rises on trade truce": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Dollar's strongest year since 2022 and yuan gains on trade truce inform de-dollarization and debt views."
 },
 "finance|dollar gains as inflation, growth data back fed hike bets": {
 "date": "2026-12-23",
@@ -2679,11 +3315,23 @@
 "label": "opinion",
 "why": "Counters Bessent's 25-year dollar claim, giving the other side of the reserve currency debate."
 },
+"finance|dow jones futures advance as chipmakers rally despite fed rate hike odds": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Daily stock futures move with no lasting macro significance."
+},
 "finance|dow jones futures advance despite ai valuation fears, fed rate hike bets": {
 "date": "2026-12-22",
 "impact": 1,
 "label": "minor",
 "why": "Broker-site daily futures commentary with little lasting information."
+},
+"finance|dow jumps 325 points, reclaims 50,000 level for first time in two weeks as us-china trade truce extension accelerates buying": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Daily Tokyo market reaction to the truce, not an oil-supply development."
 },
 "finance|dp22318 sovereign bond restructuring: commitment vs flexibility": {
 "date": "2026-12-22",
@@ -2709,6 +3357,30 @@
 "label": "in-depth",
 "why": "Academic work on trade credit networks; specialist and distant from current rate decisions."
 },
+"finance|dp22337 predistribute education or redistribute income: what do more than 100 studies on optimal income taxation and education subsidies tell us?": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Survey of 100-plus tax and education subsidy studies; useful fiscal theory but off-section."
+},
+"finance|dp22338 is altruism futile? altruistic career choices in general equilibrium": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "in-depth",
+"why": "Academic paper on altruistic careers, with no link to rates or macro finance."
+},
+"finance|dp22340 the equilibrium effects of automatic enrollment in health insurance": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Health insurance enrollment paper, outside central banking and the reader's core interests."
+},
+"finance|dp22341 peace rules! the impact of a rules-based international order on peace": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Research on whether a rules-based order promotes peace, relevant as global alliances and institutions strain."
+},
 "finance|dp22342 the price of luck: cultural superstitions and price setting": {
 "date": "2026-12-22",
 "impact": 1,
@@ -2733,6 +3405,12 @@
 "label": "in-depth",
 "why": "Competition economics paper outside the central-bank focus; findings are not visible from the headline."
 },
+"finance|dp22349 war accounting": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "CEPR discussion paper on war accounting, potentially useful for understanding the economics of conflict."
+},
 "finance|drone attacks target three oil tankers near basra, iraq halts oil exports": {
 "date": "2026-12-23",
 "impact": 5,
@@ -2750,6 +3428,18 @@
 "impact": 2,
 "label": "opinion",
 "why": "One asset manager's March ECB hike call, much of it already priced in."
+},
+"finance|ecb likely to pause rate hikes at next meeting, stournaras says": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "ECB hawk-dove signal: February pause with possible mid-year hike shapes euro rates and global bond yields."
+},
+"finance|ecb supervisor: cyber incidents at banks double – cash as emergency reserve": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Doubling bank cyber incidents, per ECB supervision, points to growing financial stability risk in Europe."
 },
 "finance|ecb updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers": {
 "date": "2026-12-22",
@@ -2811,6 +3501,12 @@
 "label": "news",
 "why": "Russia-led bloc moves toward a Pakistan trade pact, modestly widening Eurasian trade alignment."
 },
+"finance|euro slide fuels dollar dominance, complicating japan's yen defense": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Counterpoint to de-dollarization: euro weakness reinforces the dollar and complicates Tokyo's yen defense."
+},
 "finance|european gas prices jump as two lng tankers are hit near hormuz": {
 "date": "2026-12-23",
 "impact": 4,
@@ -2853,11 +3549,23 @@
 "label": "news",
 "why": "Possible tax inquiry into Reform UK's leader matters for UK politics, not fiscal policy."
 },
+"finance|farmers against trump. (@gasnowbunny): \"project 2025 has almost played out. wake up america !!!! \"": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Partisan social post with no evidence or detail on Project 2025 implementation."
+},
 "finance|fed ahead of rate hike: implications for savers, loans, stocks": {
 "date": "2026-12-22",
 "impact": 1,
 "label": "minor",
 "why": "Generic explainer on rate-hike effects for savers and stocks."
+},
+"finance|fed chair warsh asserts fed’s independence from trump’s rate cut pressure": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Warsh publicly defending Fed independence matters for rate credibility, though the Trump rift is already known."
 },
 "finance|fed dot plot explained: december 2026 fomc": {
 "date": "2026-12-22",
@@ -2883,11 +3591,29 @@
 "label": "minor",
 "why": "Local Houston housing market story with little bearing on global macro or policy."
 },
+"finance|fed rate hike plus stronger dollar pushes shfe copper to second bottom near 86,500 yuan, while spot premium surges to 3,500 yuan": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Narrow Shanghai copper market update, chiefly useful to commodity traders."
+},
+"finance|fed rate-hike odds for january surge to 85%-88% after hot inflation, strong gdp data": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Near-certain January hike pricing after hot inflation signals tighter global financial conditions."
+},
 "finance|fed vice chair says rate hike pause unlikely": {
 "date": "2026-12-23",
 "impact": 4,
 "label": "news",
 "why": "Fed vice chair signalling no pause points to further tightening, affecting global capital flows and debt costs."
+},
+"finance|fed won't bend to trump's rate-cut demands: former dallas fed president fisher": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "opinion",
+"why": "Former official's view on Fed independence; no decision or new policy information."
 },
 "finance|federal reserve board announces termination of enforcement action with peoples-marion bancorp, inc. and the peoples bank": {
 "date": "2026-12-22",
@@ -2919,6 +3645,12 @@
 "label": "news",
 "why": "Hotter Fed-preferred inflation, 3.4% in November, is the data driving renewed rate-hike expectations."
 },
+"finance|finance ministry moves to establish fund to finance budget deficit with real resources": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Sudan's deficit-financing fund signals wartime fiscal strain but has little global effect."
+},
 "finance|financial health: fed rate hike & staying grounded": {
 "date": "2026-12-22",
 "impact": 1,
@@ -2936,6 +3668,12 @@
 "impact": 2,
 "label": "news",
 "why": "Qatar growth forecast has some Gulf energy relevance but does not concern US debt."
+},
+"finance|fitch sharply raises india's inflation forecast to 6.4%, sees one more rbi rate hike": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Sharply higher 6.4% inflation forecast implies further RBI tightening, affecting Indian borrowing costs and growth."
 },
 "finance|forex today: us dollar holds firm on fed rate hike bets, markets await us adp employment data": {
 "date": "2026-12-22",
@@ -2961,6 +3699,12 @@
 "label": "in-depth",
 "why": "Tests whether outside AI spending can sustain the buildout, flagging macro risks over the next 18 months."
 },
+"finance|fundview india's top pension fund shifts investment strategy as bond yields turn attractive": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "India's largest pension fund changing allocation could affect domestic bond demand and equity flows."
+},
 "finance|fx daily: hawkish boj hike gives yen a chance": {
 "date": "2026-12-22",
 "impact": 4,
@@ -2984,6 +3728,18 @@
 "impact": 1,
 "label": "minor",
 "why": "Generic fiscal overview from a stock-content site; no specific development evident."
+},
+"finance|global lng capacity tracker": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Primary-source IEA data tool for tracking global LNG supply; a reference rather than a development."
+},
+"finance|global oil output to return to pre-iran war level by year’s end, us eia says": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "EIA projection for mid-2026 has already passed, so it is stale now."
 },
 "finance|gold breaks below $3,600, silver sheds 2.5% as treasury yields climb, fed rate hike bets persist – kitco am report": {
 "date": "2026-12-22",
@@ -3021,6 +3777,12 @@
 "label": "opinion",
 "why": "Bank gold forecast hinges on a Fed turn and is already being overtaken by prices."
 },
+"finance|gold heads for weekly dip as fed rate-hike bets weigh": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Another weekly gold price wrap repeating Fed rate-hike expectations."
+},
 "finance|gold hits near three-week low; us inflation data in focus": {
 "date": "2026-12-22",
 "impact": 4,
@@ -3033,17 +3795,41 @@
 "label": "news",
 "why": "Flat gold price ahead of inflation data; no new policy information."
 },
+"finance|gold lacklustre as sticky inflation reinforces fed rate-hike bets": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Gold's 16% annual loss gives context on higher rates, but this is mostly a price wrap."
+},
 "finance|gold near one-month low as us rate-hike bets persist despite soft inflation data": {
 "date": "2026-12-23",
 "impact": 2,
 "label": "news",
 "why": "Another daily gold-price update extending yesterday's coverage of Fed-hike pressure."
 },
+"finance|gold prices face fresh pressure as fed rate hike bets rise: should indian investors buy, hold or wait?": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Buy-hold-wait gold advice for retail investors, not macro insight."
+},
+"finance|gold rises above $3,635/oz as oil prices ease inflation dears, markets brace for fed rate hike": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Daily gold price move; only echoes known oil and Fed expectations."
+},
 "finance|gold, silver outlook: precious metals hover near 15-month lows as strong dollar, fed rate hike bets weigh": {
 "date": "2026-12-23",
 "impact": 2,
 "label": "news",
 "why": "Routine precious-metals outlook; repeats the known strong-dollar and Fed-hike narrative."
+},
+"finance|gold, silver prices gain on softer crude—will fed rate hike fears stall the move?": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Routine bullion price commentary repeating the oil and Fed narrative."
 },
 "finance|goldman: middle east oil exports hold up despite hormuz slowdown": {
 "date": "2026-12-23",
@@ -3062,6 +3848,12 @@
 "impact": 3,
 "label": "in-depth",
 "why": "Fiscal watchdog ties 2025 health spending growth to utilization, a key driver of US deficits."
+},
+"finance|hellenic foundation for european and foreign policy (eliamep)": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Institution directory page, not a story."
 },
 "finance|heritage foundation brags about project 2025 & destruction of usaid, says conservatives need to be ‘more aggressive’": {
 "date": "2026-12-22",
@@ -3099,6 +3891,24 @@
 "label": "minor",
 "why": "Election-era reaction piece; dated and without policy substance."
 },
+"finance|how central bank communication can affect bond yields amid geopolitical uncertainty": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Research on how central bank messaging moves bond yields when geopolitical risk is high."
+},
+"finance|how india sailed through the iran war, oil prices and global trade tensions to clock 8% growth": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "India growth story rather than oil supply, though it touches on absorbing the price shock."
+},
+"finance|how long could gulf currencies withstand a prolonged economic shock?": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Think-tank look at Gulf currency resilience, central to petrodollar stability during a prolonged shock."
+},
 "finance|how news editors across the country picked u.s. tariffs as cp's top 2026 story": {
 "date": "2026-12-22",
 "impact": 1,
@@ -3117,6 +3927,12 @@
 "label": "in-depth",
 "why": "Links the US-India interim deal to Russian oil purchases, showing tariffs used as energy leverage."
 },
+"finance|how trump's newest tariffs could impact americans and the economy": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Generic consumer explainer on new tariffs, following earlier tariff-cost coverage."
+},
 "finance|ibm expands qatar partnerships to back digital agenda 2030 | gulf times": {
 "date": "2026-12-22",
 "impact": 1,
@@ -3134,6 +3950,12 @@
 "impact": 4,
 "label": "in-depth",
 "why": "Examines eurozone options if French debt comes under market attack, a systemic sovereign risk for 2027."
+},
+"finance|imf executive board calendar": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Briefing transcript following the already reported $2 billion Senegal programme; primary source but no new decision evident."
 },
 "finance|imf executive board completes sixth review under the extended fund facility and third review under the resilience and sustainability facility arrangement for jo": {
 "date": "2026-12-22",
@@ -3213,6 +4035,12 @@
 "label": "news",
 "why": "Minister's account of US deal market access; official framing needs checking against the Section 301 duties."
 },
+"finance|india's effective us tariff could fall to 11.5% after trade deal: rbi bulletin": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "RBI bulletin quantifies the trade deal's effect: effective US tariff on India dropping from 18% to 11.5%."
+},
 "finance|india's trade deal a mixed blessing, us agreement has unanswered question: shashi tharoor": {
 "date": "2026-12-22",
 "impact": 2,
@@ -3243,11 +4071,23 @@
 "label": "news",
 "why": "High US yields are weakening the rupee, with implications for Indian inflation and RBI policy."
 },
+"finance|india’s eu trade deal risks undoing its ₹4,150-crore ev manufacturing pitch": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Flags a conflict between EU tariff concessions and India's incentive scheme for local EV manufacturing."
+},
 "finance|indicators for core cpi": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "news",
 "why": "Routine primary-source Japanese inflation data, useful mainly for tracking Bank of Japan policy."
+},
+"finance|indonesia and hong kong launch rupiah-yuan settlement framework to reduce dollar reliance": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Local-currency settlement matters for de-dollarization, but this repeats the framework launch reported December 22."
 },
 "finance|indonesia prepares us$1.9 billion stimulus to support 6% growth target": {
 "date": "2026-12-22",
@@ -3272,6 +4112,18 @@
 "impact": 3,
 "label": "in-depth",
 "why": "UN advisory committee's views on what follows the SDGs, an early signal for post-2030 negotiations."
+},
+"finance|interactive spend the us national debt": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Interactive novelty about spending the national debt; no analysis or news."
+},
+"finance|investors feel holiday cheer, lifting stocks. but how long will the good times last?": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "General stock market mood piece; headline suggests little on debt or interest costs."
 },
 "finance|iran reports another oil tanker ablaze near the strait of hormuz": {
 "date": "2026-12-23",
@@ -3333,6 +4185,12 @@
 "label": "minor",
 "why": "Years-old Abe-era stimulus story; no current relevance."
 },
+"finance|japan-us trade talks to see slight delay after new us tariffs on china": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "A slight scheduling delay in Japan-US talks, and apparently an old story."
+},
 "finance|japanese government bonds held by the bank of japan": {
 "date": "2026-12-23",
 "impact": 2,
@@ -3344,6 +4202,12 @@
 "impact": 2,
 "label": "opinion",
 "why": "Suggests a prominent Democrat backs a Project 2025 idea; the headline does not name the policy."
+},
+"finance|journey financial owner explains the ebbs and flows of crude oil prices driving economy and gas prices": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Local radio explainer on gas prices from a financial adviser."
 },
 "finance|kepco freezes power tariffs for 15th straight quarter": {
 "date": "2026-12-22",
@@ -3405,6 +4269,12 @@
 "label": "news",
 "why": "Daily Sensex wrap attributing losses to profit booking and Fed speculation."
 },
+"finance|maryland’s economy is growing. why isn’t that easing its budget crisis?": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "State-level US budget problem with little bearing on global macro or federal debt."
+},
 "finance|minutes of the meeting of the court of directors held on 22 october 2026": {
 "date": "2026-12-23",
 "impact": 2,
@@ -3453,6 +4323,12 @@
 "label": "promo",
 "why": "Podcast listing on energy jobs, not new IEA data or analysis."
 },
+"finance|north dakota oil output down by as much as 100,000 bpd, state regulator says": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Regional US output dip, too small to shift global balances."
+},
 "finance|norway oil production drops nearly 9% as europe faces peak winter demand": {
 "date": "2026-12-22",
 "impact": 3,
@@ -3465,11 +4341,29 @@
 "label": "in-depth",
 "why": "Specialist analysis of how war-driven freight costs hurt Canadian crude as it leans on Asia."
 },
+"finance|oil context weekly (w52)": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Specialist read on why crude stays flat despite the war's heaviest pace of Iranian shipping attacks."
+},
 "finance|oil extends advance as iran steps up tanker attacks in mideast": {
 "date": "2026-12-22",
 "impact": 4,
 "label": "news",
 "why": "Iran's stepped-up tanker attacks pushed Brent towards $91 after a 6% weekly gain."
+},
+"finance|oil extends losses as resilient hormuz flows offset shipping risks": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Shows markets pricing out some Hormuz war risk as oil keeps flowing."
+},
+"finance|oil gives back war premium after tanker attacks spark rally": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Best single read on how tanker attacks and reported Saudi strikes are moving crude's war premium."
 },
 "finance|oil price forecast — wti ($84.49, +3.5%) $86.89, brent ($93.43, +3.1%) $96.55 upside targets on hormuz fires": {
 "date": "2026-12-23",
@@ -3489,6 +4383,12 @@
 "label": "minor",
 "why": "Speculative price forecast; Russia's multi-year output low was already reported."
 },
+"finance|oil price forecast: wti slips to $80.63, brent $90.14 as hormuz traffic falls 41%; $85.16, $94.90 targets": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "The 41% fall in Hormuz traffic is notable, but the piece is mainly trading price targets."
+},
 "finance|oil price today (december 22): brent crude at $90 as traders balance fresh attacks and sharp exports. wher": {
 "date": "2026-12-22",
 "impact": 2,
@@ -3496,11 +4396,23 @@
 "same_as": "finance|oil prices steady as hormuz attacks offset by higher saudi crude exports",
 "why": "Daily price wrap repeating the Hormuz-versus-exports story covered better elsewhere."
 },
+"finance|oil prices decline as trump cools tensions while tanker attacks keep supply risks alive": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Repeats the same Trump-Iran price story with no distinct development."
+},
 "finance|oil prices fall on easing geopolitical tensions": {
 "date": "2026-12-23",
 "impact": 2,
 "label": "minor",
 "why": "Daily price move with no specific diplomatic development named in the headline."
+},
+"finance|oil prices plunge to lowest since 2017": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Appears to be an outdated story; contradicts Brent currently trading near $90."
 },
 "finance|oil prices pop as traders prepare for pto": {
 "date": "2026-12-23",
@@ -3520,6 +4432,12 @@
 "label": "news",
 "why": "Another daily price move on Hormuz doubts, with earlier coverage already making the point."
 },
+"finance|oil prices rise, rate pressures mount... are interest costs on existing credit trades weighing on you?": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "promo",
+"why": "Headline reads like marketing to Korean retail investors with margin loans, not US debt coverage."
+},
 "finance|oil prices set to stay elevated into 2027 as wars cloud supply outlook": {
 "date": "2026-12-22",
 "impact": 3,
@@ -3531,6 +4449,12 @@
 "impact": 1,
 "label": "minor",
 "why": "Undated monthly price wrap with little lasting information."
+},
+"finance|oil prices stabilize in christmas eve trading after sharp selloff as middle east supply risks persist": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Holiday-session price wrap with no new supply development."
 },
 "finance|oil prices steady as hormuz attacks offset by higher saudi crude exports": {
 "date": "2026-12-22",
@@ -3550,6 +4474,12 @@
 "label": "news",
 "why": "Routine price report duplicating other coverage of the same vessel attacks."
 },
+"finance|oil prices today: brent holds above $90 despite trump's iran de-escalation signals": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Same daily Brent-above-$90 update as several other stories."
+},
 "finance|oil prices today: brent hovers near $94 after 4% rally as tanker attacks keep supply risks in focus": {
 "date": "2026-12-23",
 "impact": 2,
@@ -3562,6 +4492,18 @@
 "label": "opinion",
 "why": "One Malaysian brokerage's view that war has permanently raised the oil price floor."
 },
+"finance|oil slips as trump eases iran fears, but set for big annual gain": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "A 40% annual crude gain frames the inflation and import-cost shock heading into 2027."
+},
+"finance|oil supply surplus in 2027 could weigh on brent prices - news and statistics": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Another 2027 surplus forecast, repeating the bank outlooks already circulating."
+},
 "finance|opec and opec+ navigate supply security, 2027 demand outlook, and energy transition": {
 "date": "2026-12-23",
 "impact": 3,
@@ -3573,6 +4515,12 @@
 "impact": 4,
 "label": "in-depth",
 "why": "Explains how the Iran war and UAE exit weakened OPEC's ability to steer oil prices."
+},
+"finance|opec+ fails to agree on how to handle an oil market that doesn’t exist: russell": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "opinion",
+"why": "Columnist Russell on OPEC+ discord, suggesting quota policy has decoupled from physical wartime supply."
 },
 "finance|opinion: from wealth taxes to tariffs, we’re doomed to repeat bad policy": {
 "date": "2026-12-23",
@@ -3700,6 +4648,12 @@
 "label": "news",
 "why": "Largely repeats earlier reports that the Eurasian bloc and Pakistan will start free trade talks."
 },
+"finance|ranked: the top crude oil producers in 2025 – visual capitalist – see how countries rank": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Reference ranking of crude producers using 2025 data; no new supply development."
+},
 "finance|rates spark: inflation first but growth a close second": {
 "date": "2026-12-22",
 "impact": 3,
@@ -3711,6 +4665,12 @@
 "impact": 4,
 "label": "in-depth",
 "why": "RBC's $120 Brent scenario challenges surplus forecasts and flags lopsided risk in thin holiday trading."
+},
+"finance|rbi bulletin – december 2026": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Primary-source RBI assessment of India's economy and monetary conditions, with four research articles."
 },
 "finance|rbi issues amendment directions harmonising and consolidating control functions": {
 "date": "2026-12-22",
@@ -3766,6 +4726,12 @@
 "label": "news",
 "why": "Rubio conceding no progress after ten months signals prolonged supply risk and a lasting war premium."
 },
+"finance|russia sticks to forecast of oil output at 17-year low despite rise in december": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Moscow keeping its 17-year-low output forecast points to lasting supply loss and weaker war revenue."
+},
 "finance|russia’s oil revenue heads for six-year low despite price surge": {
 "date": "2026-12-23",
 "impact": 4,
@@ -3808,6 +4774,12 @@
 "label": "news",
 "why": "Routine IMF programme review for a small economy; little wider macro signal."
 },
+"finance|silver price forecast: xag/usd hovers around $42.00 despite facing fed rate hike pressure": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Technical silver price forecast for traders; no policy substance."
+},
 "finance|south korea to unveil financial institutions for relocation from seoul": {
 "date": "2026-12-23",
 "impact": 3,
@@ -3837,6 +4809,12 @@
 "impact": 2,
 "label": "rhetoric",
 "why": "Bannon's midterm blame hints at pressure for more Project 2025, but involves no decision."
+},
+"finance|stock futures rise after u.s., china extend trade truce -- update": {
+"date": "2026-12-24",
+"impact": 5,
+"label": "news",
+"why": "Six-month truce between the two largest economies lowers tariff risk while chip export curbs stay unresolved."
 },
 "finance|stock gains are evaporating as concerns mount on economic growth": {
 "date": "2026-12-22",
@@ -3868,11 +4846,29 @@
 "label": "minor",
 "why": "Hong Kong property trust rating; unrelated to US debt or interest costs."
 },
+"finance|supreme court invalidates most of trump's tariffs": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Landmark limit on presidential tariff power, but the ruling dates from February 2026, so likely resurfaced."
+},
+"finance|sustainable development goals: their impacts on forests and people": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Narrow forestry view of the SDGs; no sign of a new Agenda 2030 decision."
+},
 "finance|taking stock of the trade war: here’s where things stand as trump’s 50% auto tariffs loom": {
 "date": "2026-12-22",
 "impact": 3,
 "label": "in-depth",
 "why": "Status check on the trade war as 50% US auto tariffs approach."
+},
+"finance|tanker attacks put hormuz oil flows back in focus": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Hormuz is the key chokepoint; disrupted flows would hit Asian importers and inflation."
 },
 "finance|the 'santa claus rally' starts thursday, but it has a weak record when the fed is raising rates. what inve": {
 "date": "2026-12-23",
@@ -3921,6 +4917,12 @@
 "impact": 3,
 "label": "in-depth",
 "why": "Examines how heavy sanctions use may push targeted states toward non-dollar payment channels."
+},
+"finance|the rising concentration of award-winning economists": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Academic study of the economics profession, far from this reader's macro interests."
 },
 "finance|the yen stays weak after the bank of japan's 1.5% rate hike": {
 "date": "2026-12-23",
@@ -4012,6 +5014,12 @@
 "label": "news",
 "why": "Survey signals eroding US economic standing among developing-country leaders, but changes no policy."
 },
+"finance|trump’s 2018–2019 tariffs cost chinese exporters an estimated $26.3 billion a year": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Estimates who bore first-term tariff costs; useful data, but retrospective."
+},
 "finance|trump’s auto tariffs to cost u.s. $50 billion in 2026, study estimates": {
 "date": "2026-12-22",
 "impact": 3,
@@ -4054,6 +5062,12 @@
 "label": "rhetoric",
 "why": "Incoming senator lists priorities; no bill or decision on debt or immigration."
 },
+"finance|uae equities diverge as elevated us inflation bolsters rate hike bets": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Routine Gulf market wrap reacting to already known US inflation data."
+},
 "finance|uh-oh! the new fed rate hike forecast for 2027 has arrived, and it's a doozy for wall street's ai-driven stock market.": {
 "date": "2026-12-22",
 "impact": 1,
@@ -4072,6 +5086,12 @@
 "label": "in-depth",
 "why": "Introductory deficit explainer; likely basic for a reader already following macro finance."
 },
+"finance|university of vigo": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "University listing page with no news or analysis."
+},
 "finance|unravelling the cobweb of global imbalances: drivers and vulnerabilities": {
 "date": "2026-12-23",
 "impact": 4,
@@ -4083,6 +5103,12 @@
 "impact": 2,
 "label": "rhetoric",
 "why": "Ambassador's messaging on Canada talks, with no concrete deal step indicated."
+},
+"finance|us chip stocks rebound late at night, dow reclaims 50,000 points, ten wall street investment banks bet on another fed rate hike in january": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Market wrap; ten banks expecting a January hike adds modestly to known pricing."
 },
 "finance|us crude oil output rose in july, while petroleum demand declined, eia says": {
 "date": "2026-12-22",
@@ -4210,17 +5236,35 @@
 "label": "news",
 "why": "Central bank hold republished by BIS; the headline does not identify the country or reasoning."
 },
+"finance|what if the ai boom is a bubble and it bursts?": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "PIIE examines macro fallout from an AI bust, directly relevant to AI funding and jobs."
+},
 "finance|what the eu's gsp+ scheme is, how it cuts tariffs on pakistani exports, and what changes in 2027": {
 "date": "2026-12-23",
 "impact": 2,
 "label": "in-depth",
 "why": "Explains 2027 changes to EU trade preferences for Pakistan; useful but narrow."
 },
+"finance|when does holiday employment peak?": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Seasonal US employment trivia with little bearing on policy or rates."
+},
 "finance|where could oil price go without opec+?": {
 "date": "2026-12-22",
 "impact": 3,
 "label": "in-depth",
 "why": "Considers how much OPEC+ still supports prices, a structural question beyond daily war headlines."
+},
+"finance|who owns growth: household portfolios and political support for ai": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Niche research linking household asset ownership to AI support, relevant to future AI politics and regulation."
 },
 "finance|who pays, who gains: our top five posts of 2026": {
 "date": "2026-12-23",
@@ -4251,6 +5295,12 @@
 "impact": 2,
 "label": "news",
 "why": "Repeats earlier coverage: year-end funding stress manageable, 2027 debt ceiling the bigger risk."
+},
+"finance|yen stuck in upper 161 range as fed rate-hike bets, intervention jitters offset each other": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Repeats yesterday's yen range story without a new development."
 },
 "finance|yen surges after bank of japan rate hike, briefly touches upper 160s; year-end position adjustments favor dollar selling": {
 "date": "2026-12-22",
@@ -4300,6 +5350,18 @@
 "label": "rhetoric",
 "why": "Polarising rally rhetoric from Yogi Adityanath, with no policy content."
 },
+"india|\"crocodile tears\": bjp leader nv subhash hits out at rahul gandhi over asansol mine tragedy visit": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "opinion",
+"why": "Reads political strategy into a disaster visit; little on mine safety or accountability."
+},
+"india|\"does this make any sense?\": congress' salman khurshid questions asansol \"purification\" ritual after rahul gandhi's visit": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Party exchange over a purification ritual; no legal or policy action."
+},
 "india|\"engage with all, choose our own path\": eam jaishankar on india's foreign policy amid global uncertainty": {
 "date": "2026-12-22",
 "impact": 3,
@@ -4336,17 +5398,47 @@
 "label": "in-depth",
 "why": "Examines the evidence needed for criminal liability in the voter-roll FIR against Sonia Gandhi."
 },
+"india|\"if someone does something wrong, we call it out\": priyanka gandhi defends \"gaddar\" remark over delimitation bill row": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Widely covered alliance name-calling, with no seat-sharing or policy outcome."
+},
 "india|\"it's election season\": dimple yadav takes swipe at amit shah over ayodhya visit": {
 "date": "2026-12-23",
 "impact": 1,
 "label": "rhetoric",
 "why": "Symbolic campaign visit and election speculation, with no decision involved."
 },
+"india|\"reveals your mindset\": anupam kher on congress protest over his remarks on rahul gandhi": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Celebrity-party feud with no legislative or policy significance."
+},
+"india|\"taking cooperation to new heights\": pm modi holds talks with nepal counterpart balendra shah, reviews bilateral ties": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Leader-level contact with Nepal's new-generation government; useful signal, but no concrete decisions reported."
+},
+"india|\"very grateful\": flydubai pilot smit machchhar expresses gratitude upon returning mumbai": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Human-interest follow-up to a months-old cockpit incident; no policy relevance."
+},
 "india|'a hero who flies high': pm modi meets captain smit machchhar, praises courage in flydubai incident": {
 "date": "2026-12-23",
 "impact": 1,
 "label": "minor",
 "why": "Ceremonial meeting with a pilot; no policy or diplomatic decision involved."
+},
+"india|'congress is united': priyank kharge dismisses speculation over leadership change in karnataka": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "rhetoric",
+"why": "Karnataka leadership speculation and denial, with no actual change in government."
 },
 "india|'congress relied on fate': pm modi targets congress, sp as he praises up's new healthcare facilities": {
 "date": "2026-12-22",
@@ -4371,6 +5463,12 @@
 "impact": 3,
 "label": "news",
 "why": "Central agency raids on a sitting chief minister's relatives before Punjab polls raise federal-agency neutrality questions."
+},
+"india|'erase all symbols of slavery before january 26': bjp mp nishikant dubey seeks renaming of mughal-era roads, monuments": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "One MP's provocative renaming demand, with no government decision behind it."
 },
 "india|'flogged the same exhausted themes': india hits back at pakistan over reko diq allegations": {
 "date": "2026-12-22",
@@ -4414,11 +5512,23 @@
 "label": "rhetoric",
 "why": "Political standoff over a visit to a tragedy site, with no policy consequence."
 },
+"india|'my way or highway style won't work': pm modi on rahul gandhi's 'traitor' remark for allies": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Modi-Congress barbs over alliance behaviour, with no decision involved."
+},
 "india|'nehru blamed korean war, we shield farmers from global shocks': pm modi’s hapur rally pitch": {
 "date": "2026-12-23",
 "impact": 1,
 "label": "rhetoric",
 "why": "Campaign speech attacking rivals on fertiliser and diesel; no new farm measure indicated."
+},
+"india|'next phase of gst reforms to bring certainty, cut compliance costs': fm nirmala sitharaman": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Repeats the GST bills' passage through the minister's remarks; adds little beyond the main story."
 },
 "india|'our alliance is over': bihar congress chief says rahul gandhi has sent clear signal on rjd ties": {
 "date": "2026-12-23",
@@ -4426,11 +5536,23 @@
 "label": "news",
 "why": "Congress-RJD split over delimitation would realign Bihar's opposition and weaken unity on redrawing seats."
 },
+"india|'probably they have much to hide under the carpet': madras high court appoints retired judge-led panel to scrutinise accounts of 7 temples": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Only a plea before one High Court; no ruling yet on state policing."
+},
 "india|'the misconduct was deeply disturbing': delhi speaker orders removal of lop atishi, 4 other aap mlas from assembly via marshals": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "minor",
 "why": "Delhi Assembly ejection of opposition MLAs; routine legislative confrontation."
+},
+"india|'these attacks must end': india condemns strike as 2 indian seafarers go missing after ship attacked in gulf of oman": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Tanker strike near Oman endangers Indian crews and raises shipping and oil-supply risk."
 },
 "india|'this is the diplomacy of new bharat': jaishankar on modi's g20 push, trade deals, india's rise": {
 "date": "2026-12-23",
@@ -4462,11 +5584,29 @@
 "label": "news",
 "why": "Procedural disruption on the session's opening; no legislation or decision resulted."
 },
+"india|'you might end up all alone': amit shah's warning to rahul gandhi over branding allies 'traitors'": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Shah trading barbs with Rahul Gandhi; no decision involved."
+},
+"india|10 years of climate change: assess progress based on what's delivered, not just what's promised": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "opinion",
+"why": "Compares a decade of COP climate pledges with delivery, useful for judging future commitments."
+},
 "india|11 indian nationals among 12 killed in tragic bus-truck collision in sharjah, mea confirms": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "news",
 "why": "Tragic loss of Indian workers in the UAE, but no policy change indicated."
+},
+"india|14 higher education institutions commercialised just 3.7 patents for every 100 filed: niti aayog": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Tying institutional funding to commercialisation could reshape Indian research incentives, but remains only a recommendation."
 },
 "india|1995 batch ifs officer arindam bagchi appointed india's next high commissioner to sri lanka": {
 "date": "2026-12-22",
@@ -4491,6 +5631,12 @@
 "impact": 1,
 "label": "rhetoric",
 "why": "Party fight over Sonia Gandhi's decades-old voter roll entry; no present policy effect."
+},
+"india|5 list of mous/agreements gulf region sl. no. mou/agreement with name of mou/agreement date of signing 1. qatar agreement on reg": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Primary-source list of Gulf agreements; reference material rather than a new development."
 },
 "india|91-day, 182-day and 364-day t-bill auction result: cut-off": {
 "date": "2026-12-23",
@@ -4522,6 +5668,12 @@
 "label": "rhetoric",
 "why": "Delhi's education white paper has some data, but this story covers AAP-BJP accusations."
 },
+"india|aap bets on punjab cm bhagwant mann’s osd in sangrur, drops 5 more mlas": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Routine candidate list for Punjab 2027; the related ED raids were already covered."
+},
 "india|aap drops narinder kaur bharaj, fields mann’s osd rajbir ghuman from sangrur": {
 "date": "2026-12-23",
 "impact": 2,
@@ -4539,6 +5691,12 @@
 "impact": 2,
 "label": "news",
 "why": "Opposition MLAs suspended for one session; routine Delhi Assembly confrontation with limited lasting effect."
+},
+"india|aatmanirbhar bharat: defence ministry inks rs 440 crore contract with bel for two shakti electronic warfare systems for indian navy": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Modest Rs 440 crore naval electronic warfare order; incremental domestic defence procurement."
 },
 "india|after blocking queries for 3 years, govt discloses rs 1,275 cr new parliament cost": {
 "date": "2026-12-22",
@@ -4582,6 +5740,12 @@
 "label": "news",
 "why": "Seat-sharing for the UP election is still unsettled; only signals of a deal so far."
 },
+"india|akhilesh’s uttarakhand ambitions: sp seeks congress alliance, but mulayam’s legacy casts a shadow": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Possible SP-Congress tie-up in Uttarakhand; narrow state-level alliance manoeuvring."
+},
 "india|all-party meet underway ahead of winter session; opposition seeks debate on sir, tribal rights, banking reforms": {
 "date": "2026-12-22",
 "impact": 3,
@@ -4624,6 +5788,12 @@
 "label": "news",
 "why": "Top-level security review on Bangladesh unrest and Pakistan infiltration; no decisions visible from the headline."
 },
+"india|amnesty scheme, 2026 for provident fund trusts extended by six months": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Six-month extension of a narrow EPFO compliance window for exempt provident fund trusts."
+},
 "india|andy burnham is right about not seeking the 'strategic defeat' of russia—here's why": {
 "date": "2026-12-22",
 "impact": 2,
@@ -4654,6 +5824,24 @@
 "label": "news",
 "why": "Long-running consular custody case with Germany; no new resolution indicated."
 },
+"india|balancing act: india must formulate a rational policy for data centre development": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "opinion",
+"why": "Weighs AI ambitions, data sovereignty and climate costs in India's data centre policy."
+},
+"india|bangladesh air force signs g2g agreement with china's catic for procurement of j-10ce fighter aircraft": {
+"date": "2026-12-24",
+"impact": 5,
+"label": "news",
+"why": "$2.3 billion Chinese fighter deal deepens Dhaka-Beijing defence ties and shifts the balance on India's eastern flank."
+},
+"india|bangladesh pm tarique rahman likely to visit india in january 2027: sources": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "A visit by Bangladesh's PM could reset strained ties, though it rests on unnamed sources."
+},
 "india|bank cyber fraud: who bears the loss after an unauthorised transaction? know rbi rules": {
 "date": "2026-12-23",
 "impact": 4,
@@ -4671,6 +5859,12 @@
 "impact": 1,
 "label": "minor",
 "why": "Year-end book recommendations, not a foreign policy development."
+},
+"india|big push for odisha: modi cabinet approves rs 11,220 crore railway projects; check routes, districts and key": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Rs 11,220 crore of rail under hybrid annuity tests private financing for Indian Railways."
 },
 "india|bill summary - cgst (amendment) bill 2026": {
 "date": "2026-12-22",
@@ -4720,11 +5914,29 @@
 "label": "in-depth",
 "why": "Surveys how TMC and AAP defections shifted power in 2026, weakening the opposition."
 },
+"india|bjp launches campaign song for uttar pradesh assembly elections": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "promo",
+"why": "Party campaign song launch; pure election marketing."
+},
 "india|bjp mla ck ramamurthy gets anticipatory bail in bengaluru sexual harassment case": {
 "date": "2026-12-22",
 "impact": 1,
 "label": "minor",
 "why": "Bail order in an individual MLA's case; little wider policy relevance."
+},
+"india|bjp mp baijayant panda introduces bills on ai deepfakes, children’s online safety": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Signals legislative thinking on AI likeness consent and child safety, though private members' bills rarely pass."
+},
+"india|bjp mp purandeswari seeks crop-specific restoration assistance from centre for cyclone-hit ryots in andhra pradesh": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "An MP's regional request on disaster-relief norms; no change made yet."
 },
 "india|bombay hc strikes down law allowing homeopaths to practice allopathy after certificate course": {
 "date": "2026-12-22",
@@ -4738,6 +5950,24 @@
 "label": "opinion",
 "why": "Argues a Bombay High Court verdict limits homeopaths' practice of allopathy, affecting medical regulation."
 },
+"india|book review: on world stage": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "opinion",
+"why": "Review of a diplomat's memoir; background reading with no policy development."
+},
+"india|both houses of parliament adjourned till monday; lok sabha passes three gst amendment bills": {
+"date": "2026-12-24",
+"impact": 5,
+"label": "news",
+"why": "Lok Sabha passage removes GST officers' arrest power and raises prosecution thresholds, materially changing tax enforcement."
+},
+"india|brics summit 2026: stage set at bharat mandapam as pm modi hosts expanded global powerhouse": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "promo",
+"why": "Government amplification of an article on data sovereignty; no new AI policy indicated."
+},
 "india|brics summit reflected india’s strong convening power amid global divisions: jaishankar": {
 "date": "2026-12-23",
 "impact": 2,
@@ -4749,6 +5979,12 @@
 "impact": 2,
 "label": "minor",
 "why": "Standing background brief on Uzbekistan ties; no new development indicated."
+},
+"india|cabinet approves 6-laning of hyderabad-vijayawada section of nh-65 (total length 226.30 km) in the states of telangana & andhra pradesh on bot (toll) mode with ": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Rs 10,287 crore toll-model highway signals continued return of private risk capital to Indian roads."
 },
 "india|cabinet approves capex support scheme to promote critical mineral processing with an outlay of rs.2,814 crore for lithium and nickel processing": {
 "date": "2026-12-22",
@@ -4816,6 +6052,12 @@
 "label": "minor",
 "why": "Annual support price revision for one crop, mainly affecting coconut growers in southern states."
 },
+"india|cabinet approves minimum support prices (msp) for rabi crops for marketing season 2027-28": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Annual rabi support prices affect farm incomes, food inflation and the subsidy bill; a routine yearly decision."
+},
 "india|cabinet approves one multitracking project covering 03 districts across the states of west bengal and jharkhand, increasing the existing network of indian railw": {
 "date": "2026-12-22",
 "impact": 2,
@@ -4840,17 +6082,41 @@
 "label": "news",
 "why": "Sets the wage negotiation framework for central public sector workers, affecting PSU costs."
 },
+"india|can pakistan turn its critical mineral wealth into prosperity?": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Explains why extraction hurdles limit Pakistan's use of critical minerals as diplomatic leverage."
+},
 "india|can't invoke national security act if peaceful protest causes traffic jam: allahabad high court": {
 "date": "2026-12-22",
 "impact": 3,
 "label": "news",
 "why": "Limits use of preventive detention against peaceful protesters, a useful civil liberties precedent."
 },
+"india|canadian fm arrives in india, to hold talks with eam jaishankar": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Canada-India talks matter for repairing ties, but this only reports an arrival."
+},
 "india|canadian pm mark carney arrives in mumbai on first official visit to india; talks with pm modi on march 2": {
 "date": "2026-12-22",
 "impact": 3,
 "label": "news",
 "why": "Continues the India-Canada reset across trade, energy and security; concrete commitments not visible."
+},
+"india|caste after conversion: the debate revived by madras hc ruling on christian job quotas": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Explains a Madras HC ruling on whether caste-based quota eligibility survives conversion, a live constitutional question."
+},
+"india|cci approves acquisition of certain equity shareholding in mahindra last mile mobility limited by lightrock cayman holdings ltd.": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Routine CCI clearance of a minority stake in Mahindra's electric three-wheeler business."
 },
 "india|census 2027 to count all 21 recognised disabilities": {
 "date": "2026-12-23",
@@ -4869,6 +6135,18 @@
 "impact": 2,
 "label": "news",
 "why": "Administrative change widening who can serve as census enumerators."
+},
+"india|centre launches online safety consultations, flags rising threats from deepfakes, digital arrests and revenge porn": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Consultations could lead to new platform obligations on deepfakes and fraud, affecting AI and social media."
+},
+"india|centre receives 13 applications for consent managers to help citizens control use of their personal data": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Early signal of how the data protection law's consent-manager system is being implemented."
 },
 "india|centre summons meta officials, seeks explanation for instagram, facebook takedowns": {
 "date": "2026-12-23",
@@ -4906,6 +6184,12 @@
 "label": "minor",
 "why": "Generic think-tank topic title; no visible new finding or policy decision."
 },
+"india|cm dk shivakumar to consult karnataka obc legislators on caste survey report": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Karnataka's caste survey could reshape reservations, but this is only a consultation step."
+},
 "india|cm kamal yojana": {
 "date": "2026-12-22",
 "impact": 3,
@@ -4918,11 +6202,35 @@
 "label": "news",
 "why": "Odisha's long-pending PESA rules would affect tribal self-governance, but remain a draft."
 },
+"india|cocaine worth rs 100 crore seized in tamil nadu; one held": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Rs 97,060 crore of state-cleared investment is sizeable, though approvals often outrun actual spending."
+},
+"india|company policy above constitution? it minister warns big tech over online safety": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Signals the government's stance on platform compliance as sweeping online safety rules are proposed."
+},
 "india|cong mps demand lifting lakshadweep cargo curbs, priyanka says mps' voices being stifled": {
 "date": "2026-12-22",
 "impact": 3,
 "label": "in-depth",
 "why": "Explains how cargo permit rules affect islanders' supplies and Centre-local governance in Lakshadweep."
+},
+"india|congress calls for apology from modi, shah over sonia gandhi ‘voter roll’ fir": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "rhetoric",
+"why": "Apology demand over the Sonia Gandhi voter-roll FIR; no court development reported."
+},
+"india|congress passes export controls but no ndaa": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Globally important AI chip controls, but a US-China story with no India angle in this section."
 },
 "india|congress seeks bjp govt’s dismissal in chhattisgarh over assembly protest": {
 "date": "2026-12-22",
@@ -4936,17 +6244,35 @@
 "label": "opinion",
 "why": "Partisan account of the ASEAN trade pact, though its renegotiation is a real trade issue."
 },
+"india|congress takes on gujarat’s vibrant summit claims, seeks white paper on two decades of investment mous": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "rhetoric",
+"why": "Opposition demand over Gujarat investment claims; partisan unless a white paper or data follows."
+},
 "india|congress's up wishlist identifies about 70 seats, leaves 20-25 more to samajwadi party's choice: report": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "news",
 "why": "Incremental seat-sharing numbers for the 2027 UP election; no final deal yet."
 },
+"india|congress-led opposition fuels lakshadweep protests as modi govt intervenes to counter the misinformation: all you need to know": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "opinion",
+"why": "Partisan defence of the government on Lakshadweep supplies; seek neutral reporting on the protests."
+},
 "india|congress: yet to decide on offer to discuss sir in lok sabha, ‘tribal unrest’ in rajya sabha": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "news",
 "why": "Congress undecided on a debate over electoral-roll revision; procedural until discussion is agreed."
+},
+"india|congress’s imran masood talks to asaduddin owaisi in lok sabha, ‘alarms’ sp": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Gossip about a Lok Sabha conversation and opposition alliance nerves."
 },
 "india|congress’s show on delimitation gives it an edge": {
 "date": "2026-12-22",
@@ -4984,6 +6310,12 @@
 "label": "news",
 "why": "Adds to emerging court practice on takedowns of AI-generated political content, though an incremental order."
 },
+"india|delimitation and the risk of erasing a political voice": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "opinion",
+"why": "Argues that freezing SC/ST seats to 2011 Census data until after 2051 would entrench under-representation."
+},
 "india|development should not come at the expense of tribals’ rights: kharge": {
 "date": "2026-12-22",
 "impact": 1,
@@ -4996,11 +6328,41 @@
 "label": "minor",
 "why": "Celebrity concert thank-you with no policy content."
 },
+"india|dk shivakumar invites hd kumaraswamy to contest 2028 polls from kanakapura": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Duplicate of the Shivakumar-Kumaraswamy 2028 seat challenge."
+},
+"india|dmk mp p. wilson introduces bill to allow states to opt out of neet, next": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Frames the federalism fight over NEET, though a private member's bill is unlikely to pass."
+},
 "india|dmk, aiadmk mps oppose mekedatu dam, seek centre's intervention; bjd flags declining funds to odisha": {
 "date": "2026-12-23",
 "impact": 2,
 "label": "news",
 "why": "Familiar Cauvery water and state-funding grievances raised in Parliament, with no decision."
+},
+"india|doral and capitalism’s polycrisis": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "opinion",
+"why": "Ideological critique of the Doral G20; offers a dissenting view but little India-specific substance."
+},
+"india|drought-hit households in 5 states to get 175 days of work under viksit bharat–g ram g": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Early test of the new rural jobs law's drought provision, adding 50 days across five states."
+},
+"india|drug suppliers face tough action as anti-doping amendment bill passed in rajya sabha": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Criminalises organised doping supply, but the Rajya Sabha passage was already covered."
 },
 "india|eam jaishankar briefs lok sabha on pm modi’s four-nation visit, highlights three trade agreements and strategic partnerships": {
 "date": "2026-12-22",
@@ -5026,6 +6388,12 @@
 "label": "minor",
 "why": "Alumni reunion fundraising feature with no policy or legal substance."
 },
+"india|explained | honda activa and tvs jupiter corner half of india's scooter market. should motorcycles be worried?": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Scooter market share has no bearing on policy, macro or AI interests."
+},
 "india|explained | illegal liquor killed over 10,000 people in a decade. why can’t india end the hooch menace?": {
 "date": "2026-12-22",
 "impact": 3,
@@ -5050,6 +6418,18 @@
 "label": "in-depth",
 "why": "US Congress and Epstein files story with no India angle; misplaced in this section."
 },
+"india|explained | trump wants white-collar jobs back in the us. what does it mean for india’s 23.6 lakh gcc workers?": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "US push against offshoring could hit 23.6 lakh GCC jobs, a core India-US economic link."
+},
+"india|explained | us sanctions two indian firms over iranian oil trade. how can washington punish businesses in india?": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Explains how US secondary sanctions reach Indian firms trading Iranian oil, linking geopolitics and energy."
+},
 "india|explained | who decides where modi, trump and xi stand in the g20 family photo?": {
 "date": "2026-12-22",
 "impact": 1,
@@ -5068,6 +6448,30 @@
 "label": "rhetoric",
 "why": "Dispute over Rahul Gandhi's blocked mine-blast visit is mostly political sparring."
 },
+"india|farmers injured, detained during chandigarh march over msp, us trade deal and mgnrega": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Farmer unrest shows domestic resistance to the US trade deal and rural employment policy."
+},
+"india|farooq moves hc against lg’s 5 mla nominations": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Court test of whether an unelected LG can nominate MLAs and alter J&K's assembly arithmetic."
+},
+"india|finding a path for long-pending municipal reforms": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Think-tank analysis of stalled municipal reform, a structural constraint on Indian cities' finances and governance."
+},
+"india|fm nirmala sitharaman introduces banking reforms bill in lok sabha; proposes raising fdi limit in psu banks to 49%": {
+"date": "2026-12-24",
+"impact": 5,
+"label": "news",
+"why": "Raising PSU bank foreign ownership from 20% to 49% would be a landmark banking reform."
+},
 "india|fm sitharaman tables three gst amendment bills in lok sabha to simplify tax compliance": {
 "date": "2026-12-22",
 "impact": 4,
@@ -5079,6 +6483,12 @@
 "impact": 4,
 "label": "news",
 "why": "₹1.1 lakh crore extra cash outgo bears directly on the fiscal deficit, borrowing and rupee outlook."
+},
+"india|foip at ten": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Think-tank look at ten years of the Free and Open Indo-Pacific framework that shapes India's partnerships."
 },
 "india|foreigners in india can no longer join protests against the state. what new rules say": {
 "date": "2026-12-22",
@@ -5109,6 +6519,12 @@
 "impact": 2,
 "label": "in-depth",
 "why": "Archival look at 1970s science policy; historical interest, no current decision."
+},
+"india|from aerial data to faster decisions: drone intelligence for india’s infrastructure -": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Primary-source government think-tank piece on using drone data in infrastructure decisions."
 },
 "india|from fragile five to top five, jaishankar says world is now betting on india": {
 "date": "2026-12-22",
@@ -5182,6 +6598,12 @@
 "label": "news",
 "why": "Five-year official data shows rising GST evasion cases, with major firms named."
 },
+"india|gst officers could lose arrest powers as fm sitharaman moves three tax bills, banking reforms in lok sabha": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Pre-passage report on the GST and banking bills, superseded by later Lok Sabha coverage."
+},
 "india|h-1b hirings may cost us firms rs 50 lakh: why indian professionals and it firms could be hit": {
 "date": "2026-12-23",
 "impact": 2,
@@ -5199,6 +6621,12 @@
 "impact": 2,
 "label": "minor",
 "why": "Profile of a former UP police chief entering politics; narrow electoral interest."
+},
+"india|high court stays punjab govt’s two key cash schemes for women ahead of assembly elections": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Court halts pre-election cash transfers, testing legal limits on welfare schemes and state finances before Punjab votes."
 },
 "india|house panel asks mea to set up formal inter-ministerial mechanism on technology diplomacy": {
 "date": "2026-12-22",
@@ -5218,6 +6646,12 @@
 "label": "news",
 "why": "Maharashtra opposition alliance is fraying; state-level party manoeuvring so far."
 },
+"india|how closely will president dissanayake tie sri lanka’s economy to india’s?": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Examines whether a January Republic Day visit could yield a consequential India-Sri Lanka trade agreement."
+},
 "india|how delimitation handed jammu to the bjp in 2024": {
 "date": "2026-12-23",
 "impact": 4,
@@ -5236,11 +6670,23 @@
 "label": "news",
 "why": "Dispute over one MP's recorded vote; matters mainly if a probe finds irregularities."
 },
+"india|ibm gives december 31 deadline to h-1b workers: relocate to india or leave job; why indian techies are worried": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Directly relevant to H-1B workers, but rehashes IBM's already reported December 31 deadline."
+},
 "india|iit bombay, iisc lead niti aayog’s research commercialisation assessment; industry funding remains low": {
 "date": "2026-12-23",
 "impact": 3,
 "label": "in-depth",
 "why": "Shows research licensing income concentrated in two IITs, exposing weak commercialisation elsewhere."
+},
+"india|implementation of the disaster management (amendment) act, 2025": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Implementation update on a 2025 law; no new decision evident from the headline."
 },
 "india|in photos: indian diaspora welcomes pm modi as he arrives in miami for g20 summit": {
 "date": "2026-12-22",
@@ -5253,6 +6699,12 @@
 "impact": 1,
 "label": "minor",
 "why": "Generic ministry listing page, not a news development."
+},
+"india|india and azerbaijan explore ways to strengthen cultural and bilateral cooperation": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Exploratory cultural talks with Azerbaijan, notable only given its closeness to Pakistan."
 },
 "india|india and egypt exchange hydrography agreement, agree to expand defence co-production and military exercises": {
 "date": "2026-12-22",
@@ -5290,6 +6742,12 @@
 "impact": 2,
 "label": "news",
 "why": "Generic bilateral talks following the recent security meeting, with no concrete outcome indicated."
+},
+"india|india and south africa explore defence cooperation in military logistics, hadr operations": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Exploratory logistics and disaster-relief talks with South Africa; no agreement indicated."
 },
 "india|india and switzerland push bilateral investment treaty under tepa": {
 "date": "2026-12-22",
@@ -5333,6 +6791,36 @@
 "label": "news",
 "why": "MEA positions on Reko Diq allegations and a US threat to Cuba; statements, not decisions."
 },
+"india|india's g20 presidency unique, confident of joint statement: s jaishankar": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Appears to be an old item from India's 2023 G20 presidency, with no current value."
+},
+"india|india, belgium deepen strategic partnership; agree to boost defence, trade, technology and clean energy ties": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Possible strategic partnership extends India's Central Asia reach; specific commitments are not visible."
+},
+"india|india, bhutan review bilateral cooperation; launch key development and energy projects during eam jaishankar’s visit": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Energy and development projects reinforce India's position in Bhutan, a strategically sensitive neighbour."
+},
+"india|india, israel sign 16 mous; pm modi and pm netanyahu announce special strategic partnership": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Substantial partnership upgrade, but the 16 MoUs appear to be previously covered news."
+},
+"india|india, japan working to improve mobility of skilled indian workers: jaishankar": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Japan could become an alternative destination for skilled Indian workers as US routes tighten."
+},
 "india|india-israel announces special strategic partnership for peace, innovation and prosperity": {
 "date": "2026-12-22",
 "impact": 3,
@@ -5351,11 +6839,29 @@
 "label": "opinion",
 "why": "Presses unanswered questions on farm imports, $500 billion purchases and economic-security assurances in the US deal."
 },
+"india|indian navy to get two indigenous shakti electronic warfare systems as defence ministry signs rs 440 crore deal with bel": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Modest-sized but concrete indigenous naval electronic warfare order; routine defence procurement."
+},
 "india|india’s judiciary needs to look more like the society it serves": {
 "date": "2026-12-22",
 "impact": 3,
 "label": "opinion",
 "why": "Argues for judicial diversity, a live question in debates over how judges are appointed."
+},
+"india|it ministry publishes ‘online safety’ consultation paper mooting vpn registration, whatsapp interoperability": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "VPN registration and WhatsApp interoperability proposals could reshape privacy and messaging competition in India."
+},
+"india|it ministry puts out ai regulation consultation paper": {
+"date": "2026-12-24",
+"impact": 5,
+"label": "news",
+"why": "Opens India's formal consultation on LLM risks, which could shape rules for the reader's own field."
 },
 "india|jaishankar briefs lok sabha on modi’s four-nation tour, 10 g20 proposals in florida, and eu talks": {
 "date": "2026-12-22",
@@ -5388,6 +6894,12 @@
 "impact": 3,
 "label": "news",
 "why": "High-level Philippines contact matters for defence ties and South China Sea balance; outcomes unclear."
+},
+"india|japan’s strategic recalibration: implications for the indo-pacific and india": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Think-tank analysis of Japan's strategic shift and its consequences for India's Indo-Pacific position."
 },
 "india|jd(u) for review, rjd calls it failure: is bihar's decade-old prohibition law set to go?": {
 "date": "2026-12-22",
@@ -5424,6 +6936,12 @@
 "impact": 2,
 "label": "in-depth",
 "why": "Explains the federalism question behind state flags, but the Bill's passage was already covered."
+},
+"india|karnataka chief minister d.k. shivakumar dares h.d. kumaraswamy to announce the assembly seat he will contest from in 2028": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Taunts over seats for a 2028 election; no policy consequence."
 },
 "india|keralam govt approves new liquor policy advocating 'responsible drinking'": {
 "date": "2026-12-22",
@@ -5485,6 +7003,12 @@
 "label": "opinion",
 "why": "Brief editorial on India's growth and inflation vulnerability; little new, and not foreign relations."
 },
+"india|modi and rahul gandhi clash over opposition cross-voters and delimitation bill tensions": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "rhetoric",
+"why": "Leaders sparring over cross-voting and delimitation; the clash itself changes nothing."
+},
 "india|modi on the banner, charan singh in the heart: noorpur readies for pm’s visit": {
 "date": "2026-12-22",
 "impact": 2,
@@ -5508,6 +7032,12 @@
 "impact": 1,
 "label": "opinion",
 "why": "Partisan commentary on a lighthearted G20 moment, with no policy substance."
+},
+"india|mohammed shami keeps suspense on political debut: 'will decide when the time comes'": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Speculation about a cricketer entering politics; nothing decided."
 },
 "india|more research funding not enough to commercialise innovation in india: niti aayog report": {
 "date": "2026-12-23",
@@ -5539,11 +7069,23 @@
 "label": "minor",
 "why": "Nepalese resettlement decision with no India policy angle; misplaced in this section."
 },
+"india|new gst bill shifts tax liability to e-commerce platforms for notified services": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Shifts GST liability onto platforms for notified services, changing compliance and pricing for India's gig economy."
+},
 "india|new parliament building cost rs 1,275 crore against original estimate of rs 971 crore: govt": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "news",
 "why": "Discloses a roughly 31% cost overrun on a finished project; little forward policy consequence."
+},
+"india|new rbi rules: get rs 100 daily for delayed digital payment reversals": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Binding RBI directions make payment providers pay Rs 100 daily for late reversals across UPI, IMPS and ATMs."
 },
 "india|nirmala sitharaman’s foreign policy detour in the delimitation debate": {
 "date": "2026-12-22",
@@ -5611,6 +7153,12 @@
 "label": "opinion",
 "why": "Explains how Pakistan's strategic depth policy collapsed, giving context to the current Afghan strikes."
 },
+"india|parliament question: research development and innovation (rdi) scheme": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Parliamentary reply on the RDI fund; likely a status update rather than a new decision."
+},
 "india|parliament session: 5 signs of new political equations after delimitation bill": {
 "date": "2026-12-22",
 "impact": 2,
@@ -5635,11 +7183,47 @@
 "label": "promo",
 "why": "University partnership publicity, unrelated to foreign relations or summits."
 },
+"india|pib issues advertisements to empanelled newspapers and publications in accordance with print media advertisement policy, 2020": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Administrative note on government print advertising under an existing 2020 policy."
+},
+"india|pm modi arrives in miami for g20 summit, set to hold bilateral meetings with world leaders": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Arrival notice overtaken by later reporting on what India proposed at the Miami G20."
+},
+"india|pm modi arrives in philippines to attend two key regional summits": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Arrival notice for regional summits; outcomes matter, and none are given."
+},
+"india|pm modi calls for brics solutions to benefit global south, stresses resilience, innovation and sustainability": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "rhetoric",
+"why": "General BRICS summit messaging; headline shows no decision on payments, trade or institutions."
+},
+"india|pm modi calls for stronger india-asean cooperation at 23rd summit in manila": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "rhetoric",
+"why": "Summit call for closer ASEAN cooperation; no trade-pact revision or agreement visible."
+},
 "india|pm modi calls nari samman karyakram in varanasi 'memorable', hails spirit of kashi, strength of nari shakti": {
 "date": "2026-12-23",
 "impact": 1,
 "label": "promo",
 "why": "Event praise from a Varanasi rally; the scheme launch gets no substantive detail."
+},
+"india|pm modi hails cabinet's approval of railway projects in odisha, highways expansion in andhra pradesh, telangana": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Cabinet cleared rail and highway projects across three states, including Hyderabad-Vijayawada six-laning."
 },
 "india|pm modi highlights india’s readiness to host brics 2026 summit": {
 "date": "2026-12-22",
@@ -5659,6 +7243,18 @@
 "label": "news",
 "why": "Leader-level review of Dutch ties, relevant to trade and technology, but no outcomes visible."
 },
+"india|pm modi in hapur, amit shah in ayodhya: the symbolism and math behind bjp's poll push in western up, awadh": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "opinion",
+"why": "Campaign punditry on BJP's Uttar Pradesh regional strategy; no policy content."
+},
+"india|pm modi launches cm kamal yojana in varanasi, says scheme to benefit 3 crore women": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Large cash transfer to 3 crore women before UP polls; fiscally notable, though already previewed."
+},
 "india|pm modi meets belgium's king philippe, highlights strategic partnership as bilateral trade reaches $13 bn": {
 "date": "2026-12-22",
 "impact": 2,
@@ -5677,17 +7273,35 @@
 "label": "news",
 "why": "Restates India's human-centric AI pitch; no binding rule or commitment visible."
 },
+"india|pm modi participates in 26th sco summit in bishkek": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Attendance report on the SCO summit; no outcomes or bilateral results visible."
+},
 "india|pm modi pitched 10 initiatives at miami g20 summit: s jaishankar": {
 "date": "2026-12-22",
 "impact": 3,
 "label": "news",
 "why": "Indicates India's G20 agenda in Miami; adoption of the ten initiatives is unclear."
 },
+"india|pm modi to inaugurate first sco civilisational dialogue forum in new delhi on november 20": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Notice for a cultural SCO forum whose November date has already passed."
+},
 "india|pm modi to inaugurate global ai impact summit at bharat mandapam": {
 "date": "2026-12-23",
 "impact": 2,
 "label": "minor",
 "why": "Inauguration notice for an AI summit held earlier this year; appears stale."
+},
+"india|pm modi to launch multiple welfare initiatives during varanasi visit: cm yogi": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Pre-election welfare launch schedule, already covered and unrelated to foreign relations."
 },
 "india|pm modi to visit philippines on november 16-17, attend asean-india and east asia summits": {
 "date": "2026-12-22",
@@ -5707,6 +7321,12 @@
 "label": "promo",
 "why": "Government promotion of a minister's India-EU FTA article; advocacy rather than independent analysis."
 },
+"india|pm shares an article highlighting india’s digital governance journey and citizen-centric reforms": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "promo",
+"why": "PM sharing a favourable article on digital governance; no new policy."
+},
 "india|pm to visit varanasi on 22 december": {
 "date": "2026-12-23",
 "impact": 1,
@@ -5718,6 +7338,12 @@
 "impact": 3,
 "label": "opinion",
 "why": "Highlights regulatory deadlock on GM crops, with consequences for farm productivity and seed choice."
+},
+"india|pollution may force parliament’s winter sessions out of delhi: congress mp ajay maken": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Parliamentary remarks on Delhi pollution and drought aid, without any decision."
 },
 "india|post trade deals, pm modi says half of world’s markets have opened up for indian farmers, industry": {
 "date": "2026-12-22",
@@ -5742,6 +7368,18 @@
 "impact": 1,
 "label": "rhetoric",
 "why": "Campaign chargesheet and name-calling ahead of Punjab polls; no policy proposal."
+},
+"india|q no. †797 visit of french foreign minister": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Parliamentary reply on a French ministerial visit; routine record with no visible new outcome."
+},
+"india|quad is a ‘trusted partnership’ delivering solutions: pm modi": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "rhetoric",
+"why": "Generic praise of the Quad; no new commitment or summit outcome visible."
 },
 "india|quad security cooperation": {
 "date": "2026-12-23",
@@ -5803,11 +7441,23 @@
 "label": "news",
 "why": "Extends Delhi's encroachment protection framework to 2030, affecting residents of unauthorised settlements."
 },
+"india|rajya sabha takes up private bill for 45-day paid elderly care leave": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Private members' bills almost never pass; it mainly signals emerging debate on elderly care."
+},
 "india|rbi brings risk, audit and compliance under one regulation": {
 "date": "2026-12-22",
 "impact": 4,
 "label": "news",
 "why": "RBI consolidating risk, audit and compliance rules reshapes governance obligations for regulated lenders."
+},
+"india|rbi grade a apply online 2026 last date today, submit application for 40 posts": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Recruitment deadline notice for RBI jobs; no regulatory or policy content."
 },
 "india|rbi issues amendment directions harmonising and consolidating control functions": {
 "date": "2026-12-22",
@@ -5911,6 +7561,18 @@
 "label": "opinion",
 "why": "Topic matters for federal balance, but the bare headline shows no specific development or argument."
 },
+"india|strait of hormuz tensions escalate as iran seizes ships, us maintains pressure amid fragile diplomacy": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Hormuz ship seizures threaten India's oil supply, but the undated headline makes currency unclear."
+},
+"india|strengthening transparency and accountability through the new trp policy": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Government summary of the new TV ratings policy; relevant to ad measurement but likely descriptive."
+},
 "india|suo-moto statement by eam dr s. jaishankar in lok sabha on the visit of pm to the czech republic, canada, the united states and belgium (december 21, 2026)": {
 "date": "2026-12-22",
 "impact": 4,
@@ -5928,6 +7590,18 @@
 "impact": 3,
 "label": "news",
 "why": "Sri Lanka trade and investment treaty talks could deepen neighbourhood integration, but remain under negotiation."
+},
+"india|tensions rise between congress and samajwadi party over delimitation bill and fire safety in up ncr": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Opposition alliance friction bundled with local fire safety; no policy outcome."
+},
+"india|testing public policy before rollout through ai-powered simulation -": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "NITI Aayog on AI simulation for testing policy before rollout; intersects the reader's AI and governance interests."
 },
 "india|the central goods and services tax (amendment) bill, 2026": {
 "date": "2026-12-22",
@@ -5995,6 +7669,12 @@
 "label": "minor",
 "why": "A site homepage title, not an actual story."
 },
+"india|trade ambitions call for policy predictability": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "opinion",
+"why": "Argues unpredictable policy undercuts India's trade goals, relevant to ongoing deal-making."
+},
 "india|trade deals give india access to markets it has long wanted—making the most of them is a job for policy at home": {
 "date": "2026-12-22",
 "impact": 3,
@@ -6030,6 +7710,24 @@
 "impact": 1,
 "label": "rhetoric",
 "why": "Controversy over a personal remark; no policy consequence."
+},
+"india|trump moves to curb us job offshoring: what it means for india's gcc boom": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Covers Trump's move to curb offshoring and the exposure of India's GCC sector."
+},
+"india|trump says a new us bill on ai chips could spark ‘large-scale’ trade war with china. here’s why": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Explains chip bill trade-war risk, but it is US-China news misplaced in an India policy section."
+},
+"india|un appoints catherine pollard as interim secretary-general": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Globally major UN leadership deadlock, but it has no India angle and is misplaced in this section."
 },
 "india|up 2027 battle: bjp begins seat-sharing talks with allies | anupriya patel meets bhupendra yadav": {
 "date": "2026-12-22",
@@ -6067,6 +7765,12 @@
 "label": "minor",
 "why": "A 2022 ministerial visit notice, long out of date."
 },
+"india|waves constitution copy, but disrespects allies: pm modi swipe at rahul gandhi": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Another Modi swipe at Rahul Gandhi in the same allies row."
+},
 "india|we did not choose between partners: jaishankar maps g20 push, security pacts and zelenskyy talks": {
 "date": "2026-12-22",
 "impact": 3,
@@ -6103,6 +7807,12 @@
 "label": "in-depth",
 "why": "Government ceding an arrest power it defended in Supreme Court could matter for civil liberties."
 },
+"india|women farmers remain invisible in india's digital agriculture push, finds report": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Report flags gender gaps in digital agriculture systems that shape who gets state support."
+},
 "india|world witnessed india’s remarkable ai capabilities at ai impact summit: pm modi in ‘mann ki baat’": {
 "date": "2026-12-23",
 "impact": 1,
@@ -6114,6 +7824,12 @@
 "impact": 1,
 "label": "minor",
 "why": "A website search-results page, not a story."
+},
+"india|‘ask akhilesh, priyanka or rajeev rai’: why is ram gopal yadav absent from sp–congress up seat talks?": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "Insider chatter on who handles SP-Congress seat talks; no agreement reported."
 },
 "india|‘came with posters to put on a show’: bjp mp ravi kishan attacks opposition over adivasi protest": {
 "date": "2026-12-22",
@@ -6127,6 +7843,12 @@
 "label": "news",
 "why": "Minister defends the Canada, US and EU trade deals in Parliament; the agreements themselves matter more."
 },
+"india|‘israel, its people look forward to welcoming you’: president herzog on pm modi’s state visit": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Ceremonial welcome message ahead of a visit that has already been covered."
+},
 "india|‘stop pointing fingers': india junks pakistan claim on reko diq mine attack, tells it to introspect": {
 "date": "2026-12-22",
 "impact": 3,
@@ -6138,6 +7860,12 @@
 "impact": 1,
 "label": "minor",
 "why": "Reports flattering press coverage of a visit, not any outcome."
+},
+"india|‘who are you to call me a traitor?’ chandrashekhar azad slams rahul gandhi, denies voting for delimitation": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "rhetoric",
+"why": "Mostly a personal spat, though it touches on disputed delimitation bill votes."
 },
 "india|‘women are no longer just voters’: shamika ravi, pm modi’s economic adviser, on welfare and india’s changing politics": {
 "date": "2026-12-22",
@@ -6151,17 +7879,17 @@
 "label": "rhetoric",
 "why": "Political anecdote from a hospital inauguration, without any new health policy."
 },
+"india|“pm modi’s presence at bharat innovates is symbol of depth of bilateral relationship: mea on pm modi’s visit to france": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "rhetoric",
+"why": "Ministry praise for France ties around an innovation event; no concrete deal shown."
+},
 "insights | dol final rule significantly raises prevailing wage levels for h-1b, h-1b1, e-3, and perm filings, effective february 9, 2027": {
 "date": "2026-12-22",
 "impact": 5,
 "label": "in-depth",
 "why": "Final rule raises H-1B and PERM wage floors from February 9, 2027, reshaping hiring of Indian workers."
-},
-"latest fd rates after rbi rate hike: earn up to 8.25% interest | public, private banks, sfb fixed deposit rates compared": {
-"date": "2026-12-19",
-"impact": 1,
-"label": "minor",
-"why": "Comparison table of fixed deposit rates."
 },
 "mc tech3 | ai’s year-end funding frenzy; jungle lines up $100 million for india deeptech bets; and more": {
 "date": "2026-12-22",
@@ -6181,29 +7909,17 @@
 "label": "news",
 "why": "General session curtain-raiser; lists flashpoints without detailing legislation."
 },
-"pdf | czech producer prices firm, but oil outlook points to lower inflation": {
-"date": "2026-12-19",
+"politics|'people are scared': somali communities in u.s. condemn trump's refugee deportation push": {
+"date": "2026-12-24",
 "impact": 2,
-"label": "minor",
-"why": "Czech producer price data."
-},
-"pdf | polish core inflation holds near 3% as energy shock fails to spread": {
-"date": "2026-12-19",
-"impact": 2,
-"label": "in-depth",
-"why": "Polish core inflation steady; regional, limited global relevance."
-},
-"pdf | riksbank can still look through inflation undershoots": {
-"date": "2026-12-19",
-"impact": 2,
-"label": "in-depth",
-"why": "Swedish rate outlook; narrow central bank note."
-},
-"pm modi holds delegation-level talks with his belgian counterpart bart de wever; says, this visit is going to give strong impetus to india | akashvani news": {
-"date": "2026-12-19",
-"impact": 3,
 "label": "news",
-"why": "Delegation-level talks with Belgium's prime minister following the EU FTA."
+"why": "Court delays Somali refugee deportations; already covered, and implementation is only paused."
+},
+"politics|'these attacks must end': india condemns strike as 2 indian seafarers go missing after ship attacked in gulf of oman": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Tankers hit near Hormuz threaten oil flows and shipping insurance despite easing supply expectations."
 },
 "politics|'this is completely unprecedented': legal expert weighs in on rubio's directive about somali refugees": {
 "date": "2026-12-23",
@@ -6211,11 +7927,29 @@
 "label": "news",
 "why": "Temporary court block shields over 4,400 Somali refugees, testing executive power to undo refugee admissions."
 },
+"politics|'trump expected the g20 summit to confirm his power. but his decline has come.'": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "opinion",
+"why": "Columnist argues midterm losses and Epstein votes have weakened Trump's standing abroad after the G20."
+},
+"politics|'unique opportunity' — europe wants christmas ceasefire in ukraine to last beyond holidays": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Five European leaders and EU institutions jointly push to extend the truce, adding diplomatic pressure."
+},
 "politics|'we will do it': israel pm gadi eisenkot lands in us for first face-to-face meeting with trump": {
 "date": "2026-12-22",
 "impact": 4,
 "label": "news",
 "why": "First Trump meeting with Israel's new leader sets direction on Iran, Gaza and US military aid."
+},
+"politics|'we wish it could last longer' - ukrainians enjoy calm during ceasefire": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Human-interest view of the truce; little new on diplomacy or its durability."
 },
 "politics|'wounded animal': what israel pm eisenkot said about iran after trump meeting": {
 "date": "2026-12-23",
@@ -6228,6 +7962,12 @@
 "impact": 1,
 "label": "rhetoric",
 "why": "Homan's tough talk on enforcement, with no specific decision visible."
+},
+"politics|11,000 indians facing deportation proceedings in canada": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Concerns Canadian removals, not US policy, so it falls outside this section despite affecting many Indians."
 },
 "politics|119th congress immigration bills expire: haiti tps, dream act restart": {
 "date": "2026-12-22",
@@ -6271,6 +8011,12 @@
 "label": "minor",
 "why": "Isolated deportation flight incident with no evident policy consequence."
 },
+"politics|48-hour lockdown, a flight ticket, arrest warning: sheikh hasina's possible return puts bangladesh on edge": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Explains how Hasina's planned return under a death sentence could destabilise Bangladesh and regional ties."
+},
 "politics|a conversation with cameron stanley on ai and the next generation of war": {
 "date": "2026-12-22",
 "impact": 3,
@@ -6282,6 +8028,12 @@
 "impact": 2,
 "label": "minor",
 "why": "Holiday newsletter roundup; the AI task force finding on existing laws is the useful nugget."
+},
+"politics|a maryland nurse lived in america for nearly 30 years before ice deported her to ghana; she ended up in s": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Individual deportation story illustrating enforcement reach, without a policy change."
 },
 "politics|a rising tide for nuclear power at sea?": {
 "date": "2026-12-22",
@@ -6313,11 +8065,29 @@
 "label": "opinion",
 "why": "Considers whether Eisenkot's narrower goals could reshape US-Israeli strategy in the region."
 },
+"politics|after the prva iskra explosion, the west should confront russia": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "opinion",
+"why": "CSIS argues for a firmer Western response to Russia after an explosion; relevant to European escalation risk."
+},
 "politics|ai and immigration": {
 "date": "2026-12-22",
 "impact": 3,
 "label": "opinion",
 "why": "Heritage's view on AI and immigration may hint at conservative thinking on skilled-worker visas."
+},
+"politics|all i want for christmas is fungible counter drone systems": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "opinion",
+"why": "Holiday-themed take on the cost mismatch in US counter-drone defence; narrow military procurement point."
+},
+"politics|americans oppose the tactics ice is using to enforce immigration laws by 2:1 margin: poll": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Poll shows 2:1 opposition to ICE tactics; a political signal, not a policy change."
 },
 "politics|an hourslong russian barrage on the eve of a christmas ceasefire kills 17 in ukraine": {
 "date": "2026-12-23",
@@ -6343,6 +8113,12 @@
 "label": "minor",
 "why": "Single map of one Donetsk front sector; the full ISW assessment is more useful."
 },
+"politics|at mar-a-lago meeting, eisenkot must decide between ‘honeymoon’ with dems, reigniting war with iran, expert says": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "opinion",
+"why": "Expert speculation before the Mar-a-Lago meeting on Eisenkot's choice over Iran; headline only."
+},
 "politics|at year’s end, how much ukrainian endurance is left?": {
 "date": "2026-12-22",
 "impact": 3,
@@ -6361,6 +8137,12 @@
 "label": "minor",
 "why": "Individual visa form question; no policy relevance."
 },
+"politics|best of the best: ice officers save driver suffering medical emergency behind the wheel in mississippi": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "promo",
+"why": "Agency publicity about a roadside rescue; no policy content."
+},
 "politics|border patrol agent charged with murder of alex pretti": {
 "date": "2026-12-23",
 "impact": 4,
@@ -6373,11 +8155,23 @@
 "label": "news",
 "why": "Brent down 3% to about $91 shows how directly Iran war risk is driving oil prices."
 },
+"politics|brent moss detained: tulsa player held by ice as visa overstay": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Single athlete's detention case; little bearing on wider visa policy."
+},
 "politics|by uscis order, this group of permanent residents cannot renew their green card with form i-90 and risks losing status": {
 "date": "2026-12-23",
 "impact": 2,
 "label": "minor",
 "why": "Likely repackages existing Form I-90 limits for some residents under an alarming headline."
+},
+"politics|callum oakes deported: what happens to his green card case now": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "One individual's deportation and green card case; limited wider policy significance."
 },
 "politics|can an h-1b employee keep working after 240 days?": {
 "date": "2026-12-23",
@@ -6396,6 +8190,12 @@
 "impact": 3,
 "label": "news",
 "why": "Damage to the Red Cross's Kyiv headquarters raises humanitarian-law concerns within a wider Russian barrage."
+},
+"politics|canada: new immigration pilots for rural and francophone minority communities forthcoming": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Canadian regional immigration pilots; not US policy, so outside this section's focus."
 },
 "politics|canberra citynews: student, skilled worker arrivals tumble after visa cuts": {
 "date": "2026-12-23",
@@ -6481,17 +8281,71 @@
 "label": "in-depth",
 "why": "Examines claims that China has closed the AI gap, linking chips to geopolitical power."
 },
+"politics|china’s export curbs on mini jet engines punish ukraine’s war effort": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Under-covered supply-chain lever: Chinese mini jet engine curbs are hurting Ukraine's war effort."
+},
 "politics|chips, cables and drones: how taiwan can help europe reduce its reliance on china": {
 "date": "2026-12-22",
 "impact": 3,
 "label": "in-depth",
 "why": "Explores Taiwan-Europe cooperation on chips, cables and drones as a hedge against China dependence."
 },
+"politics|christmas ceasefire begins; zelensky seeks extension": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Live-blog record of the truce's first day: no missile attacks reported, but shelling and drone drops alleged."
+},
+"politics|civil rights groups condemn unlawful directive to target somalis’ immigration enforcement & deportation": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Advocacy group condemnation statement; no new legal or policy decision indicated."
+},
+"politics|comer wishes trump had focused on cuba before iran": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "rhetoric",
+"why": "Comer's remark is political positioning; the Pentagon's Cuba deliberations are the part to watch."
+},
+"politics|comments - the space x statement on ukraine": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "opinion",
+"why": "Strategic-studies scholar's take on SpaceX's Starlink statement, about private control of wartime infrastructure; headline only."
+},
+"politics|congress passes export controls but no ndaa": {
+"date": "2026-12-24",
+"impact": 5,
+"label": "news",
+"why": "Congress passing AI chip export controls reshapes global compute supply; the defence authorization bill remains unfinished."
+},
 "politics|congressman shri thanedar defends h-1b program, calls for green card reform": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "rhetoric",
 "why": "One congressman's supportive statement; no bill movement or policy change evident."
+},
+"politics|constitutional quirk could allow trump to block export control bill without veto": {
+"date": "2026-12-24",
+"impact": 5,
+"label": "news",
+"why": "Turns AI chip export controls into statute, shaping global compute access and Nvidia's China business."
+},
+"politics|could temporary ceasefires lead to lasting peace in ukraine?": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Weighs whether short pauses can become a durable settlement, the key question after the Christmas truce."
+},
+"politics|crude oil dips amid easing supply concerns, u.s. inventory increase": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Wall Street banks see cheaper oil in 2027 as Middle East exports return, affecting inflation and rates."
 },
 "politics|crude oil futures rise on fresh buying, supply concerns": {
 "date": "2026-12-22",
@@ -6541,6 +8395,12 @@
 "label": "in-depth",
 "why": "Sets out the three separate holiday pauses, useful for judging whether the truce holds."
 },
+"politics|december 2026 visa bulletin - latest update": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Monthly cutoff dates determine Indian green card queues, though December's bulletin is already weeks old."
+},
 "politics|democrats are calling hegseth and other pentagon officials to testify about the iran war": {
 "date": "2026-12-22",
 "impact": 3,
@@ -6577,6 +8437,12 @@
 "label": "news",
 "why": "Proposed fee increase would raise the cost of citizenship for green card holders."
 },
+"politics|dhs proposes ending deference for h-1b visa extensions": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Ending deference would reopen settled H-1B approvals at each extension, raising denial risk for Indian workers."
+},
 "politics|dhs secretary mullin sets self-deportation deadline for somali refugees": {
 "date": "2026-12-22",
 "impact": 4,
@@ -6606,6 +8472,12 @@
 "impact": 3,
 "label": "news",
 "why": "Indian parliamentary panel urges treating H-1B separately from immigration, potentially shaping New Delhi's approach to Washington."
+},
+"politics|dow jumps 325 points, reclaims 50,000 level for first time in two weeks as us-china trade truce extension accelerates buying": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Headline-only explainer bundling the trade truce with Japan's India investment; the primary truce report is better."
 },
 "politics|drone strike in iraq kills kataib hezbollah commander, 3 iranians": {
 "date": "2026-12-22",
@@ -6721,6 +8593,12 @@
 "label": "minor",
 "why": "Individual fraud indictment; a cautionary case without wider policy effect."
 },
+"politics|faq - murthy law firm | u.s immigration law": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "minor",
+"why": "A law firm's news index page, with no specific development to read."
+},
 "politics|federal judge blocks deportation of massachusetts lottery winner ariel velasquez-morales while he challenges ice detention": {
 "date": "2026-12-22",
 "impact": 2,
@@ -6756,6 +8634,12 @@
 "impact": 1,
 "label": "minor",
 "why": "Five local arrests; no broader immigration policy significance."
+},
+"politics|form 1040 citizenship question: irs calls filers’ fears unfounded": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Tax form citizenship checkbox is in litigation; immigrant filers should watch how data confidentiality holds."
 },
 "politics|fragomen immigration firm | immigration advisors for businesses & individuals worldwide": {
 "date": "2026-12-22",
@@ -6806,6 +8690,12 @@
 "label": "news",
 "why": "Unlawful-presence guidance matters for green card applicants, but this repeats earlier coverage."
 },
+"politics|green card applicants risk 10-year ban: what new us guidance says": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Green card applicants travelling on advance parole could reportedly face 10-year bars; critical for backlogged Indians."
+},
 "politics|green card for foreign students? us bill seeks to protect opt programme": {
 "date": "2026-12-22",
 "impact": 3,
@@ -6817,6 +8707,12 @@
 "impact": 2,
 "label": "news",
 "why": "Travel ban's green card effects on 39 countries; headline shows no clear new development."
+},
+"politics|greene floats theory that trump’s interest in cuba is tied to ai race with china": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "A former congresswoman's speculation about Cuba motives, with no decision or evidence described."
 },
 "politics|greenland government prepared for the us to capture its prime minister like venezuela's maduro": {
 "date": "2026-12-22",
@@ -6878,11 +8774,23 @@
 "label": "news",
 "why": "Fraud case may feed H-1B scrutiny, but the guilty plea was already covered."
 },
+"politics|h-1b visa: hiring foreign workers could cost us firms lakhs. here's why indian professionals should watch this": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Rehashes earlier reporting on rising H-1B hiring costs without an evident new development."
+},
 "politics|h-4 ead rescission proposal remains under federal review, dhs confirms": {
 "date": "2026-12-23",
 "impact": 4,
 "label": "news",
 "why": "H-4 EAD rescission remains alive, threatening work rights of many Indian H-1B spouses."
+},
+"politics|hegseth approves pentagon assistance to ice for deportation flights": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Pentagon flight support expands military involvement in deportations, though the scale appears limited."
 },
 "politics|hiring h-1b workers could cost us firms up to $55,000. what it means for indians": {
 "date": "2026-12-22",
@@ -6956,11 +8864,23 @@
 "label": "minor",
 "why": "Quarterly data file on special immigrant juvenile petitions, outside the reader's visa interests."
 },
+"politics|ibm gives december 31 deadline to h-1b workers: relocate to india or leave job; why indian techies are worried": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "IBM's relocate-or-quit deadline matters to Indian H-1B staff, but this repeats earlier coverage."
+},
 "politics|ibm’s h-1b visa policy change: employees face december 31 deadline to relocate or quit — how indian techies are hit": {
 "date": "2026-12-23",
 "impact": 3,
 "label": "news",
 "why": "Shows a major employer forcing H-1B staff to relocate or quit by December 31."
+},
+"politics|ice conducts stem opt employer inspections, warns of visa revocations and penalties": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "STEM OPT site inspections and revocation warnings raise direct risk for Indian graduates and their employers."
 },
 "politics|ice custody deaths: mexico counts 19 nationals, seeks inquiries": {
 "date": "2026-12-23",
@@ -6979,6 +8899,12 @@
 "impact": 2,
 "label": "news",
 "why": "Local view of Bay Area ICE enforcement; limited bearing on legal work-visa policy."
+},
+"politics|ice lodges detainer for illegal immigrant admitted under biden arrested for nearly decapitating a 17-year-old girl in michigan": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Agency messaging built around one crime case; no policy change."
 },
 "politics|ice medical clearance for deportation flights faces new scrutiny": {
 "date": "2026-12-23",
@@ -7016,6 +8942,12 @@
 "label": "in-depth",
 "why": "Links detention lawsuits and illegal-entry prosecutions to growing strain on US attorneys and border courts."
 },
+"politics|in 2026, israel’s ties with the united states peaked—and plummeted": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Traces how US-Israel ties peaked then fell in 2026, and whether a new government can repair them."
+},
 "politics|inside gadi eisenkot’s visit to mar-a-lago": {
 "date": "2026-12-23",
 "impact": 3,
@@ -7052,6 +8984,12 @@
 "label": "news",
 "why": "Repeats yesterday's Iranian claim of attacking a US base in Kuwait; little new detail."
 },
+"politics|iran update, december 17, 2026": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Regular ISW tracking of Iran's military and regional moves; useful for conflict and oil-risk context."
+},
 "politics|iran uses nvidia chips in drone attacks on american forces in west asia": {
 "date": "2026-12-23",
 "impact": 4,
@@ -7069,6 +9007,12 @@
 "impact": 4,
 "label": "in-depth",
 "why": "Explains Iran's wider deterrence and sanctions-proofing, both key to war duration and oil risk."
+},
+"politics|irs limits h-1b tax credit refunds; billions at stake": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Affects H-1B holders' tax refunds, but repeats a rule already covered a day earlier."
 },
 "politics|is donald trump planning a holiday surprise? plus. . .": {
 "date": "2026-12-22",
@@ -7093,6 +9037,12 @@
 "impact": 2,
 "label": "opinion",
 "why": "Think-tank take on the Netanyahu sabotage claim; headline only, and overlaps with other coverage."
+},
+"politics|israel won’t cut ties with russia but vows closer cooperation with ukraine": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Early signal of how Eisenkot's new government will balance Moscow and Kyiv."
 },
 "politics|israel's new prime minister discusses gaza peace plan before trip to us for a meeting with trump": {
 "date": "2026-12-22",
@@ -7124,6 +9074,12 @@
 "label": "in-depth",
 "why": "Reliable primary-source battlefield tracking of Ukraine, though a routine daily update."
 },
+"politics|isw russian offensive campaign assessment, december 22, 2026": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Detailed primary battlefield assessment from just before the truce, though a routine daily update."
+},
 "politics|january 2027 visa bulletin": {
 "date": "2026-12-22",
 "impact": 3,
@@ -7135,6 +9091,12 @@
 "impact": 4,
 "label": "news",
 "why": "Employment-based cutoff dates move forward, directly affecting green card timing; check the India rows."
+},
+"politics|january 2027 visa bulletin: eb-2 jumps 9 months": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "A nine-month EB-2 advance directly affects green card timing for skilled workers; check India's specific cutoff."
 },
 "politics|john mcentee steals spotlight at americafest, slams trump’s iran war as ‘big, fat mistake’ and rips vance": {
 "date": "2026-12-22",
@@ -7165,6 +9127,12 @@
 "impact": 2,
 "label": "minor",
 "why": "L-1 approval statistics offer some transfer-route context, from a visa-services marketing site."
+},
+"politics|legal groups sue over new immigration court deadlines they say are putting lives at risk": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Lawsuit challenges 10-day immigration court deadlines, a due-process test that could affect many cases."
 },
 "politics|like a complete (known) unknown? a brief history of nuclear weaponization": {
 "date": "2026-12-22",
@@ -7201,6 +9169,12 @@
 "impact": 1,
 "label": "promo",
 "why": "Law firm publicising its own attorney's award; no policy content."
+},
+"politics|musk confirms ukraine starlink slowdown: did kyiv breach spacex contract?": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Examines whether a private firm's contract terms can limit Ukraine's drone warfare; core admission reported earlier."
 },
 "politics|my green card application has been pending with uscis for well beyond normal processing times. if i file a writ of mandamus lawsuit, can the federal judge appro": {
 "date": "2026-12-22",
@@ -7300,11 +9274,23 @@
 "label": "news",
 "why": "Follows yesterday's coverage of Pyongyang's nuclear expansion measures; adds mainly year-end meeting rhetoric."
 },
+"politics|nvidia h-1b filings show base pay topping $661,000 as visa petitions jump": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Filings offer hard data on Nvidia's AI talent pay and its growing reliance on H-1B."
+},
 "politics|one year later, the devastation dealt by ice’s operation metro surge remains “incalculable”": {
 "date": "2026-12-23",
 "impact": 3,
 "label": "in-depth",
 "why": "ProPublica looks back at the lasting local toll of a major ICE operation."
+},
+"politics|opt backlog: 36,891 initial post-completion applications await uscis": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "USCIS data show the OPT queue nearly halved over summer, while proposed fees and wage floors loom."
 },
 "politics|our amicus brief in the ninth circuit h-1b visa fee case": {
 "date": "2026-12-22",
@@ -7323,6 +9309,12 @@
 "impact": 3,
 "label": "news",
 "why": "Rail halt squeezes Crimea's supply line, forcing traffic through occupied southern Ukraine just before a Christmas truce."
+},
+"politics|perfectvips ceo pleads guilty to rs 48.98 crore h-1b visa fraud involving 85 fake applications and covid relief loan scam": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Repeat coverage of one chip-firm CEO's H-1B fraud plea; adds to enforcement scrutiny."
 },
 "politics|pledge of allegiance controversy raises one big assimilation question: is a citizenship test enough?": {
 "date": "2026-12-22",
@@ -7360,11 +9352,23 @@
 "label": "opinion",
 "why": "Narrow advocacy on police certification of U visas; no link to employment immigration."
 },
+"politics|putin has breached christmas ceasefire, zelensky says": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Headline-only duplicate of Zelensky's violation claims."
+},
 "politics|putin’s isolation and washington’s dangerous games": {
 "date": "2026-12-23",
 "impact": 3,
 "label": "opinion",
 "why": "Argues US leverage over Patriot interceptors is weakening Ukraine despite European funding."
+},
+"politics|reclaiming h1b time spent abroad": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Practical guidance on recapturing H-1B days spent abroad; useful to holders, but no policy change indicated."
 },
 "politics|rubio announces nine visa revocations over alleged chinese influence": {
 "date": "2026-12-22",
@@ -7384,6 +9388,18 @@
 "label": "news",
 "why": "Both sides target bridges and logistics before a first Christmas ceasefire, testing its credibility."
 },
+"politics|russia batters ukraine's zaporizhzhia ahead of 'christmas truce'": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Shows Russia destroying Dnipro bridges to make Zaporizhzhia unlivable after failing to capture it."
+},
+"politics|russia hits 2 ukrainian cities during christmas truce, accuses kyiv of violations": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "A strike cutting Kramatorsk's power tests whether the truce covers critical infrastructure."
+},
 "politics|russia hits bridge in ukraine's zaporizhzhia, cargo ships, defence ministry says": {
 "date": "2026-12-22",
 "impact": 2,
@@ -7402,11 +9418,47 @@
 "label": "news",
 "why": "Routine strike warning and air-defence appeal, though it tests the planned Christmas truce."
 },
+"politics|russia launches 2026’s largest armored assault in zaporizhzhia before christmas truce": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Repelled 30-vehicle assault shows Russia still attempting costly mechanized attacks near Zaporizhzhia before the truce."
+},
 "politics|russia strikes ukraine ahead of christmas ceasefire. what happened to donald trump’s promise of peace?": {
 "date": "2026-12-23",
 "impact": 2,
 "label": "news",
 "why": "Repeats the pre-ceasefire strikes story already covered by other outlets."
+},
+"politics|russia unlikely to attack nato at this stage, alliance says it is learning from ukraine": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "NATO's military chair gives his threat assessment and describes adopting Ukraine's rapid battlefield innovation."
+},
+"politics|russian navy laid down new minesweeper, despite naval woes": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "One minesweeper is a narrow data point on Russian naval spending priorities."
+},
+"politics|russian strikes on ukraine kill dozens hours before christmas ceasefire": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Pre-truce strikes were already covered; the note on Kyiv's battlefield advantage is the only addition."
+},
+"politics|russia’s endless conflict with the west": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Argues Russia-West confrontation will outlast Putin and the war, a useful frame for long-term security."
+},
+"politics|russia’s war against ukraine unlikely to end soon, kyiv post correspondent says": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "opinion",
+"why": "A correspondent's general outlook on the war, with little new information."
 },
 "politics|rutte urges stronger support for ukraine, warns against falling into putin’s ‘trap’": {
 "date": "2026-12-23",
@@ -7450,6 +9502,18 @@
 "label": "minor",
 "why": "Author archive page with no news content."
 },
+"politics|snap immigration verification: trump order ties state aid to save": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Tying state aid to SAVE checks expands federal immigration verification through welfare funding."
+},
+"politics|south africa’s balancing act has gone too far": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "South Africa's G20 exclusion, unprotested by Nigeria or Kenya, exposes limits of its non-aligned diplomacy."
+},
 "politics|spacex accuses ukraine of ‘unauthorised’ drone use": {
 "date": "2026-12-23",
 "impact": 4,
@@ -7461,6 +9525,18 @@
 "impact": 2,
 "label": "minor",
 "why": "Compliance reminder for STEM OPT students; useful to some, but no rule change evident."
+},
+"politics|stock futures rise after u.s., china extend trade truce -- update": {
+"date": "2026-12-24",
+"impact": 5,
+"label": "news",
+"why": "Keeps tariffs and export retaliation between the two largest economies on hold to July, with chip curbs unresolved."
+},
+"politics|supreme court declines to restore policy allowing immigration judges to close deportation cases": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Supreme Court refusal leaves judges unable to use a tool for closing deportation cases, for now."
 },
 "politics|supreme court tackles citizenship and voter eligibility": {
 "date": "2026-12-23",
@@ -7503,6 +9579,12 @@
 "impact": 4,
 "label": "in-depth",
 "why": "Under-covered Resolution 2844 gives UN backing to Lebanon's moves against Hezbollah, with Russia and China abstaining."
+},
+"politics|the united states, china, and the race for strategic renewal": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Think-tank view on long-run US-China competition; conservative strategic framing, headline only."
 },
 "politics|this week in immigration: december 18, 2026": {
 "date": "2026-12-22",
@@ -7558,6 +9640,12 @@
 "label": "opinion",
 "why": "Chip-smuggling enforcement affects China's AI compute access, though this is think-tank commentary."
 },
+"politics|trump meets israel’s new prime minister amid protests": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Upcoming Trump-Eisenkot meeting was already previewed; no outcome yet."
+},
 "politics|trump on us aid to israel: ‘they don’t need it anymore’": {
 "date": "2026-12-23",
 "impact": 4,
@@ -7569,6 +9657,12 @@
 "impact": 3,
 "label": "news",
 "why": "Reported ten-year bar risk despite travel permission could affect green card applicants planning trips abroad."
+},
+"politics|trump's christmas ceasefire faces 1st-day violations as ukraine reports russian attacks": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Another account of first-day violations, overlapping with broader truce coverage."
 },
 "politics|trump's peace push is giving putin more reasons to keep fighting": {
 "date": "2026-12-22",
@@ -7587,6 +9681,18 @@
 "impact": 2,
 "label": "rhetoric",
 "why": "Trump's accusation against Netanyahu signals a rift, but no policy decision is evident."
+},
+"politics|trump’s cryptic cuba threats": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "in-depth",
+"why": "Bipartisan concern over possible US military action in Cuba signals a potential new hemispheric conflict."
+},
+"politics|trump’s newest order curtailing birthright citizenship is blocked by second judge": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Second block on the birthright citizenship order affects children of visa holders and invites higher-court review."
 },
 "politics|trump’s ukraine policy isn’t working": {
 "date": "2026-12-22",
@@ -7666,11 +9772,29 @@
 "label": "opinion",
 "why": "Frames Ukraine's long-range strikes as a complement to sanctions, a useful lens on economic warfare."
 },
+"politics|un appoints catherine pollard as interim secretary-general": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Security Council deadlock leaves the UN under a caretaker chief through February, showing great-power paralysis."
+},
 "politics|us announces which foreigners can proceed with green card and immigrant visa applications in 2027": {
 "date": "2026-12-23",
 "impact": 2,
 "label": "news",
 "why": "Appears to cover 2027 immigrant visa eligibility, but source is secondary and details are unseen."
+},
+"politics|us chip curbs targeting china draw eu backlash": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "EU backlash to US chip curbs could split allies on AI hardware controls against China."
+},
+"politics|us green card update: new cutoff dates announced for india, china and other countries | hindustan times": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Country-specific cutoff dates matter for Indian applicants, though this overlaps other visa bulletin coverage."
 },
 "politics|us holds military drills near cuba": {
 "date": "2026-12-22",
@@ -7684,11 +9808,29 @@
 "label": "news",
 "why": "Individual deportation case; shows judicial pushback on ICE but has narrow policy effect."
 },
+"politics|us launches christmas ceasefire monitoring mechanism as ukraine fears russian violations": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "A US European Command monitoring mechanism could become the template for verifying a longer ceasefire."
+},
+"politics|us military will support immigration enforcement with planes and national guard troops, memos say": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Memos show planes and National Guard troops supporting enforcement, widening the military's domestic role."
+},
 "politics|us national security and antisemitism, issue 3 | iran’s cyberattacks, tehran’s campaign against bahrain, iran’s religious diplomacy in bosnia and herzegovina, a": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "in-depth",
 "why": "Niche roundup touching Iranian cyberattacks and opposition to Pax Silica; scattered focus."
+},
+"politics|us pressure will not force iran to surrender, foreign minister araghchi tells euronews": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Iran's foreign minister sets out Tehran's stance under a US naval blockade, relevant to oil risk."
 },
 "politics|us tax rule hits h-1b families": {
 "date": "2026-12-22",
@@ -7702,6 +9844,12 @@
 "label": "news",
 "why": "Repeats earlier reporting on the tax rule affecting H-1B families."
 },
+"politics|us work permit backlog for graduates on student visas rose sixfold in a year, uscis data show": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Sixfold annual rise in the graduate work permit backlog threatens job start dates for foreign students."
+},
 "politics|uscis benefits hold appeal: 20 states urge first circuit to affirm": {
 "date": "2026-12-22",
 "impact": 3,
@@ -7713,6 +9861,18 @@
 "impact": 3,
 "label": "news",
 "why": "Possible changes to H-1B lottery registration, though sourcing is weak and paired headlines look dated."
+},
+"politics|uscis may re-validate advance parole after an i-485 denial is reversed": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Niche law-firm note: travel permission may be restored when a green card denial is reversed."
+},
+"politics|uscis publishes new visa ‘dates for filing’ chart for both family and job categories, check full rules he": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Using Dates for Filing lets more applicants submit adjustment cases earlier, unlocking work and travel permits."
 },
 "politics|using mandamus delay lawsuits to address h-4 ead processing delays": {
 "date": "2026-12-22",
@@ -7743,6 +9903,12 @@
 "impact": 2,
 "label": "opinion",
 "why": "Restrictionist think-tank piece apparently on victim visas; no sign of a policy change."
+},
+"politics|watch inside nato, palantir faces rivals and mistrust over ai-assisted targeting": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "NATO's AI targeting faces mistrust and Palantir faces rivals, touching both defence and AI business."
 },
 "politics|weekend update #216; congress shows the way to help ukraine and hurt russia": {
 "date": "2026-12-22",
@@ -7780,11 +9946,23 @@
 "label": "in-depth",
 "why": "Think-tank look at regional climate governance, narrow relative to this reader's core geopolitical interests."
 },
+"politics|what’s next for venezuela a year after maduro’s removal?": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "minor",
+"why": "Year-end recap of known events, from Maduro's capture to the Iran war."
+},
 "politics|when the powerful play the victim": {
 "date": "2026-12-22",
 "impact": 2,
 "label": "opinion",
 "why": "Commentary on victimhood narratives at the G20; no new facts or policy."
+},
+"politics|who’s really in your wallet? china, crypto theft, and u.s. financial security": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "in-depth",
+"why": "Links China, crypto theft and US financial security, a niche angle most outlets skip."
 },
 "politics|why the us-korea nuclear partnership is under strain": {
 "date": "2026-12-22",
@@ -7798,6 +9976,12 @@
 "label": "opinion",
 "why": "Argues power, skilled workers and competition matter more than Nvidia restrictions for US AI lead."
 },
+"politics|worst of the worst: ice arrests murderers, pedophiles, and drug dealers": {
+"date": "2026-12-24",
+"impact": 1,
+"label": "rhetoric",
+"why": "Recurring DHS messaging on selected arrests; no policy or data value."
+},
 "politics|worst of the worst: over the weekend, ice arrests murderers, pedophiles, sexual assailants, and other public safety threats": {
 "date": "2026-12-22",
 "impact": 1,
@@ -7810,6 +9994,18 @@
 "label": "minor",
 "why": "Year-end recap of events already widely covered, with no new development."
 },
+"politics|you asked about xi jinping’s china. here are some answers.": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "in-depth",
+"why": "Reader Q&A on Xi's China; likely background, with no text available to judge."
+},
+"politics|zelensky and putin say truce largely holding as ukraine and allies call for extension": {
+"date": "2026-12-24",
+"impact": 4,
+"label": "news",
+"why": "Both leaders say the truce is largely holding, a rare de-escalation that opens room for an extension."
+},
 "politics|zelensky sets 2027 diplomatic priorities, announces ambassador reshuffle": {
 "date": "2026-12-22",
 "impact": 3,
@@ -7821,6 +10017,18 @@
 "impact": 3,
 "label": "news",
 "why": "US interceptor supplies and a possible prisoner swap affect Ukraine's winter defence."
+},
+"politics|zelenskyy proposes extending ceasefire with russia, putin says no further requests received": {
+"date": "2026-12-24",
+"impact": 3,
+"label": "news",
+"why": "Signals whether the two-day truce could grow; Putin says he has received no further requests."
+},
+"politics|zelenskyy reports ‘violations by the russian side’ as trump-brokered ukraine ceasefire goes into effect": {
+"date": "2026-12-24",
+"impact": 2,
+"label": "news",
+"why": "Repeats the ceasefire violation claims covered more fully in other reports."
 },
 "politics|‘a target on my children’s back’: ice agents reveal how threats follow them home": {
 "date": "2026-12-22",
@@ -7851,24 +10059,6 @@
 "impact": 1,
 "label": "opinion",
 "why": "Partisan cheerleading."
-},
-"statement from fabio panetta, chair of the bis board, on the confirmation of pablo hernández de cos as european central bank president | bank for international ": {
-"date": "2026-12-19",
-"impact": 3,
-"label": "news",
-"why": "Confirms Hernández de Cos as the new ECB President."
-},
-"tags | cpi": {
-"date": "2026-12-19",
-"impact": 1,
-"label": "minor",
-"why": "Tag page, no content."
-},
-"trump-lee summit: state of the u.s.-korea alliance | the capital cable #149": {
-"date": "2026-12-19",
-"impact": 2,
-"label": "in-depth",
-"why": "Podcast-style alliance briefing."
 },
 "up bjp mlc elections: major reshuffle likely, most sitting members may be dropped | news18": {
 "date": "2026-12-20",
